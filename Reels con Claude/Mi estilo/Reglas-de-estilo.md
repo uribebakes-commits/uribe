@@ -14,9 +14,9 @@ Basada en el análisis de 7 Reels reales de @uribebakes (`Mi estilo/referencias/
 - Clips horizontales: recorte centrado a 9:16 (no rotación literal), salvo que la persona salga de costado en cámara.
 
 ## Tipografía
-- **Título / hook de apertura**: `Impact` (`Mi estilo/tipografias/Impact.ttf`). Blanco `#FFFFFF`. Mayúsculas. Tamaño grande (~108px @1080×1920), peso de la fuente ya es bold por diseño.
-  - Posición: **centrado horizontalmente**, arranca ~y=460 (1080×1920) — más abajo que el tercio superior, no pegado al borde de la zona segura de 220px.
-- **Línea de acento / subtítulo de apoyo**: `Kepler Std Bold Semicondensed Italic Caption` (`Mi estilo/tipografias/KeplerStdBoldScnItCapt.otf`). Color amarillo `#FDDF0F`. Tamaño ligeramente **mayor** que el título (~100px vs ~108px del Impact, se percibe más grande por el itálico). Centrado horizontalmente, **apenas superpuesto** sobre la línea del título (no debajo con espacio: arranca mientras el Impact todavía está terminando, solapando unos 20-30px).
+- **Título / hook de apertura**: `Impact` (`Mi estilo/tipografias/Impact.ttf`). Blanco `#FFFFFF`. Mayúsculas. Tamaño **140px** @1080×1920.
+  - Posición: **centrado horizontalmente**, arranca ~y=420 (1080×1920) — más abajo que el tercio superior, no pegado al borde de la zona segura de 220px.
+- **Línea de acento / subtítulo de apoyo**: `Kepler Std Bold Semicondensed Italic Caption` (`Mi estilo/tipografias/KeplerStdBoldScnItCapt.otf`). Color amarillo `#FDDF0F`. Tamaño **128px**. Centrado horizontalmente, **apenas superpuesto** sobre la línea del título (arranca en ~y=540, solapando con el final del Impact).
 - **Subtítulos palabra-por-palabra** (cuerpo del video): `Kepler Std Bold Semicondensed Italic Caption`, blanco `#FFFFFF`.
 - **Efecto de texto: sombra, nunca contorno/stroke.** Sombra suave: offset (6px, 8px) a 1080×1920, blur gaussiano ~6px, opacidad ~65% (negro).
 
