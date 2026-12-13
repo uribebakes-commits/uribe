@@ -15,8 +15,9 @@ Basada en el análisis de 7 Reels reales de @uribebakes (`Mi estilo/referencias/
 
 ## Tipografía
 - **Título / hook de apertura**: `Impact` (`Mi estilo/tipografias/Impact.ttf`). Blanco `#FFFFFF`. Mayúsculas. Tamaño grande (~108px @1080×1920), peso de la fuente ya es bold por diseño.
-- **Línea de acento / subtítulo de apoyo**: `Kepler Std Bold Semicondensed Italic Caption` (`Mi estilo/tipografias/KeplerStdBoldScnItCapt.otf`). Color amarillo `#FDDF0F`. Tamaño ligeramente menor que el título (~80px).
-- **Subtítulos palabra-por-palabra** (cuerpo del video): mismo par de fuentes según el video de referencia (varía entre Impact bold simple y Kepler itálico) — para este proyecto, usar Impact blanco, consistente con el título.
+  - Posición: **centrado horizontalmente**, arranca ~y=460 (1080×1920) — más abajo que el tercio superior, no pegado al borde de la zona segura de 220px.
+- **Línea de acento / subtítulo de apoyo**: `Kepler Std Bold Semicondensed Italic Caption` (`Mi estilo/tipografias/KeplerStdBoldScnItCapt.otf`). Color amarillo `#FDDF0F`. Tamaño ligeramente menor que el título (~80px). Centrado horizontalmente, debajo del título.
+- **Subtítulos palabra-por-palabra** (cuerpo del video): `Kepler Std Bold Semicondensed Italic Caption`, blanco `#FFFFFF`.
 - **Efecto de texto: sombra, nunca contorno/stroke.** Sombra suave: offset (6px, 8px) a 1080×1920, blur gaussiano ~6px, opacidad ~65% (negro).
 
 ## Color
@@ -26,7 +27,7 @@ Basada en el análisis de 7 Reels reales de @uribebakes (`Mi estilo/referencias/
 - Sin paleta de fondo fija: se respeta el color real del local/producto en cámara.
 
 ## Subtítulos
-- Palabra por palabra (1-2 palabras), centrados horizontalmente.
+- Palabra por palabra (1-2 palabras), fuente Kepler Std Bold Scn It Caption, centrados horizontalmente.
 - Posición: **centro-bajo, pero flexible** — se sube si el encuadre real (cartel, mostrador, producto) ocupa esa zona, para no taparlo. Nunca sobre la cara.
 - Entradas suaves 0.3–0.45s, sin rebote en el texto. Ningún subtítulo dura menos de 0.4s.
 
