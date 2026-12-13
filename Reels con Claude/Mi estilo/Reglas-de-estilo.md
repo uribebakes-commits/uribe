@@ -47,7 +47,8 @@ Basada en el análisis de 7 Reels reales de @uribebakes (`Mi estilo/referencias/
 - Máster final: −14 LUFS integrados, pico real < −1 dB.
 
 ## Marcas y logos
-- Logo: pendiente de archivo (el usuario lo va a subir). Mientras tanto, usar el texto/cartel real "Uribe Bakes" visible en cámara en vez de un logo superpuesto.
+- Logo: `Mi estilo/logos/Uribe Bakes - logo.webp` (fondo blanco sólido) y `Uribe Bakes - logo (fondo transparente).png` (para superponer sobre video/tarjetas).
+- Colores de marca del logo: dorado `#C7A165` ("Uribe"), negro `#414141` (script "Bakes").
 - Usuario de Instagram/TikTok: `@uribebakes`.
 
 ## Prohibido
