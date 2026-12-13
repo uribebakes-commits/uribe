@@ -1,0 +1,13 @@
+{
+  "toma": "Tomas/IMG_2048.mp4",
+  "broll": ["Tomas/IMG_2032.mov","Tomas/IMG_2033.mov","Tomas/IMG_2034.mov","Tomas/IMG_2035.mov","Tomas/IMG_2037.mov","Tomas/IMG_2038.mov","Tomas/IMG_2039.mov","Tomas/IMG_2047.mov"],
+  "resolucion": "1080",
+  "estilo": "crear_con_referencias",
+  "revision": "guiada",
+  "graficos": "equilibrado",
+  "detras_de_cabeza": true,
+  "musica": "synthwave",
+  "red": "todas",
+  "python": "/usr/local/bin/python3",
+  "perfil": "lento"
+}
