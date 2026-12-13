@@ -57,15 +57,26 @@ venc_lq = venc("lq", enc_mode(a), 1080, 1920, a.fps)
 
 
 def build(out, tail, venc):
-    parts, labels = [], ""
-    for i, (s, e) in enumerate(KEEP):
-        d = e - s
-        parts.append(f"[0:v]trim={s}:{e},setpts=PTS-STARTPTS{tail}[v{i}]")
-        parts.append(f"[1:a]atrim={s}:{e},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={d - 0.012:.3f}:d=0.012[a{i}]")
-        labels += f"[v{i}][a{i}]"
-    parts.append(f"{labels}concat=n={len(KEEP)}:v=1:a=1[v][a]")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", P("vertical.mp4"), "-i", P("audio48k.wav"), "-filter_complex", ";".join(parts),
-                    "-map", "[v]", "-map", "[a]", *venc, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", P(out)], check=True)
+    # Un ffmpeg por tramo (en vez de un único filter_complex con todos los trims):
+    # mismo resultado, pero sin el pico de memoria de decodificar/bufferizar 13+ trims
+    # del mismo input a la vez (causaba SIGKILL por OOM en entornos con poca RAM).
+    import tempfile
+    tmpdir = tempfile.mkdtemp(prefix="cut_segs_")
+    listfile = os.path.join(tmpdir, "list.txt")
+    with open(listfile, "w", encoding="utf-8") as lf:
+        for i, (s, e) in enumerate(KEEP):
+            d = e - s
+            seg = os.path.join(tmpdir, f"seg{i:03d}.mp4")
+            vf = f"trim={s}:{e},setpts=PTS-STARTPTS{tail}"
+            af = f"atrim={s}:{e},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={d - 0.012:.3f}:d=0.012"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", P("vertical.mp4"), "-i", P("audio48k.wav"),
+                            "-filter_complex", f"[0:v]{vf}[v];[1:a]{af}[a]",
+                            "-map", "[v]", "-map", "[a]", *venc, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", seg], check=True)
+            lf.write(f"file '{seg}'\n")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", listfile,
+                    "-c", "copy", "-movflags", "+faststart", P(out)], check=True)
+    import shutil
+    shutil.rmtree(tmpdir, ignore_errors=True)
 
 
 build("cut.mp4", "", venc_hq)
