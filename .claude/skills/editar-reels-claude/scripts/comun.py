@@ -40,7 +40,10 @@ def venc(kind="hq", mode="auto", w=2160, h=3840, fps=30):
     if enc == "videotoolbox":
         bpp = 0.25 if kind == "hq" else 0.06   # bits por píxel: ~62 Mb/s en 4K30 para el máster
         return ["-c:v", "h264_videotoolbox", "-b:v", f"{int(w * h * fps * bpp / 1e6)}M", "-allow_sw", "1"]
-    return ["-c:v", "libx264", "-preset", "medium" if kind == "hq" else "veryfast", "-crf", "16" if kind == "hq" else "26"]
+    # CPU sin GPU: "medium"/crf16 es demasiado lento para iterar en pasadas (cut.mp4 es un
+    # máster de trabajo, no el entregable final) -> preset más rápido para no pasarnos del
+    # límite de tiempo en entornos sin tarjeta gráfica.
+    return ["-c:v", "libx264", "-preset", "veryfast" if kind == "hq" else "ultrafast", "-crf", "19" if kind == "hq" else "26"]
 
 
 def add_enc_args(ap):
