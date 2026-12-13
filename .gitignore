@@ -1,5 +1,7 @@
 .claude/skills/*/scripts/node_modules/
 .claude/skills/*/models/
 .claude/skills/*/**/trabajo/
+Reels con Claude/Reels/*/trabajo/
+Reels con Claude/Reels/*/graficos/
 __pycache__/
 *.pyc
