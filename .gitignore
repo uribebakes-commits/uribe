@@ -7,3 +7,4 @@ __pycache__/
 *.pyc
 Carruseles con Claude/Carruseles/*/resultados/frames/
 Carruseles con Claude/Carruseles/*/resultados/hojas/
+Carruseles con Claude/Carruseles/*/audio/*.wav
