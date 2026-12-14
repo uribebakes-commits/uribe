@@ -222,11 +222,11 @@
       prueba: (q, c) => {
         const k = caja(q, 72, 580, 936, 530, { background: V.C.noche, boxShadow: '0 30px 60px -28px rgba(30,19,13,.7)' });
         const f = M.el(k, 'img', null, null, { position: 'absolute', left: '0', top: '0', width: '400px', height: '530px', objectFit: 'cover', objectPosition: '30% 50%' }); f.src = '../recursos/f5-pizarra.jpg';
-        txt(k, 'mono', 'EL CARTEL DEL PUESTO', { left: '440px', top: '44px', fontSize: '22px', color: 'rgba(255,248,238,.6)', fontWeight: 700 });
-        txt(k, 'raj', 'Cuando no vendíamos,', { left: '440px', top: '86px', fontSize: '44px', color: V.C.claro });
-        txt(k, 'raj', 'sumamos:', { left: '440px', top: '136px', fontSize: '44px', color: V.C.claro });
+        txt(k, 'mono', 'EL CARTEL DEL PUESTO', { left: '440px', top: '36px', fontSize: '22px', color: 'rgba(255,248,238,.6)', fontWeight: 700 });
+        ['Cuando no vendíamos,', 'sumamos lo que', 'la gente buscaba:'].forEach((l, i) =>
+          txt(k, 'raj', l, { left: '440px', top: (82 + i * 48) + 'px', fontSize: '42px', color: V.C.claro, whiteSpace: 'nowrap' }));
         ['Licuados de frutilla', 'y banana', 'Tragos', 'Cookies con helado'].forEach((it, i) => {
-          const y = [228, 274, 350, 426][i];
+          const y = [262, 306, 374, 442][i];
           if (i !== 1) check(k, 440, y - 6, true, V.C.oro, V.C.claro);
           txt(k, 'raj', it, { left: '510px', top: y + 'px', fontSize: '40px', color: V.C.claro, whiteSpace: 'nowrap' });
         });
