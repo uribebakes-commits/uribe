@@ -1,12 +1,14 @@
 {
   "toma": "Tomas/IMG_2076.mp4 + Tomas/IMG_2077.mp4 (unidas)",
-  "broll": ["Tomas/IMG_2078_box.MOV"],
+  "broll": [
+    "Tomas/IMG_2078_box.MOV"
+  ],
   "resolucion": "1080",
   "estilo": "crear_con_referencias",
   "revision": "guiada",
   "graficos": "equilibrado",
   "detras_de_cabeza": false,
-  "musica": "por definir",
+  "musica": "lofi",
   "red": "todas",
   "python": "/usr/local/bin/python3",
   "perfil": "lento",
