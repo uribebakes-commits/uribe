@@ -263,6 +263,30 @@
       } },
   };
 
+
+  // ---------- 09 · cierre minimalista: resumen en una frase + las 3 lecciones + seguinos ----------
+  function cierre(q) {
+    const c = V.fondo(q, 'noche', 9); c.tema = 'noche';
+    linea(q, 'raj', 'Una feria que salió mal', { x: 72, base: 250, fs: 76 }, { color: c.tx });
+    linea(q, 'raj', 'y tres cosas que aprendí:', { x: 72, base: 340, fs: 76 }, { color: c.mudo });
+    [['Mentalidad', 'el obstáculo también es información'], ['Cabeza fría', 'no te paralices con el primer fracaso'], ['Contarlo', 'mostrá los fracasos, no solo los logros']].forEach(([t, d], i) => {
+      const y = 420 + i * 150;
+      M.el(q, 'div', 'abs', null, { left: '72px', top: y + 'px', width: '936px', height: '1px', background: 'rgba(255,248,238,.18)' });
+      M.el(q, 'div', 'abs', String(i + 1), { left: '72px', top: (y + 26) + 'px', width: '96px', color: c.acento, font: '400 100px/1 Anton, sans-serif' });
+      M.el(q, 'div', 'abs raj', t, { left: '190px', top: (y + 26) + 'px', color: c.tx, fontSize: '54px', lineHeight: '1', whiteSpace: 'nowrap' });
+      M.el(q, 'div', 'abs raj', d, { left: '190px', top: (y + 88) + 'px', color: c.mudo, fontSize: '36px', lineHeight: '1', whiteSpace: 'nowrap' });
+    });
+    M.el(q, 'div', 'abs', null, { left: '72px', top: '870px', width: '936px', height: '1px', background: 'rgba(255,248,238,.18)' });
+    const k = M.el(q, 'div', 'abs', null, { left: '72px', top: '940px', width: '936px', height: '210px', borderRadius: '24px', background: V.C.claro, boxShadow: '0 30px 60px -28px rgba(0,0,0,.6)', overflow: 'hidden' });
+    const lg = M.el(k, 'img', null, null, { position: 'absolute', left: '28px', top: '25px', width: '160px', height: '160px', borderRadius: '50%', objectFit: 'cover', background: '#fff', border: '2px solid rgba(42,26,16,.12)' }); lg.src = '../recursos/logo.png';
+    M.el(k, 'div', 'abs raj', 'Seguinos para más historias reales', { left: '220px', top: '40px', color: 'rgba(42,26,16,.7)', fontSize: '36px', lineHeight: '1', whiteSpace: 'nowrap' });
+    M.el(k, 'div', 'abs', '@uribebakes', { left: '216px', top: '92px', color: V.C.tinta, font: '400 92px/1 Anton, sans-serif', whiteSpace: 'nowrap' });
+    const esc = V.escena(q, { tema: 'noche', dur: 6, semilla: 27, orbes: 1, bokeh: 5 });
+    esc.alFrente();
+    window.seek = (t) => { esc.dibuja(t); return true; };
+    M.slide({ indice: 9, duracion: 6, golpes: [] });
+  }
+
   window.CARRUSEL = {
     monta: S.monta({
       1: conFoto('../recursos/f1-freezer.jpg', { pos: [0.5, 0.42], zoom: 1.02, degrade: [[0, 0.55], [0.35, 0.35], [0.6, 0.55], [1, 0.85]] }, portada),
@@ -273,11 +297,7 @@
       6: conFoto(PUESTO, puesto('lavanda'), (q) => leccion(q, 6, LEC[6])),
       7: conFoto(PUESTO, puesto('noche'), (q) => leccion(q, 7, LEC[7])),
       8: conFoto(PUESTO, puesto('violeta'), (q) => leccion(q, 8, LEC[8])),
-      9: conFoto(PUESTO, puesto('noche'), fijo((q) => S.cta(q, { indice: 9, kw: 'FERIA', pre: 'y contame la tuya:', foto: '../recursos/f4-cartel.jpg', fotoPos: '50% 30%', seg: ' ', items: [
-        { ic: 'reel', titulo: 'Qué salió mal', sub: 'lo que no esperabas' },
-        { ic: 'checklist', titulo: 'Qué hiciste', sub: 'en el momento' },
-        { ic: 'diamante', titulo: 'Qué aprendiste', sub: 'lo que te llevaste' },
-      ] }))),
+      9: conFoto(PUESTO, puesto('noche'), cierre),
     }),
   };
 })();

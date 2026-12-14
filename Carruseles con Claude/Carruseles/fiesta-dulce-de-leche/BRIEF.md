@@ -48,3 +48,5 @@ Cambios pedidos (14/12): portada con el video de la mano agarrando cookies; slid
 - 3ª ronda: slide 3 con "Me dio confianza ser el / ÚNICO / puesto de cookies en la feria"; lecciones 6-8 rediseñadas sin terminales (cartel real, tarjetas ✕/✓, posteos + chips).
 
 - 4ª ronda: se eliminó el slide 9 (llamada a la acción). El carrusel queda en 8 slides y cierra con la lección 3; la leyenda pide la historia en comentarios.
+
+- 5ª ronda: nuevo slide 9 de cierre minimalista: "Una feria que salió mal y tres cosas que aprendí:" + 1 Mentalidad / 2 Cabeza fría / 3 Contarlo + tarjeta con logo "Seguinos para más historias reales · @uribebakes".
