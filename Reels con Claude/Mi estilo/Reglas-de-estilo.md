@@ -59,6 +59,9 @@ Basada en el análisis de 7 Reels reales de @uribebakes (`Mi estilo/referencias/
 - Contornos/stroke en el texto (usar solo sombra).
 
 ## Checklist técnico de entrega (obligatorio en todo render final)
+- **Metadata de color**: los .mov del iPhone suelen venir con metadata HDR (HLG, `color_transfer=arib-std-b67`, `color_primaries=bt2020`) aunque el contenido real que terminamos usando es SDR de 8 bits (`yuv420p`). Esa metadata queda pegada en todos los renders intermedios si no se la corrige, y aunque TikTok la tolera, **Instagram y YouTube pueden rechazar el archivo o no dejarlo cargar**. Verificar siempre al final con `ffprobe -select_streams v:0 -show_entries stream=color_transfer,color_primaries`, y si aparece `bt2020`/`arib-std-b67`/`smpte2084` en un archivo que es `yuv420p` (8 bits, no HDR real), corregir con:
+  `ffmpeg -i in.mp4 -c copy -color_primaries bt709 -color_trc bt709 -colorspace bt709 -bsf:v "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1" -movflags +faststart out.mp4`
+  (remux de metadata, no reencodea los píxeles — es instantáneo).
 Lecciones de errores reales detectados en entregas — no repetir:
 - **Silencio al inicio del video**: Whisper suele "estirar" el timestamp de la primera palabra hacia atrás (empieza a contar antes de que se oiga la voz real). Verificar con `ffmpeg -af silencedetect=noise=-35dB:d=0.05` sobre el clip final y recortar hasta dejar ~0.05s de aire antes del audio real, no hasta el timestamp crudo de Whisper.
 - **Silencio entre secciones empalmadas** (ej. cuerpo → cierre con audio en off): el empalme de dos clips cortados por separado deja frecuentemente ~0.5-0.6s de silencio (cola del clip A + cabeza del clip B). Medir con silencedetect en la zona del corte y recortar ambos lados hasta que el hueco quede en el rango normal del resto del video (~0.1-0.2s), no simplemente pegar los clips tal cual salen de cada pasada.
