@@ -1,0 +1,40 @@
+# BRIEF · Llevé 900 cookies a la Fiesta del Dulce de Leche
+
+## 1. Estrategia
+- **Qué queremos que haga la persona:** comentar y seguir → **formato:** Caso (una historia real con números: el problema, la decisión, el resultado) + 3 lecciones.
+- **Sentimiento en una palabra:** honesto.
+- **La frase única:** "Un fracaso contado con la cabeza fría vale más que un logro: me salió mal, me adapté y lo cuento."
+- **Prueba del tema:** sí. Cualquier emprendedor que va a una feria lo guarda y se lo manda a otro.
+- **Fuente:** el relato del dueño (14/12/2026) + Notion (Fiesta del Dulce de Leche, Cañuelas, 8–10/11, puesto de cookies).
+- **Asumido:** mismo estilo y marca que "Tu primer carrusel" (chocolate/crema/dorado, Impact + Kepler). Portada tipográfica, sin fotos del puesto (no hay); foto de producto en el CTA. Voz en primera persona.
+
+## 2. Estructura
+| # | Posición | Qué hace | Recurso | Fondo |
+|---|---|---|---|---|
+| 1 | portada · suspenso | "Llevé 900 cookies" | número gigante + recibo | chocolate |
+| 2 | promesa · suspenso | "Volví con 700" — sin explicar | el contador baja de 900 a 700 | crema |
+| 3 | contexto | el plan: ser el único | palabra ÚNICO | chocolate |
+| 4 | contexto | lo que pasó: calor, gente buscando algo barato | palabra CALOR | crema |
+| 5 | contexto | el error: no era el producto para ese lugar | palabra LUGAR | chocolate |
+| 6 | lección 1 | mentalidad: cambiar el menú en el puesto | regla ✗/✓ | crema |
+| 7 | lección 2 | no paralizarse: cabeza fría | regla ✗/✓ | chocolate |
+| 8 | giro · lección 3 | mostrá también los fracasos | giro | dorado |
+| 9 | llamada | comentá FERIA y contame la tuya | cta + foto | chocolate |
+
+## 3. Copy
+1. LA FIESTA DEL DULCE DE LECHE — "Llevé" / **900** / "cookies a una feria." · `3 DÍAS · 1 PUESTO · 0 OTRAS COOKIES`
+2. "Volví con" / **700** / "cookies en el freezer." · "Vendí 200. Fue una decepción enorme." · "Lo que hicimos en el medio, sí funcionó."
+3. EL PLAN — **ÚNICO** · "el único puesto de cookies de la feria" · "Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar." · "Y fui el único."
+4. LO QUE PASÓ — **CALOR** · "y la gente buscaba algo más barato" · "Hacía mucho calor. La gente buscaba algo económico para pasar el día, no una cookie gruesa." · "Nadie estaba buscando lo que yo llevé."
+5. EL ERROR — **LUGAR** · "no era el producto para ese lugar" · "Ser el único no alcanza. Tenés que ser lo que la gente busca ahí, ese día y con ese clima." · "Único no es lo mismo que adecuado."
+6. LECCIÓN 1 · **MENTALIDAD** · "el obstáculo también es información" · ✗ esperar que cambie el clima / ✓ licuados de frutilla y banana · tragos · cookie con helado · "Así llegamos al punto de equilibrio."
+7. LECCIÓN 2 · **CABEZA FRÍA** · "no te paralices con el primer fracaso" · ✗ levantar todo / ✓ buscar la puerta que se abrió · "Cuando se cierra una puerta, mirá cuál se abrió."
+8. LECCIÓN 3 · CONTARLO — "Todos muestran" / "los logros." / "Mostrá también" / **LOS FRACASOS.** · "Conectan más y te dan credibilidad" / "para cuando te va bien."
+9. Somos Uribe Bakes — "comentá" **FERIA** "y contame la tuya:" · Qué salió mal · Qué hiciste en el momento · Qué aprendiste · "SEGUINOS PARA LA PRÓXIMA"
+
+## 4. Leyenda
+Ver `leyenda.txt`.
+
+## 5. Notas
+| Ronda | Ritmo | Movimiento | Jerarquía | Creatividad | Portada | Lectura en móvil | Loop | Sonido |
+|---|---|---|---|---|---|---|---|---|
