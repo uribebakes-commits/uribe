@@ -58,14 +58,7 @@
    "compases": 3,
    "desde_compas": 23,
    "golpes": []
-  },
-  {
-   "slide": 9,
-   "duracion_s": 8,
-   "compases": 4,
-   "desde_compas": 26,
-   "golpes": []
   }
  ],
- "compases_total": 29
+ "compases_total": 25
 }

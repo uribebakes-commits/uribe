@@ -13,3 +13,5 @@
 | 07 · 6 s | puesto + chocolate | LECCIÓN 2 · CABEZA FRÍA · ✗ frustrarse / ✓ buscar | brillo | tecla ×2 |
 | 08 · 6 s | puesto + dorado | "Todos muestran / los logros. / Mostrá también" → LOS FRACASOS. | foco + brillo | barrido · brillo |
 | 09 · 8 s | puesto + chocolate, cartel arriba | "Somos Uribe Bakes" → comentá → se teclea FERIA → 3 tarjetas | brillo en FERIA | tecla ×5 · clic ×3 |
+
+- 4ª ronda: se eliminó el slide 9 (llamada a la acción). El carrusel queda en 8 slides y cierra con la lección 3; la leyenda pide la historia en comentarios.

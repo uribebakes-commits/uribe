@@ -46,3 +46,5 @@ Ronda 1 → 2: el 900 se veía oliva (la sombra se mezclaba con el brillo) → s
 Cambios pedidos (14/12): portada con el video de la mano agarrando cookies; slide 2 suma "Fui con 900 cookies."; sin cabecera ni pie; textos fijos desde el primer cuadro (sin animación de texto, solo se mueven los fondos); slide 5 pasa a ser la bisagra "¿Qué aprendí?".
 
 - 3ª ronda: slide 3 con "Me dio confianza ser el / ÚNICO / puesto de cookies en la feria"; lecciones 6-8 rediseñadas sin terminales (cartel real, tarjetas ✕/✓, posteos + chips).
+
+- 4ª ronda: se eliminó el slide 9 (llamada a la acción). El carrusel queda en 8 slides y cierra con la lección 3; la leyenda pide la historia en comentarios.

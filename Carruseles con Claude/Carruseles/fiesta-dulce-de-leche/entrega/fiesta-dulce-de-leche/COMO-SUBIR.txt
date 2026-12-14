@@ -1,9 +1,9 @@
-CÓMO SUBIR ESTE CARRUSEL (9 videos)
+CÓMO SUBIR ESTE CARRUSEL (8 videos)
 
 1. Pasa la carpeta al móvil sin comprimir: Google Drive, iCloud, Dropbox o AirDrop.
    (WhatsApp comprime los videos: si lo usas, mándalos como «Documento».)
    También puedes subirlo desde el ordenador en instagram.com o programarlo en Meta Business Suite.
-2. En Instagram: Crear → Publicación → elige los videos en orden, del 01 al 09.
+2. En Instagram: Crear → Publicación → elige los videos en orden, del 01 al 08.
 3. No añadas música de Instagram: el sonido ya va dentro de cada video y suena como una sola canción.
 4. Pega el texto de leyenda.txt. La portada del carrusel es el primer frame del 01.
 5. Revisa en el móvil que nada importante quede bajo el contador (arriba a la derecha) ni bajo el icono de sonido (abajo a la derecha).
