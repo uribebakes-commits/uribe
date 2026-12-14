@@ -1,61 +1,46 @@
-# BRIEF · Box navideña Uribe Bakes
+# BRIEF · Tu primer carrusel animado con Claude Code
 
 ## 1. Estrategia
-- **Qué queremos que haga la persona:** reservar la box (comentar la palabra clave → le mandamos el link por DM) → **formato:** Lista (4 sabores, misma forma en cada slide) con giro y llamada.
-- **Sentimiento en una palabra:** antojo (con un toque de urgencia: fecha límite y unidades limitadas).
-- **La frase única que defiende el carrusel:** "El regalo de Navidad ya está resuelto: 4 cookies en una caja, y solo tenés que reservarla antes del 22/12."
-- **Prueba del tema:** es un carrusel de venta de temporada, no evergreen: dentro de un año no lo busca nadie. Está bien así, el objetivo es vender esta semana (hasta el 22/12). Sí es compartible: "mirá, esto para el amigo invisible".
-- **Asumido** (lo inferí y no lo pregunté):
-  - Tema = Box navideña de 4 cookies, porque es la campaña activa del reel del 14/12.
-  - Fotos = fotogramas de `Tomas/IMG_2078_box.MOV` (están en `recursos/`). Si tenés fotos mejores, las cambio.
-  - Estilo = **Visor** (foto a sangre + movimiento de cámara: foco, corchetes, anotaciones que se trazan), porque las cookies cortadas son lo que vende; adaptado a la marca Uribe (Impact + Kepler, blanco/amarillo, sombra, sin contorno).
-  - Música = el modo tranquilo (`noche`) en vez de Synthwave, más acorde a una pastelería. Se puede cambiar.
-  - CTA = "Comentá BOX" (la palabra del tema). Los datos de reserva y retiro salen del reel: reservás hasta el 22/12, retirás el 24/12, unidades limitadas.
+- **Qué queremos que haga la persona:** guardar → **formato:** Pasos (5, cada uno necesita el anterior).
+- **Para quién:** editores que vienen de After Effects y nunca programaron.
+- **Sentimiento en una palabra:** seguro ("esto lo puedo hacer yo").
+- **La frase única que defiende el carrusel:** "No necesitás programar para animar con Claude Code: necesitás dirigir, y eso ya lo sabés hacer en After."
+- **Prueba del tema:** sí. Un editor lo guarda para cuando lo intente y se lo manda a otro editor. Se va a seguir buscando dentro de un año.
+- **Asumido** (no preguntado):
+  - Cuenta y marca: @uribebakes con `MARCA.md` de la carpeta (Impact alta, Kepler para frases, JetBrains Mono solo en terminales y rótulos de código; chocolate, crema, dorado `#C7A165` y amarillo `#FDDF0F`). El símbolo de cabecera es una cookie en vez del rayo de la skill.
+  - Portada tipográfica, sin imágenes generadas (sin Higgsfield). La única foto es la de producto en el CTA (`recursos/portada.jpg`).
+  - Voz rioplatense (vos), como pide `MARCA.md`.
+  - Música: Synthwave 80s de la skill (semilla #8492, 120 BPM).
+  - 9 slides: portada, promesa, 5 pasos, giro y llamada.
 
 ## 2. Estructura
 | # | Posición | Qué hace | Tipo de slide / recurso | Fondo |
 |---|---|---|---|---|
-| 1 | portada | hace querer abrir la caja | foto caja abierta, cookies con toppers navideños | foto |
-| 2 | promesa | paga "box" y abre el mapa de los 4 sabores | 4 pastillas numeradas con los sabores + la caja | crema |
-| 3 | desarrollo · 01 | Nutella | foto corte + anotación "relleno" trazada | foto |
-| 4 | desarrollo · 02 | Red Velvet con cheesecake | foto corte + anotación | foto |
-| 5 | desarrollo · 03 | Cacao 70% con ganache | foto corte + anotación | foto |
-| 6 | desarrollo · 04 | La clásica con muchos chips | foto corte + anotación | foto |
-| 7 | giro | no es una caja de cookies: es el regalo resuelto | solo frase, sin dispositivo | dorado `#C7A165` |
-| 8 | llamada | comentá BOX · fechas · logo | cta | chocolate + foto caja |
+| 1 | portada | hace querer animar sin After | propia: ANIMADO letra a letra + cabezal que recorre una regla de tiempo | chocolate |
+| 2 | promesa | VIDEO tachado: "es una página que se mueve sola" + mapa de 5 pasos | propia | crema |
+| 3 | paso 1 | Las reglas: CLAUDE.md = tu proyecto base de After | regla (✗/✓) · gesto brillo | chocolate |
+| 4 | paso 2 | El guion: el storyboard por tiempos = marcar el timeline | regla · gesto halo | crema |
+| 5 | paso 3 | El código: seek(t) = tu playhead | regla · gesto subrayado | chocolate |
+| 6 | paso 4 | El render: un PNG por frame = la cola de render | regla · gesto foco | crema |
+| 7 | paso 5 | La revisión: notas del 1 al 10 | regla · gesto brillo | chocolate |
+| 8 | giro | no necesitás programar: necesitás dirigir | giro | dorado |
+| 9 | llamada | comentá CARRUSEL + 4 entregables en tarjetas con icono | cta | chocolate + foto |
 
-Prueba de orden: es una Lista, los slides 3-6 pueden cambiar de lugar; cada sabor se entiende solo y tiene la misma forma (etiqueta SABOR 0N, nombre gigante, acento, una línea).
+Prueba de orden: sin reglas no hay guion que respetar, sin guion no se sabe qué codear, sin código no hay render, sin render no hay qué revisar. No se pueden cambiar de lugar.
 
 ## 3. Copy (slide a slide)
-1. **Portada** — `BOX NAVIDEÑA` (gigante) / *4 cookies para regalar* · recibo: `4 SABORES · 1 CAJA · 24/12`
-2. **Promesa** — `ADENTRO DE LA BOX` / *4 sabores, cero dudas* · pastillas: 01 Nutella · 02 Red Velvet · 03 Cacao 70% · 04 La clásica · cierre: "Y cada una con su topper navideño 🎄"
-3. **SABOR 01** — `NUTELLA` / *con gingerbread* · "Rellena de Nutella, con su galletita de jengibre arriba."
-4. **SABOR 02** — `RED VELVET` / *con cheesecake* · "Masa roja, centro cremoso de cheesecake."
-5. **SABOR 03** — `CACAO 70%` / *con ganache* · "Para los que el chocolate nunca es demasiado."
-6. **SABOR 04** — `LA CLÁSICA` / *con muchos chips* · "La NY cookie de siempre, cargada de chips."
-7. **Giro** — etiqueta: `4 SABORES · 1 CAJA` · `NO ES UNA CAJA DE COOKIES.` / *es el regalo resuelto.*
-8. **Llamada** — `COMENTÁ "BOX"` / *y te mandamos el link* · ✓ Reservás hasta el 22/12 · ✓ Retirás el 24/12 · ✓ Unidades limitadas · logo + `@uribebakes`
+1. GUÍA · CLAUDE CODE — "Tu primer carrusel" / **ANIMADO** / "con Claude Code, sin abrir After" · `5 PASOS · 1 CARPETA · 0 KEYFRAMES`
+2. "Si venís de After, pensás que esto es un" / **VIDEO** (se tacha) / "y es una página que se mueve sola" · "Claude Code no abre After Effects. Escribe una página que se mueve y le saca 30 fotos por segundo." · 1 Las reglas · 2 El guion · 3 El código · 4 El render · 5 La revisión · "El render va al final, no al principio."
+3. PASO 1 · **REGLAS** — "tu proyecto base, en un CLAUDE.md" · "Como el proyecto de After que duplicás siempre. Lo escribís una vez y Claude lo lee en cada pedido." · ✗ / ✓ · "Cada regla borra un error del primer intento."
+4. PASO 2 · **GUION** — "el storyboard, tiempo por tiempo" · "Como marcar el timeline antes de animar: el segundo, lo que se mueve y el sonido. En texto." · "Corregir una línea tarda segundos. Un render, minutos."
+5. PASO 3 · **CÓDIGO** — "una función del tiempo" · "Cada slide es un HTML con window.seek(t). Es tu playhead: le das un segundo y dibuja ese frame." · "Mismo t, mismo frame. Por eso el loop cierra."
+6. PASO 4 · **RENDER** — "Playwright saca fotos, ffmpeg las une" · "Tu cola de render, sin abrir nada: un PNG por frame, 30 fps, H.264 y su propio sonido." · "Un MP4 por slide. Nunca uno solo."
+7. PASO 5 · **REVISIÓN** — "notas del 1 al 10, hasta llegar a 8" · "Hoja de contactos, prueba de loop y una nota por criterio. Corregís los 3 peores y repetís." · "Lo que no se revisa, se publica con errores."
+8. REGLAS · GUION · CÓDIGO · RENDER · REVISIÓN — "No necesitás saber" / "programar." / "Necesitás saber" / **DIRIGIR.** · "Los cinco pasos ya los hacés en After." / "Ahora los escribís en vez de arrastrarlos."
+9. Somos Uribe Bakes — "comentá" **CARRUSEL** "y te mando todo esto:" · CLAUDE.md (las reglas, listas para pegar) · Los 7 prompts (del pedido al render) · Plantilla seek(t) (un slide que se anima solo) · La guía completa (paso a paso, con ejemplos) · "TENÉS QUE SEGUIRNOS PARA RECIBIRLO"
 
 ## 4. Leyenda (va en leyenda.txt)
-¿Ya sabés qué regalar esta Navidad? Te lo dejamos en una caja.
-
-Todos los años pasa lo mismo: llega el 24 y el regalo se compra a las apuradas. Este año lo resolvés con una reserva.
-
-Adentro de la box van 4 cookies, cada una con su topper navideño.
-
-Nutella, con un gingerbread arriba.
-
-Red Velvet con centro de cheesecake.
-
-Cacao 70% con ganache, para los fanáticos del chocolate.
-
-Y la clásica, nuestra NY cookie cargada de chips.
-
-Viene lista para regalar, con packaging navideño. Solo la retirás y la llevás a la mesa. 🎄
-
-Reservás hasta el 22/12 y la retirás el 24/12. Las unidades son limitadas.
-
-Comentá BOX y te mandamos el link para reservar la tuya.
+Ver `leyenda.txt`.
 
 ## 5. Notas (la rúbrica de referencias/critica.md, por ronda)
 | Ronda | Ritmo | Movimiento | Jerarquía | Creatividad | Portada | Lectura en móvil | Loop | Sonido |

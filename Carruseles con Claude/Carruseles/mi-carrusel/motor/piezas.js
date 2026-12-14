@@ -4,15 +4,15 @@
 (function () {
   const M = window.MOTOR;
   const V = (window.V = {});
-  M.marca({ usuario: '@viegasestudio', lema: 'edición · motion · ia' });
+  M.marca({ usuario: '@uribebakes', lema: 'ny cookies · bs as' });
 
   V.FUENTES = ['400 100px Anton', '600 100px Rajdhani', '700 100px Rajdhani', '500 20px "JetBrains Mono"', '700 20px "JetBrains Mono"'];
-  V.C = { noche: '#0B0614', violeta: '#7C3AED', lavanda: '#EFE9FA', tinta: '#150A24', oro: '#F2C84B', claro: '#F1EEFB', lila: '#B8A8D0' };
+  V.C = { noche: '#1E130D', violeta: '#C7A165', lavanda: '#F5EEE3', tinta: '#2A1A10', oro: '#FDDF0F', claro: '#FFF8EE', lila: '#D9C3A0' };
   // colores por tema: una cor principal + un acento por slide (oro sobre oscuro, violeta sobre claro)
   V.tema = (t) => ({
-    noche:   { fondo: V.C.noche, tx: V.C.claro, mudo: 'rgba(241,238,251,.66)', acento: V.C.oro, acentoTx: V.C.tinta, carta: V.C.claro, cartaTx: V.C.tinta, banda: '#DCD2EE', cartaMudo: 'rgba(21,10,36,.6)', fio: 'rgba(241,238,251,.22)' },
-    lavanda: { fondo: V.C.lavanda, tx: V.C.tinta, mudo: 'rgba(21,10,36,.62)', acento: V.C.violeta, acentoTx: V.C.claro, carta: V.C.noche, cartaTx: V.C.claro, banda: '#221839', cartaMudo: 'rgba(241,238,251,.62)', fio: 'rgba(21,10,36,.22)' },
-    violeta: { fondo: V.C.violeta, tx: V.C.claro, mudo: 'rgba(241,238,251,.8)', acento: V.C.oro, acentoTx: V.C.tinta, carta: V.C.noche, cartaTx: V.C.claro, banda: '#221839', cartaMudo: 'rgba(241,238,251,.62)', fio: 'rgba(241,238,251,.3)' },
+    noche:   { fondo: V.C.noche, tx: V.C.claro, mudo: 'rgba(255,248,238,.66)', acento: V.C.oro, acentoTx: V.C.tinta, carta: V.C.claro, cartaTx: V.C.tinta, banda: '#E8DCC8', cartaMudo: 'rgba(42,26,16,.6)', fio: 'rgba(255,248,238,.22)' },
+    lavanda: { fondo: V.C.lavanda, tx: V.C.tinta, mudo: 'rgba(42,26,16,.62)', acento: '#9A7232', acentoTx: V.C.claro, carta: V.C.noche, cartaTx: V.C.claro, banda: '#3A271A', cartaMudo: 'rgba(255,248,238,.62)', fio: 'rgba(42,26,16,.22)' },
+    violeta: { fondo: V.C.violeta, tx: V.C.tinta, mudo: 'rgba(42,26,16,.72)', acento: V.C.noche, acentoTx: V.C.oro, carta: V.C.noche, cartaTx: V.C.claro, banda: '#3A271A', cartaMudo: 'rgba(255,248,238,.62)', fio: 'rgba(255,248,238,.3)' },
   })[t];
 
   // ---------- fondo: color plano + la rejilla de 60 px de la marca + grano con semilla ----------
@@ -23,14 +23,14 @@
     const g = cv.getContext('2d');
     g.fillStyle = c.fondo; g.fillRect(0, 0, M.W, M.H);
     if (t === 'noche') { // la luz violeta de la marca, contenida, en una esquina
-      const r = g.createRadialGradient(930, 90, 0, 930, 90, 760); r.addColorStop(0, 'rgba(124,58,237,.30)'); r.addColorStop(1, 'rgba(124,58,237,0)');
+      const r = g.createRadialGradient(930, 90, 0, 930, 90, 760); r.addColorStop(0, 'rgba(199,161,101,.30)'); r.addColorStop(1, 'rgba(199,161,101,0)');
       g.fillStyle = r; g.fillRect(0, 0, M.W, M.H);
     }
-    g.fillStyle = t === 'lavanda' ? 'rgba(124,58,237,.075)' : t === 'violeta' ? 'rgba(255,255,255,.075)' : 'rgba(168,85,247,.09)';
+    g.fillStyle = t === 'lavanda' ? 'rgba(199,161,101,.075)' : t === 'violeta' ? 'rgba(255,255,255,.075)' : 'rgba(199,161,101,.09)';
     for (let x = 0; x <= M.W; x += 60) g.fillRect(x, 0, 1, M.H);
     for (let y = 15; y <= M.H; y += 60) g.fillRect(0, y, M.W, 1);
     if (t !== 'lavanda') { // viñeta de las presentaciones: los bordes caen a negro, el centro respira
-      const v = g.createRadialGradient(540, 620, 280, 540, 675, 1000); v.addColorStop(0, 'rgba(4,2,10,0)'); v.addColorStop(1, `rgba(4,2,10,${t === 'violeta' ? 0.42 : 0.6})`);
+      const v = g.createRadialGradient(540, 620, 280, 540, 675, 1000); v.addColorStop(0, 'rgba(10,6,3,0)'); v.addColorStop(1, `rgba(10,6,3,${t === 'violeta' ? 0.42 : 0.6})`);
       g.fillStyle = v; g.fillRect(0, 0, M.W, M.H);
     }
     q.prepend(cv);
@@ -41,11 +41,11 @@
   // ---------- el rayo (la marca, plano: sin brillo) ----------
   V.rayo = (parent, size, color, style) => {
     const d = M.el(parent, 'div', 'abs', null, Object.assign({ width: size + 'px', height: size + 'px' }, style || {}));
-    d.innerHTML = `<svg viewBox="0 0 24 24" width="${size}" height="${size}"><path d="M13.6 1.5 3.4 14h7.3l-1.6 8.5L20.6 9.6h-7.4l.4-8.1z" fill="${color}"/></svg>`;
+    d.innerHTML = `<svg viewBox="0 0 24 24" width="${size}" height="${size}"><path fill-rule="evenodd" d="M12 2a10 10 0 1 1 0 20a10 10 0 1 1 0-20zM8 6.6a1.7 1.7 0 1 0 0 3.4a1.7 1.7 0 1 0 0-3.4zM14.8 8.4a1.4 1.4 0 1 0 0 2.8a1.4 1.4 0 1 0 0-2.8zM9.6 13.4a1.8 1.8 0 1 0 0 3.6a1.8 1.8 0 1 0 0-3.6zM15.6 14.6a1.3 1.3 0 1 0 0 2.6a1.3 1.3 0 1 0 0-2.6z" fill="${color}"/></svg>`;
     return d;
   };
-  // cabecera: rayo + VIEGAS ESTUDIO a la izquierda (la esquina derecha queda libre para el contador)
-  V.cab = (q, c, txt = 'VIEGAS ESTUDIO', extra) => {
+  // cabecera: rayo + URIBE BAKES a la izquierda (la esquina derecha queda libre para el contador)
+  V.cab = (q, c, txt = 'URIBE BAKES', extra) => {
     V.rayo(q, 30, c.acento, { left: '66px', top: '55px' });
     const e = V.linea(q, 'mono', txt, { x: 104, base: 81 }, { fontSize: '19px', color: c.tx, letterSpacing: '.16em', fontWeight: 700 });
     if (extra) V.linea(q, 'mono', extra, { x: 104 + e.offsetWidth + 26, base: 81 }, { fontSize: '19px', color: c.mudo, letterSpacing: '.12em' });
@@ -241,8 +241,8 @@
   V.ventana = (q, { x, y, w, h, titulo, tema }) => {
     const osc = tema !== 'lavanda';
     const C = osc
-      ? { bg: '#1A1328', barra: '#221A33', borde: 'rgba(255,255,255,.10)', tx: '#F1EEFB', mudo: 'rgba(241,238,251,.52)', sombra: '0 34px 70px -24px rgba(0,0,0,.9)' }
-      : { bg: '#FFFFFF', barra: '#F5F2FB', borde: 'rgba(21,10,36,.10)', tx: '#150A24', mudo: 'rgba(21,10,36,.5)', sombra: '0 30px 60px -26px rgba(76,29,149,.42)' };
+      ? { bg: '#2A1C13', barra: '#332317', borde: 'rgba(255,255,255,.10)', tx: '#FFF8EE', mudo: 'rgba(255,248,238,.52)', sombra: '0 34px 70px -24px rgba(0,0,0,.9)' }
+      : { bg: '#FFFFFF', barra: '#FBF6EE', borde: 'rgba(42,26,16,.10)', tx: '#2A1A10', mudo: 'rgba(42,26,16,.5)', sombra: '0 30px 60px -26px rgba(120,86,40,.42)' };
     const el = M.el(q, 'div', 'abs', null, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px', borderRadius: '16px', background: C.bg, border: `1px solid ${C.borde}`, boxShadow: C.sombra, overflow: 'hidden', transformOrigin: '50% 60%' });
     const bar = M.el(el, 'div', null, null, { height: '40px', background: C.barra, borderBottom: `1px solid ${C.borde}`, position: 'relative' });
     ['#FF5F57', '#FEBC2E', '#28C840'].forEach((col, i) => M.el(bar, 'div', null, null, { position: 'absolute', left: (18 + i * 22) + 'px', top: '13px', width: '13px', height: '13px', borderRadius: '50%', background: col }));
@@ -265,9 +265,9 @@
   // Cada recurso se pinta una vez, ya desenfocado, y en cada frame solo se coloca: rápido y determinista.
   V.escena = (q, { tema, dur, semilla = 1, orbes = 3, bokeh = 8, fondo = [], frente = [], ondas = [], halos = [], focos = [] }) => {
     const r = M.azar(semilla * 131 + 7);
-    const PAL = tema === 'lavanda' ? { v: '124,58,237', l: '167,139,250', o: '214,160,30', tx: '21,10,36', av: 0.16 }
-      : tema === 'violeta' ? { v: '76,29,149', l: '216,180,254', o: '242,200,75', tx: '241,238,251', av: 0.32 }
-      : { v: '124,58,237', l: '192,132,252', o: '242,200,75', tx: '241,238,251', av: 0.34 };
+    const PAL = tema === 'lavanda' ? { v: '199,161,101', l: '214,180,120', o: '214,160,30', tx: '42,26,16', av: 0.16, b: '199,161,101' }
+      : tema === 'violeta' ? { v: '120,86,40', l: '240,220,180', o: '253,223,15', tx: '255,248,238', av: 0.32, b: '255,244,220' }
+      : { v: '199,161,101', l: '214,180,120', o: '253,223,15', tx: '255,248,238', av: 0.34, b: '226,190,130' };
     const mk = () => { const cv = document.createElement('canvas'); cv.width = M.W; cv.height = M.H; cv.className = 'abs'; cv.style.cssText = 'left:0;top:0;pointer-events:none'; return cv; };
     const cvF = mk(), cvR = mk();
     q.insertBefore(cvF, q.firstChild ? q.firstChild.nextSibling : null);
@@ -276,12 +276,12 @@
       cv.width = Math.ceil(w + 2 * pad); cv.height = Math.ceil(h + 2 * pad);
       const g = cv.getContext('2d'); if (blur > 0) g.filter = `blur(${blur}px)`; g.translate(pad, pad); draw(g); return { cv, pad };
     };
-    const RAYO = new Path2D('M13.6 1.5 3.4 14h7.3l-1.6 8.5L20.6 9.6h-7.4l.4-8.1z');
+    const RAYO = new Path2D('M12 2a10 10 0 1 1 0 20a10 10 0 1 1 0-20zM8 6.6a1.7 1.7 0 1 0 0 3.4a1.7 1.7 0 1 0 0-3.4zM14.8 8.4a1.4 1.4 0 1 0 0 2.8a1.4 1.4 0 1 0 0-2.8zM9.6 13.4a1.8 1.8 0 1 0 0 3.6a1.8 1.8 0 1 0 0-3.6zM15.6 14.6a1.3 1.3 0 1 0 0 2.6a1.3 1.3 0 1 0 0-2.6z');
     const rr = (g, x, y, w, h, rad) => { g.beginPath(); g.roundRect(x, y, w, h, rad); };
     const DIB = {
       numero: (p) => { const g0 = document.createElement('canvas').getContext('2d'); g0.font = `400 ${p.fs}px Anton`; const w = g0.measureText(p.txt).width;
         return sprite(w, p.fs, p.blur, (g) => { g.font = `400 ${p.fs}px Anton`; g.lineWidth = p.lw || 3; g.strokeStyle = `rgba(${PAL.tx},${p.a ?? 0.14})`; g.strokeText(p.txt, 0, p.fs * 0.88); }); },
-      rayo: (p) => sprite(p.size, p.size, p.blur, (g) => { g.scale(p.size / 24, p.size / 24); g.fillStyle = p.col || `rgba(${PAL.o},${p.a ?? 0.9})`; g.fill(RAYO); }),
+      rayo: (p) => sprite(p.size, p.size, p.blur, (g) => { g.scale(p.size / 24, p.size / 24); g.fillStyle = p.col || `rgba(${PAL.o},${p.a ?? 0.9})`; g.fill(RAYO, 'evenodd'); }),
       clips: (p) => sprite(p.w, 70, p.blur, (g) => { const ws = [0.22, 0.12, 0.3, 0.16, 0.2]; let x = 0;
         ws.forEach((f, i) => { const w = p.w * f - 8; rr(g, x, 8, w, 54, 10); g.fillStyle = `rgba(${i % 2 ? PAL.l : PAL.v},${p.a ?? 0.55})`; g.fill(); x += w + 8; });
         g.fillStyle = `rgba(${PAL.o},.95)`; g.fillRect(p.w * 0.38, 0, 5, 70); }),
@@ -290,7 +290,7 @@
       ventana: (p) => sprite(p.w, p.h, p.blur, (g) => { rr(g, 0, 0, p.w, p.h, 18); g.fillStyle = `rgba(${PAL.tx},.06)`; g.fill(); g.strokeStyle = `rgba(${PAL.tx},.2)`; g.lineWidth = 2; g.stroke();
         [0, 1, 2].forEach((i) => { g.fillStyle = `rgba(${i === 0 ? PAL.o : PAL.l},.7)`; g.beginPath(); g.arc(24 + i * 22, 22, 6, 0, 7); g.fill(); });
         [0.7, 0.45, 0.6, 0.3].forEach((f, i) => { g.fillStyle = `rgba(${PAL.tx},${0.18 - i * 0.02})`; g.fillRect(24, 58 + i * 34, (p.w - 48) * f, 12); }); }),
-      cursor: (p) => sprite(40 * p.k, 56 * p.k, p.blur, (g) => { g.scale(p.k, p.k); g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 44); g.lineTo(11, 33); g.lineTo(19, 52); g.lineTo(27, 48); g.lineTo(19, 30); g.lineTo(34, 30); g.closePath(); g.fillStyle = '#fff'; g.fill(); g.lineWidth = 3; g.strokeStyle = '#150A24'; g.stroke(); }),
+      cursor: (p) => sprite(40 * p.k, 56 * p.k, p.blur, (g) => { g.scale(p.k, p.k); g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 44); g.lineTo(11, 33); g.lineTo(19, 52); g.lineTo(27, 48); g.lineTo(19, 30); g.lineTo(34, 30); g.closePath(); g.fillStyle = '#fff'; g.fill(); g.lineWidth = 3; g.strokeStyle = '#2A1A10'; g.stroke(); }),
       onda: (p) => sprite(p.n * 11, 120, p.blur, (g) => { for (let i = 0; i < p.n; i++) { const h = 14 + 96 * Math.abs(Math.sin(i * 0.55) * Math.cos(i * 0.21)); g.fillStyle = `rgba(${PAL.l},${p.a ?? 0.5})`; rr(g, i * 11, 60 - h / 2, 6, h, 3); g.fill(); } }),
       frames: (p) => sprite(330, 190, p.blur, (g) => { [-7, 0, 7].forEach((rot, i) => { g.save(); g.translate(55 + i * 110, 95); g.rotate((rot * Math.PI) / 180); rr(g, -45, -56, 90, 112, 8); g.fillStyle = `rgba(${i === 1 ? PAL.o : PAL.v},${p.a ?? 0.5})`; g.fill(); g.fillStyle = `rgba(${PAL.tx},.35)`; g.fillRect(-32, 20, 50, 8); g.restore(); }); }),
       punto: (p) => sprite(p.r * 2, p.r * 2, p.blur, (g) => { g.fillStyle = p.col; g.beginPath(); g.arc(p.r, p.r, p.r, 0, 7); g.fill(); }),
@@ -299,10 +299,10 @@
     const pon = (p, capa) => { const s = DIB[p.t](p); items.push({ s, capa, x: p.x, y: p.y, prof: p.prof ?? 0.6, dir: p.dir || [(r() - 0.5) * 2, -0.6 - r() * 0.4] }); };
     // orbes: la luz de las presentaciones (gradiente radial, se mueven despacio)
     const orbs = [];
-    for (let i = 0; i < orbes; i++) orbs.push({ x: 120 + r() * 840, y: 100 + r() * 1150, rad: 300 + r() * 220, col: i % 3 === 2 ? PAL.o : i % 2 ? PAL.l : PAL.v, a: (i % 3 === 2 ? 0.45 : 1) * PAL.av, dir: [(r() - 0.5) * 160, (r() - 0.5) * 120] });
+    for (let i = 0; i < orbes; i++) orbs.push({ x: 120 + r() * 840, y: 100 + r() * 1150, rad: 300 + r() * 220, col: i % 3 === 2 ? (PAL.b || PAL.o) : i % 2 ? PAL.l : PAL.v, a: (i % 3 === 2 ? 0.45 : 1) * PAL.av, dir: [(r() - 0.5) * 160, (r() - 0.5) * 120] });
     for (let i = 0; i < bokeh; i++) {
-      const rad = 10 + r() * 60, blur = 6 + r() * 20, col = [PAL.v, PAL.l, PAL.o][Math.floor(r() * 3)];
-      pon({ t: 'punto', r: rad, blur, col: `rgba(${col},${(0.25 + r() * 0.35).toFixed(2)})`, x: r() * 1080, y: r() * 1350, prof: 0.4 + r() * 0.8 }, 'fondo');
+      const rad = 10 + r() * 60, blur = 6 + r() * 20, col = [PAL.v, PAL.l, PAL.b || PAL.o][Math.floor(r() * 3)];
+      pon({ t: 'punto', r: rad, blur, col: `rgba(${col},${(0.16 + r() * 0.24).toFixed(2)})`, x: r() * 1080, y: r() * 1350, prof: 0.4 + r() * 0.8 }, 'fondo');
     }
     fondo.forEach((p) => pon(p, 'fondo')); frente.forEach((p) => pon(p, 'frente'));
     let ultimo = null;

@@ -1,0 +1,19 @@
+Si sabés animar en After Effects, ya sabés hacer un carrusel animado. Te falta cambiar de herramienta, no de oficio.
+
+El error de casi todos es pedirle a Claude "hacé un carrusel" y esperar que salga perfecto. Sale algo, pero con los mismos errores de siempre: todo entra con fade y el loop salta.
+
+Paso 1, las reglas. Un CLAUDE.md en la carpeta, como tu proyecto base de After. Lo escribís una vez y se respeta siempre.
+
+Paso 2, el guion. Un storyboard por tiempos antes de tocar código. Corregir una línea es gratis.
+
+Paso 3, el código. Cada slide es una página con window.seek(t), que funciona como tu playhead.
+
+Paso 4, el render. Chrome sin ventana saca un PNG por frame y ffmpeg arma el MP4 a 30 fps.
+
+Paso 5, la revisión. Nota del 1 al 10 por criterio y corregís hasta llegar a 8.
+
+Un dato que no está en los slides: cada slide dura 4, 6 u 8 segundos, compases enteros a 120 BPM, para que la música siga de un slide al otro como una sola canción.
+
+No necesitás saber programar. Necesitás saber dirigir.
+
+Comentá CARRUSEL y te mando el CLAUDE.md, los 7 prompts, la plantilla de seek(t) y la guía completa.

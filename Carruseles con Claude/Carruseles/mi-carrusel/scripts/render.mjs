@@ -25,7 +25,7 @@ const candidatos = [process.env.CHROME_PATH,
 const chrome = candidatos.find((p) => fs.existsSync(p));
 
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
-  '.webp': 'image/webp', '.svg': 'image/svg+xml', '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.json': 'application/json', '.wav': 'audio/wav', '.mp4': 'video/mp4' };
+  '.webp': 'image/webp', '.svg': 'image/svg+xml', '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.otf': 'font/otf', '.json': 'application/json', '.wav': 'audio/wav', '.mp4': 'video/mp4' };
 const dos = (n) => String(n).padStart(2, '0');
 const cuatro = (n) => String(n).padStart(4, '0');
 const slides = () => fs.readdirSync(path.join(RAIZ, 'slides')).map((f) => f.match(/^slide-(\d+)\.html$/)).filter(Boolean).map((m) => m[1]).sort();

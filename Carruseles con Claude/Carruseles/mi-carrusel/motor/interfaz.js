@@ -51,8 +51,8 @@
     texto: '<path d="M14 16h36M32 16v36M24 52h16"/>',
   };
   UI.DEGRADADOS = {
-    coral: ['#FF9466', '#E8613C'], violeta: ['#B69CFF', '#7C3AED'], azul: ['#8FD3FF', '#3B7BF6'], verde: ['#7EEBC0', '#10B981'],
-    rosa: ['#FFB1D8', '#EC4899'], ambar: ['#FFD86B', '#F59E0B'], grafito: ['#55555F', '#1D1D1F'], noche: ['#2E1F52', '#0B0614'], turquesa: ['#7DF0DD', '#14B8A6'],
+    coral: ['#FF9466', '#E8613C'], violeta: ['#B69CFF', '#C7A165'], azul: ['#8FD3FF', '#3B7BF6'], verde: ['#7EEBC0', '#10B981'],
+    rosa: ['#FFB1D8', '#EC4899'], ambar: ['#FFD86B', '#F59E0B'], grafito: ['#55555F', '#1D1D1F'], noche: ['#2E1F52', '#1E130D'], turquesa: ['#7DF0DD', '#14B8A6'],
   };
   // icono de app: squircle con degradado, brillo arriba, sombra del color y el glifo en blanco
   UI.icono = (q, nombre, { x, y, size = 180, grad = 'coral', trazo = '#FFFFFF', glifo } = {}) => {

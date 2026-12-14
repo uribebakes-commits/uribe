@@ -1,0 +1,425 @@
+{
+ "bpm": 120,
+ "tiempo_s": 0.5,
+ "compas_s": 2,
+ "slides": [
+  {
+   "slide": 1,
+   "duracion_s": 8,
+   "compases": 4,
+   "desde_compas": 1,
+   "golpes": [
+    {
+     "t": 0.5,
+     "tipo": "barrido",
+     "que": "entra el texto"
+    },
+    {
+     "t": 1,
+     "tipo": "barrido",
+     "que": "entra la palabra"
+    },
+    {
+     "t": 2,
+     "tipo": "brillo",
+     "que": "brillo en ANIMADO"
+    },
+    {
+     "t": 2.5,
+     "tipo": "barrido",
+     "que": "el cabezal recorre la regla",
+     "ganancia": 0.7
+    },
+    {
+     "t": 5,
+     "tipo": "barrido",
+     "que": "rebobina",
+     "ganancia": 0.5
+    },
+    {
+     "t": 5.5,
+     "tipo": "clic",
+     "que": "5 pasos",
+     "ganancia": 0.6
+    },
+    {
+     "t": 6,
+     "tipo": "clic",
+     "que": "1 carpeta",
+     "ganancia": 0.6
+    },
+    {
+     "t": 6.5,
+     "tipo": "clic",
+     "que": "0 keyframes",
+     "ganancia": 0.6
+    }
+   ]
+  },
+  {
+   "slide": 2,
+   "duracion_s": 6,
+   "compases": 3,
+   "desde_compas": 5,
+   "golpes": [
+    {
+     "t": 0.5,
+     "tipo": "barrido",
+     "que": "entra el texto"
+    },
+    {
+     "t": 1,
+     "tipo": "barrido",
+     "que": "VIDEO se enfoca"
+    },
+    {
+     "t": 2,
+     "tipo": "barrido",
+     "que": "se dibuja el tachado"
+    },
+    {
+     "t": 2.5,
+     "tipo": "campana",
+     "que": "luz detrás de VIDEO",
+     "ganancia": 0.7
+    },
+    {
+     "t": 3.5,
+     "tipo": "clic",
+     "que": "entran los pasos",
+     "ganancia": 0.5
+    },
+    {
+     "t": 4.5,
+     "tipo": "clic",
+     "que": "cierre",
+     "ganancia": 0.5
+    }
+   ]
+  },
+  {
+   "slide": 3,
+   "duracion_s": 6,
+   "compases": 3,
+   "desde_compas": 8,
+   "golpes": [
+    {
+     "t": 0.5,
+     "tipo": "barrido",
+     "que": "entra la píldora",
+     "ganancia": 0.6
+    },
+    {
+     "t": 1,
+     "tipo": "barrido",
+     "que": "entra la palabra"
+    },
+    {
+     "t": 2,
+     "tipo": "brillo",
+     "que": "gesto de énfasis",
+     "ganancia": 0.8
+    },
+    {
+     "t": 2.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 3.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 4.5,
+     "tipo": "clic",
+     "que": "entra la barra"
+    }
+   ]
+  },
+  {
+   "slide": 4,
+   "duracion_s": 6,
+   "compases": 3,
+   "desde_compas": 11,
+   "golpes": [
+    {
+     "t": 0.5,
+     "tipo": "barrido",
+     "que": "entra la píldora",
+     "ganancia": 0.6
+    },
+    {
+     "t": 1,
+     "tipo": "barrido",
+     "que": "entra la palabra"
+    },
+    {
+     "t": 2,
+     "tipo": "campana",
+     "que": "gesto de énfasis",
+     "ganancia": 0.8
+    },
+    {
+     "t": 2.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 3.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 4.5,
+     "tipo": "clic",
+     "que": "entra la barra"
+    }
+   ]
+  },
+  {
+   "slide": 5,
+   "duracion_s": 6,
+   "compases": 3,
+   "desde_compas": 14,
+   "golpes": [
+    {
+     "t": 0.5,
+     "tipo": "barrido",
+     "que": "entra la píldora",
+     "ganancia": 0.6
+    },
+    {
+     "t": 1,
+     "tipo": "barrido",
+     "que": "entra la palabra"
+    },
+    {
+     "t": 2,
+     "tipo": "barrido",
+     "que": "gesto de énfasis",
+     "ganancia": 0.8
+    },
+    {
+     "t": 2.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 3.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 4.5,
+     "tipo": "clic",
+     "que": "entra la barra"
+    }
+   ]
+  },
+  {
+   "slide": 6,
+   "duracion_s": 6,
+   "compases": 3,
+   "desde_compas": 17,
+   "golpes": [
+    {
+     "t": 0.5,
+     "tipo": "barrido",
+     "que": "entra la píldora",
+     "ganancia": 0.6
+    },
+    {
+     "t": 1,
+     "tipo": "barrido",
+     "que": "entra la palabra"
+    },
+    {
+     "t": 2,
+     "tipo": "barrido",
+     "que": "gesto de énfasis",
+     "ganancia": 0.8
+    },
+    {
+     "t": 2.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 3.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 4.5,
+     "tipo": "clic",
+     "que": "entra la barra"
+    }
+   ]
+  },
+  {
+   "slide": 7,
+   "duracion_s": 6,
+   "compases": 3,
+   "desde_compas": 20,
+   "golpes": [
+    {
+     "t": 0.5,
+     "tipo": "barrido",
+     "que": "entra la píldora",
+     "ganancia": 0.6
+    },
+    {
+     "t": 1,
+     "tipo": "barrido",
+     "que": "entra la palabra"
+    },
+    {
+     "t": 2,
+     "tipo": "brillo",
+     "que": "gesto de énfasis",
+     "ganancia": 0.8
+    },
+    {
+     "t": 2.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 3.5,
+     "tipo": "tecla",
+     "que": "escribe"
+    },
+    {
+     "t": 4.5,
+     "tipo": "clic",
+     "que": "entra la barra"
+    }
+   ]
+  },
+  {
+   "slide": 8,
+   "duracion_s": 6,
+   "compases": 3,
+   "desde_compas": 23,
+   "golpes": [
+    {
+     "t": 0.5,
+     "tipo": "barrido",
+     "que": "entra el texto"
+    },
+    {
+     "t": 1.5,
+     "tipo": "barrido",
+     "que": "entra la palabra"
+    },
+    {
+     "t": 3,
+     "tipo": "brillo",
+     "que": "brillo en la palabra"
+    },
+    {
+     "t": 3.5,
+     "tipo": "clic",
+     "que": "recorre las palabras",
+     "ganancia": 0.5
+    },
+    {
+     "t": 4,
+     "tipo": "clic",
+     "que": "recorre las palabras",
+     "ganancia": 0.5
+    }
+   ]
+  },
+  {
+   "slide": 9,
+   "duracion_s": 8,
+   "compases": 4,
+   "desde_compas": 26,
+   "golpes": [
+    {
+     "t": 0.5,
+     "tipo": "clic",
+     "que": "selecciona"
+    },
+    {
+     "t": 1,
+     "tipo": "barrido",
+     "que": "borra la palabra",
+     "ganancia": 0.6
+    },
+    {
+     "t": 1.5,
+     "tipo": "tecla",
+     "que": "letra"
+    },
+    {
+     "t": 1.75,
+     "tipo": "tecla",
+     "que": "letra"
+    },
+    {
+     "t": 2,
+     "tipo": "tecla",
+     "que": "letra"
+    },
+    {
+     "t": 2.25,
+     "tipo": "tecla",
+     "que": "letra"
+    },
+    {
+     "t": 2.5,
+     "tipo": "tecla",
+     "que": "letra"
+    },
+    {
+     "t": 2.75,
+     "tipo": "tecla",
+     "que": "letra"
+    },
+    {
+     "t": 3,
+     "tipo": "tecla",
+     "que": "letra"
+    },
+    {
+     "t": 3.25,
+     "tipo": "tecla",
+     "que": "letra"
+    },
+    {
+     "t": 3.5,
+     "tipo": "brillo",
+     "que": "brillo en la palabra"
+    },
+    {
+     "t": 4,
+     "tipo": "clic",
+     "que": "entra la tarjeta 1",
+     "ganancia": 0.5
+    },
+    {
+     "t": 4.5,
+     "tipo": "clic",
+     "que": "entra la tarjeta 2",
+     "ganancia": 0.5
+    },
+    {
+     "t": 5,
+     "tipo": "clic",
+     "que": "entra la tarjeta 3",
+     "ganancia": 0.5
+    },
+    {
+     "t": 5.5,
+     "tipo": "clic",
+     "que": "entra la tarjeta 4",
+     "ganancia": 0.5
+    }
+   ]
+  }
+ ],
+ "compases_total": 29
+}

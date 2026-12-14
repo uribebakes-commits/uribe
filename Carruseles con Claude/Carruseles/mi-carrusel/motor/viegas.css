@@ -1,21 +1,21 @@
 /* viegas.css · la base del lienzo y la marca Viegas Estudio. Un slide = 1080×1350.
    60-30-10: noche · violeta · oro. Anton (alta) · Rajdhani (quieta) · JetBrains Mono (etiqueta). */
-@font-face { font-family: 'Anton'; src: url('../fuentes/anton-400.woff2') format('woff2'); font-weight: 400; }
-@font-face { font-family: 'Rajdhani'; src: url('../fuentes/rajdhani-600.woff2') format('woff2'); font-weight: 600; }
-@font-face { font-family: 'Rajdhani'; src: url('../fuentes/rajdhani-700.woff2') format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Anton'; src: url('../fuentes/Impact.ttf') format('truetype'); font-weight: 400; }
+@font-face { font-family: 'Rajdhani'; src: url('../fuentes/KeplerStdBoldScnItCapt.otf') format('opentype'); font-weight: 600; }
+@font-face { font-family: 'Rajdhani'; src: url('../fuentes/KeplerStdBoldScnItCapt.otf') format('opentype'); font-weight: 700; }
 @font-face { font-family: 'JetBrains Mono'; src: url('../fuentes/jetbrainsmono-500.woff') format('woff'); font-weight: 500; }
 @font-face { font-family: 'JetBrains Mono'; src: url('../fuentes/jetbrainsmono-700.woff') format('woff'); font-weight: 700; }
 
 :root {
-  --noche: #0B0614; --violeta: #7C3AED; --lavanda: #EFE9FA; --tinta: #150A24; --oro: #F2C84B; --claro: #F1EEFB; --lila: #B8A8D0;
-  --mudo: rgba(241,238,251,.66);
+  --noche: #1E130D; --violeta: #C7A165; --lavanda: #F5EEE3; --tinta: #2A1A10; --oro: #FDDF0F; --claro: #FFF8EE; --lila: #D9C3A0;
+  --mudo: rgba(255,248,238,.66);
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: 1080px; height: 1350px; overflow: hidden; background: #000; }
 body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; font-kerning: normal; font-family: 'Rajdhani', sans-serif; }
 
 #lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; overflow: hidden; color: var(--claro); }
-#lienzo.lavanda { color: var(--tinta); --mudo: rgba(21,10,36,.62); }
+#lienzo.lavanda { color: var(--tinta); --mudo: rgba(42,26,16,.62); }
 .abs { position: absolute; }
 canvas.capa { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; }
 

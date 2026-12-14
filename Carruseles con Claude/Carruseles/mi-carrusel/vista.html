@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>mi-carrusel · vista</title>
+<style>body{margin:0;padding:28px;background:#0B0614;color:#F1EEFB;font:16px/1.5 system-ui,sans-serif}
+h2{font:600 13px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#B8A8D0;margin:26px 0 12px}
+.fila{display:flex;gap:12px;overflow-x:auto;padding-bottom:10px}figure{margin:0;flex:none}
+img,video{width:360px;aspect-ratio:4/5;display:block;border-radius:12px;background:#1A1328}figcaption{color:#8676A6;font:12px ui-monospace,monospace;margin-top:6px}
+button{background:#F2C84B;color:#150A24;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer}pre{white-space:pre-wrap;max-width:760px;color:#D8D0EC}</style></head>
+<body><h1 style="font-size:20px;margin:0">mi-carrusel</h1>
+<h2>Estático</h2><div class="fila"><figure><img src="resultados/estatico/slide-01.png"><figcaption>01</figcaption></figure><figure><img src="resultados/estatico/slide-02.png"><figcaption>02</figcaption></figure><figure><img src="resultados/estatico/slide-03.png"><figcaption>03</figcaption></figure><figure><img src="resultados/estatico/slide-04.png"><figcaption>04</figcaption></figure><figure><img src="resultados/estatico/slide-05.png"><figcaption>05</figcaption></figure><figure><img src="resultados/estatico/slide-06.png"><figcaption>06</figcaption></figure><figure><img src="resultados/estatico/slide-07.png"><figcaption>07</figcaption></figure><figure><img src="resultados/estatico/slide-08.png"><figcaption>08</figcaption></figure><figure><img src="resultados/estatico/slide-09.png"><figcaption>09</figcaption></figure></div>
+<h2>Animado</h2><div class="fila"></div>
+<p><button onclick="document.querySelectorAll('video').forEach(v=>{v.muted=false;v.currentTime=0;v.play()})">Reproducir todos con sonido</button></p>
+<h2>Leyenda</h2><pre>Si sabés animar en After Effects, ya sabés hacer un carrusel animado. Te falta cambiar de herramienta, no de oficio.
+
+El error de casi todos es pedirle a Claude &quot;hacé un carrusel&quot; y esperar que salga perfecto. Sale algo, pero con los mismos errores de siempre: todo entra con fade y el loop salta.
+
+Paso 1, las reglas. Un CLAUDE.md en la carpeta, como tu proyecto base de After. Lo escribís una vez y se respeta siempre.
+
+Paso 2, el guion. Un storyboard por tiempos antes de tocar código. Corregir una línea es gratis.
+
+Paso 3, el código. Cada slide es una página con window.seek(t), que funciona como tu playhead.
+
+Paso 4, el render. Chrome sin ventana saca un PNG por frame y ffmpeg arma el MP4 a 30 fps.
+
+Paso 5, la revisión. Nota del 1 al 10 por criterio y corregís hasta llegar a 8.
+
+Un dato que no está en los slides: cada slide dura 4, 6 u 8 segundos, compases enteros a 120 BPM, para que la música siga de un slide al otro como una sola canción.
+
+No necesitás saber programar. Necesitás saber dirigir.
+
+Comentá CARRUSEL y te mando el CLAUDE.md, los 7 prompts, la plantilla de seek(t) y la guía completa.</pre></body></html>
