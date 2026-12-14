@@ -49,4 +49,4 @@ Cambios pedidos (14/12): portada con el video de la mano agarrando cookies; slid
 
 - 4ª ronda: se eliminó el slide 9 (llamada a la acción). El carrusel queda en 8 slides y cierra con la lección 3; la leyenda pide la historia en comentarios.
 
-- 5ª ronda: nuevo slide 9 de cierre minimalista: "Una feria que salió mal y tres cosas que aprendí:" + 1 Mentalidad / 2 Cabeza fría / 3 Contarlo + tarjeta con logo "Seguinos para más historias reales · @uribebakes".
+- 5ª ronda: nuevo slide 9 de cierre minimalista: frase centrada "La mayoría de veces nada sale como esperamos. Lo importante es cómo reaccionamos." (subrayado en "cómo reaccionamos") + tarjeta chica con logo "Seguinos para más historias reales · @uribebakes".

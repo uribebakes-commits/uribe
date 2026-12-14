@@ -264,23 +264,17 @@
   };
 
 
-  // ---------- 09 · cierre minimalista: resumen en una frase + las 3 lecciones + seguinos ----------
+  // ---------- 09 · cierre minimalista: una frase centrada (subrayado en «cómo reaccionamos») + seguinos ----------
   function cierre(q) {
     const c = V.fondo(q, 'noche', 9); c.tema = 'noche';
-    linea(q, 'raj', 'Una feria que salió mal', { x: 72, base: 250, fs: 76 }, { color: c.tx });
-    linea(q, 'raj', 'y tres cosas que aprendí:', { x: 72, base: 340, fs: 76 }, { color: c.mudo });
-    [['Mentalidad', 'el obstáculo también es información'], ['Cabeza fría', 'no te paralices con el primer fracaso'], ['Contarlo', 'mostrá los fracasos, no solo los logros']].forEach(([t, d], i) => {
-      const y = 420 + i * 150;
-      M.el(q, 'div', 'abs', null, { left: '72px', top: y + 'px', width: '936px', height: '1px', background: 'rgba(255,248,238,.18)' });
-      M.el(q, 'div', 'abs', String(i + 1), { left: '72px', top: (y + 26) + 'px', width: '96px', color: c.acento, font: '400 100px/1 Anton, sans-serif' });
-      M.el(q, 'div', 'abs raj', t, { left: '190px', top: (y + 26) + 'px', color: c.tx, fontSize: '54px', lineHeight: '1', whiteSpace: 'nowrap' });
-      M.el(q, 'div', 'abs raj', d, { left: '190px', top: (y + 88) + 'px', color: c.mudo, fontSize: '36px', lineHeight: '1', whiteSpace: 'nowrap' });
+    ['La mayoría de veces', 'nada sale como', 'esperamos.', 'Lo importante es', null].forEach((l, i) => {
+      const d = M.el(q, 'div', 'abs raj', l, { left: '72px', top: (250 + i * 112) + 'px', width: '936px', textAlign: 'center', color: i < 3 ? c.mudo : c.tx, fontSize: '92px', lineHeight: '1', whiteSpace: 'nowrap' });
+      if (l === null) M.el(d, 'span', null, 'cómo reaccionamos.', { color: c.tx, paddingBottom: '14px', backgroundImage: `linear-gradient(${c.acento}, ${c.acento})`, backgroundSize: '100% 9px', backgroundRepeat: 'no-repeat', backgroundPosition: '0 100%' });
     });
-    M.el(q, 'div', 'abs', null, { left: '72px', top: '870px', width: '936px', height: '1px', background: 'rgba(255,248,238,.18)' });
-    const k = M.el(q, 'div', 'abs', null, { left: '72px', top: '940px', width: '936px', height: '210px', borderRadius: '24px', background: V.C.claro, boxShadow: '0 30px 60px -28px rgba(0,0,0,.6)', overflow: 'hidden' });
-    const lg = M.el(k, 'img', null, null, { position: 'absolute', left: '28px', top: '25px', width: '160px', height: '160px', borderRadius: '50%', objectFit: 'cover', background: '#fff', border: '2px solid rgba(42,26,16,.12)' }); lg.src = '../recursos/logo.png';
-    M.el(k, 'div', 'abs raj', 'Seguinos para más historias reales', { left: '220px', top: '40px', color: 'rgba(42,26,16,.7)', fontSize: '36px', lineHeight: '1', whiteSpace: 'nowrap' });
-    M.el(k, 'div', 'abs', '@uribebakes', { left: '216px', top: '92px', color: V.C.tinta, font: '400 92px/1 Anton, sans-serif', whiteSpace: 'nowrap' });
+    const k = M.el(q, 'div', 'abs', null, { left: '250px', top: '1010px', width: '580px', height: '120px', borderRadius: '20px', background: V.C.claro, boxShadow: '0 24px 50px -26px rgba(0,0,0,.6)', overflow: 'hidden' });
+    const lg = M.el(k, 'img', null, null, { position: 'absolute', left: '18px', top: '15px', width: '90px', height: '90px', borderRadius: '50%', objectFit: 'cover', background: '#fff', border: '2px solid rgba(42,26,16,.12)' }); lg.src = '../recursos/logo.png';
+    M.el(k, 'div', 'abs raj', 'Seguinos para más historias reales', { left: '128px', top: '22px', color: 'rgba(42,26,16,.7)', fontSize: '26px', lineHeight: '1', whiteSpace: 'nowrap' });
+    M.el(k, 'div', 'abs', '@uribebakes', { left: '126px', top: '54px', color: V.C.tinta, font: '400 48px/1 Anton, sans-serif', whiteSpace: 'nowrap' });
     const esc = V.escena(q, { tema: 'noche', dur: 6, semilla: 27, orbes: 1, bokeh: 5 });
     esc.alFrente();
     window.seek = (t) => { esc.dibuja(t); return true; };

@@ -75,7 +75,7 @@
   "frame0_igual_png": true,
   "loop_pixeles": 0,
   "loop_dif_max": 0,
-  "mp4_frame0_psnr_db": 42.2,
+  "mp4_frame0_psnr_db": 41.0,
   "sonido_salto_costura": 0.0096,
   "sonido_salto_interno": 0.0036,
   "ok": true
