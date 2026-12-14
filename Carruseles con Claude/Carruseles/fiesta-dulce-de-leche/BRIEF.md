@@ -24,7 +24,7 @@
 ## 3. Copy
 1. LA FIESTA DEL DULCE DE LECHE — "Llevé" / **900** / "cookies a una feria." · `3 DÍAS · 1 PUESTO · 0 OTRAS COOKIES`
 2. "Volví con" / **700** / "cookies sin vender." · "Vendí 200. Fue una decepción enorme." · "Lo que hicimos en el medio, sí funcionó."
-3. EL PLAN — "Me dio confianza ser el" / **ÚNICO** / "puesto de cookies en la feria" · "Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar." · "Y no fue así."
+3. EL PLAN — "Me dio confianza ser el" / **ÚNICO** / "puesto en la Fiesta del Dulce de Leche" · "Fueron tres días y llevé 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar." · "Y no fue así."
 4. LO QUE PASÓ — **CALOR** · "y la gente buscaba algo más barato" · "Hacía mucho calor. La gente buscaba algo económico para pasar el día, no una cookie gruesa." · "Lo que llevé no era lo que buscaban ese día."
 5. "Pero no todo es malo." / **¿QUÉ APRENDÍ?** / "3 lecciones" · 1 Mentalidad · 2 Cabeza fría · 3 Contarlo
 6. LECCIÓN 1 · **MENTALIDAD** · "el obstáculo también es información" · foto del cartel del puesto · "Cuando no vendíamos, sumamos:" ✓ licuados de frutilla y banana · ✓ tragos · ✓ cookies con helado · "Así llegamos al punto de equilibrio."

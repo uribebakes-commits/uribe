@@ -188,8 +188,8 @@
   }
 
   const CTX = {
-    3: { tema: 'noche', et: 'EL PLAN', pill: 'EL PLAN', palabra: 'único', sobre: 'Me dio confianza ser el', tamPalabra: 360, def: 'puesto de cookies en la feria', gesto: 'brillo', estilo: 'sube', acentoPalabra: true,
-      cuerpo: 'Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar.', fecho: 'Y no fue así.' },
+    3: { tema: 'noche', et: 'EL PLAN', pill: 'EL PLAN', palabra: 'único', sobre: 'Me dio confianza ser el', tamPalabra: 360, def: 'puesto en la Fiesta del Dulce de Leche', gesto: 'brillo', estilo: 'sube', acentoPalabra: true,
+      cuerpo: 'Fueron tres días y llevé 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar.', fecho: 'Y no fue así.' },
     4: { tema: 'lavanda', et: 'LO QUE PASÓ', pill: 'LO QUE PASÓ', palabra: 'calor', def: 'y la gente buscaba algo más barato', gesto: 'halo', estilo: 'enfoque',
       cuerpo: 'Hacía mucho calor. La gente buscaba algo económico para pasar el día, no una cookie gruesa.', fecho: 'Lo que llevé no era lo que buscaban ese día.' },
     5: { tema: 'noche', et: 'EL ERROR', pill: 'EL ERROR', palabra: 'lugar', def: 'no era el producto para ese lugar', gesto: 'subrayado', estilo: 'pista',
