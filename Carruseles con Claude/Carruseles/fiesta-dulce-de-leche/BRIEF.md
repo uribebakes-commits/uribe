@@ -24,11 +24,11 @@
 ## 3. Copy
 1. LA FIESTA DEL DULCE DE LECHE — "Llevé" / **900** / "cookies a una feria." · `3 DÍAS · 1 PUESTO · 0 OTRAS COOKIES`
 2. "Volví con" / **700** / "cookies sin vender." · "Vendí 200. Fue una decepción enorme." · "Lo que hicimos en el medio, sí funcionó."
-3. EL PLAN — "Me dio confianza ser el" / **ÚNICO** / "puesto de cookies en la feria" · "Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar." · "Y fui el único."
+3. EL PLAN — "Me dio confianza ser el" / **ÚNICO** / "puesto de cookies en la feria" · "Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar." · "Y no fue así."
 4. LO QUE PASÓ — **CALOR** · "y la gente buscaba algo más barato" · "Hacía mucho calor. La gente buscaba algo económico para pasar el día, no una cookie gruesa." · "Lo que llevé no era lo que buscaban ese día."
 5. "Pero no todo es malo." / **¿QUÉ APRENDÍ?** / "3 lecciones" · 1 Mentalidad · 2 Cabeza fría · 3 Contarlo
 6. LECCIÓN 1 · **MENTALIDAD** · "el obstáculo también es información" · foto del cartel del puesto · "Cuando no vendíamos, sumamos:" ✓ licuados de frutilla y banana · ✓ tragos · ✓ cookies con helado · "Así llegamos al punto de equilibrio."
-7. LECCIÓN 2 · **CABEZA FRÍA** · "no te paralices con el primer fracaso" · ✕ La primera reacción: "Frustrarme y querer levantar todo." / ✓ Con la cabeza fría: "Buscar qué tenía a mano y qué puerta se abrió." · "Cuando se cierra una puerta, mirá cuál se abrió."
+7. LECCIÓN 2 · **CABEZA FRÍA** · "no te paralices con el primer fracaso" · ✕ La primera reacción: "Frustrarme y querer levantar todo." / ✓ Con la cabeza fría: "Buscar qué tenía a mano y aplicar rápido." · "Cuando se cierra una puerta, mirá cuál se abrió."
 8. LECCIÓN 3 · **CONTARLO** · "mostrá los fracasos, no solo los logros" · posteo 1 "Lo que se muestra: el puesto armado" / posteo 2 "Lo que también hay que mostrar: 700 cookies que volvieron" · chips: Conecta más · Da credibilidad · Te acompañan · "Contar cuando te va mal no tiene nada de malo."
 9. Somos Uribe Bakes — "comentá" **FERIA** "y contame la tuya:" · Qué salió mal · Qué hiciste en el momento · Qué aprendiste · "SEGUINOS PARA LA PRÓXIMA"
 

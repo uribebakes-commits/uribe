@@ -189,7 +189,7 @@
 
   const CTX = {
     3: { tema: 'noche', et: 'EL PLAN', pill: 'EL PLAN', palabra: 'único', sobre: 'Me dio confianza ser el', tamPalabra: 360, def: 'puesto de cookies en la feria', gesto: 'brillo', estilo: 'sube', acentoPalabra: true,
-      cuerpo: 'Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar.', fecho: 'Y fui el único.' },
+      cuerpo: 'Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar.', fecho: 'Y no fue así.' },
     4: { tema: 'lavanda', et: 'LO QUE PASÓ', pill: 'LO QUE PASÓ', palabra: 'calor', def: 'y la gente buscaba algo más barato', gesto: 'halo', estilo: 'enfoque',
       cuerpo: 'Hacía mucho calor. La gente buscaba algo económico para pasar el día, no una cookie gruesa.', fecho: 'Lo que llevé no era lo que buscaban ese día.' },
     5: { tema: 'noche', et: 'EL ERROR', pill: 'EL ERROR', palabra: 'lugar', def: 'no era el producto para ese lugar', gesto: 'subrayado', estilo: 'pista',
@@ -235,7 +235,7 @@
     7: { tema: 'noche', numero: 2, gesto: 'foco', pill: 'LECCIÓN 2', palabra: 'cabeza fría', def: 'no te paralices con el primer fracaso',
       fecho: 'Cuando se cierra una puerta, mirá cuál se abrió.',
       prueba: (q, c) => {
-        [[false, 'LA PRIMERA REACCIÓN', 'Frustrarme y querer', 'levantar todo.'], [true, 'CON LA CABEZA FRÍA', 'Buscar qué tenía a mano', 'y qué puerta se abrió.']].forEach(([ok, et, a, b], i) => {
+        [[false, 'LA PRIMERA REACCIÓN', 'Frustrarme y querer', 'levantar todo.'], [true, 'CON LA CABEZA FRÍA', 'Buscar qué tenía a mano', 'y aplicar rápido.']].forEach(([ok, et, a, b], i) => {
           const k = caja(q, 72, 590 + i * 270, 936, 240, ok ? { background: 'rgba(253,223,15,.10)', border: `2px solid ${c.acento}` } : { background: 'rgba(255,248,238,.06)', border: '1px solid rgba(255,248,238,.16)' });
           check(k, 36, 36, ok, c.acento, 'rgba(255,248,238,.75)');
           txt(k, 'mono', et, { left: '110px', top: '50px', fontSize: '24px', color: ok ? c.acento : c.mudo, fontWeight: 700 });
