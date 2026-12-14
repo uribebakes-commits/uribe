@@ -36,14 +36,17 @@ def venc(kind="hq", mode="auto", w=2160, h=3840, fps=30):
     """Argumentos de vídeo para ffmpeg. kind: hq (máster de trabajo) | lq (vista previa ligera)."""
     enc = pick_encoder(mode)
     if enc == "nvenc":
-        return ["-c:v", "h264_nvenc", "-preset", "p6" if kind == "hq" else "p5", "-rc", "vbr", "-cq", "17" if kind == "hq" else "28", "-b:v", "0"]
+        return ["-c:v", "h264_nvenc", "-preset", "p6" if kind == "hq" else "p5", "-rc", "vbr", "-cq", "15" if kind == "hq" else "28", "-b:v", "0"]
     if enc == "videotoolbox":
-        bpp = 0.25 if kind == "hq" else 0.06   # bits por píxel: ~62 Mb/s en 4K30 para el máster
+        bpp = 0.32 if kind == "hq" else 0.06   # bits por píxel: ~80 Mb/s en 4K30 para el máster
         return ["-c:v", "h264_videotoolbox", "-b:v", f"{int(w * h * fps * bpp / 1e6)}M", "-allow_sw", "1"]
-    # CPU sin GPU: "medium"/crf16 es demasiado lento para iterar en pasadas (cut.mp4 es un
-    # máster de trabajo, no el entregable final) -> preset más rápido para no pasarnos del
-    # límite de tiempo en entornos sin tarjeta gráfica.
-    return ["-c:v", "libx264", "-preset", "veryfast" if kind == "hq" else "ultrafast", "-crf", "19" if kind == "hq" else "26"]
+    # CPU sin GPU: cada pasada (cut, matte/base, superposiciones, subtítulos) vuelve a
+    # recomprimir el vídeo de la pasada anterior -> la pérdida se acumula generación tras
+    # generación si el intermedio usa un CRF alto. crf16/medium es visualmente casi sin
+    # pérdida y mantiene la nitidez a través de todas las pasadas; solo el entregable final
+    # debe comprimirse para el tamaño de archivo (y eso se hace con -c:v copy en el remux
+    # final, nunca reencodeando de nuevo a más CRF).
+    return ["-c:v", "libx264", "-preset", "medium" if kind == "hq" else "ultrafast", "-crf", "16" if kind == "hq" else "26"]
 
 
 def add_enc_args(ap):
