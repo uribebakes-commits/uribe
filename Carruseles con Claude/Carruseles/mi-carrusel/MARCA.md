@@ -1,52 +1,39 @@
-# MARCA.md · Viegas Estudio
+# MARCA.md · Uribe Bakes
 
-> La marca para la skill **carrusel-animado**. Sacada de viegasestudio.com y de las presentaciones de Viegas Academy (clases del 17 y 24 de septiembre y del 1 de octubre de 2026). `nuevo.py` la copia en cada proyecto.
+> Marca para la skill **carrusel-animado** en este proyecto. Reemplaza a la de Viegas Estudio que trae la skill.
+> Sale de `Reels con Claude/Mi estilo/Reglas-de-estilo.md` (análisis de 7 reels reales de @uribebakes).
 
 ## Identidad
-- **Cuenta:** `@viegasestudio` (Instagram, TikTok y YouTube)
-- **Nombre en la cabecera:** `VIEGAS ESTUDIO` con el rayo dorado a la izquierda
-- **Persona:** Diego Viegas · agencia de edición y motion graphics · Viegas Academy (+500 alumnos, +300 casos de éxito)
-- **Qué hace la cuenta:** forma editores y edita para marcas. Premiere Pro, After Effects y criterio.
-- **Frase de la marca:** "No te pagan por lo que sabes. Te pagan por lo que pueden ver."
+- **Cuenta:** `@uribebakes` (Instagram y TikTok)
+- **Qué es:** "NY cookies" — cookies gruesas estilo Nueva York. Locales en Versalles y Uribelarrea, Buenos Aires.
+- **Logo:** `recursos/logo.png` (fondo transparente). Colores del logo: dorado `#C7A165` ("Uribe"), negro `#414141` (script "Bakes").
 
 ## Tono
-- [x] directo/creador · educativo para editores (muchos empiezan en CapCut o en el teléfono)
-- Habla de tú, frases cortas, números reales (precios en $, porcentajes de las encuestas). Nunca insulta al que edita en CapCut: "no es el programa, es lo que haces con él".
+- Español rioplatense, de vos, casual y directo. Frases cortas.
+- CTAs cortos: "Pedí ya tu cookie", "Reservá por acá". Preguntas retóricas ocasionales, permitidas.
+- Emojis con moderación (🎄🎁🍪), nunca saturado.
+- Números reales cuando existan: precios, fechas, cantidades.
 
-## Tipografía (una alta, una quieta, una etiqueta)
-- **Alta:** Anton 400, siempre en mayúsculas (palabras gigantes, números, nombres)
-- **Quieta:** Rajdhani 700 para frases y subtítulos, 600 para el cuerpo
-- **Etiqueta:** JetBrains Mono 500/700, mayúsculas con tracking, para rótulos, cifras y el pie
-- **Archivos:** `fuentes/` (Anton, Rajdhani y JetBrains Mono, licencia OFL)
+## Tipografía
+- **Alta:** Impact (`fuentes/Impact.ttf`), siempre en MAYÚSCULAS, blanco. Títulos, nombres de sabor, fechas.
+- **Acento:** Kepler Std Bold Semicondensed Italic Caption (`fuentes/KeplerStdBoldScnItCapt.otf`), amarillo `#FDDF0F`, en minúscula, apenas superpuesta sobre el final del título.
+- **Cuerpo / etiquetas:** Kepler en blanco.
+- **Efecto:** sombra suave (offset 6/8 px, blur ~6 px, negro 65 %). **Nunca contorno ni stroke.**
 
-## Color (60-30-10)
+## Color
 | Papel | Hex | Uso |
 |---|---|---|
-| noche (fondo oscuro, 60 %) | `#0B0614` | portada, pasos impares, CTA. Con la rejilla de 60 px y una luz violeta contenida en la esquina |
-| violeta (30 %) | `#7C3AED` | el slide de giro; acento sobre fondo claro |
-| lavanda (fondo claro) | `#EFE9FA` | slide 2 y pasos pares, con la rejilla violeta al 7 % |
-| oro (10 %, el único acento sobre oscuro) | `#F2C84B` | la palabra gigante, píldoras, barras, el rayo |
-| texto claro / tinta | `#F1EEFB` / `#150A24` | texto sobre oscuro / sobre claro |
-- Por slide: un color principal + un acento. Oro sobre noche y violeta; violeta sobre lavanda (el oro no tiene contraste sobre claro).
-- Rojo `#FF5470` solo para alertas, nunca en el carrusel.
+| chocolate (fondo oscuro) | `#1E130D` | slides sin foto, CTA |
+| crema (fondo claro) | `#F5EEE3` | slide de promesa / mapa |
+| dorado de marca | `#C7A165` | el giro, detalles del logo |
+| amarillo acento | `#FDDF0F` | línea de acento, palabra clave del CTA |
+| blanco | `#FFFFFF` | texto sobre foto u oscuro |
+- Sin paleta de fondo fija cuando hay foto: se respeta el color real del producto.
 
 ## Elenco y set
-- **Elenco:** Diego (foto: `recursos/foto-diego.jpg`, en su estudio con luz violeta y los monitores de Viegas Estudio detrás)
-- **Set recurrente:** el estudio de edición con luz violeta. **CTA:** la foto de Diego arriba, "Me llamo / DIEGO VIEGAS" en la esquina, "comenta PALABRA" debajo.
+- Protagonista: las cookies (fotos reales en `recursos/`). Nada de personas en el CTA salvo que se pida.
+- **Prohibido:** caras de clientes sin permiso; mencionar o comparar con la competencia.
 
 ## Anatomía fija
-- Cabecera: rayo + `VIEGAS ESTUDIO` + etiqueta del slide en mono (la esquina superior derecha queda libre para el contador)
-- Pie: `@viegasestudio` a la izquierda · `edición · motion · ia` en x = 676
-- Último slide: "Me llamo Diego Viegas", "comenta PALABRA", entregable de 3 partes con ✓, "TIENES QUE SEGUIRME PARA RECIBIRLO"
-
-## Movimiento de la marca (de las presentaciones de Viegas Academy)
-- Entradas: suben 36 px con desenfoque de 14-16 px → 0 y la curva `--out` (.16,1,.3,1); cascada de 0,09 s.
-- Títulos letra a letra: suben 80-100 px girando 8° con desenfoque de 12-16 px y `--spring` (.34,1.56,.64,1).
-- Palabras a 45 ms con desenfoque de 10 px; cuerpos línea a línea en blur fade (escala 1,12 → 1).
-- Salidas hacia arriba con desenfoque de 7 px. Aterrizajes aplastados (1,18 × 0,82) con onda de impacto.
-- Profundidad de campo: orbes que flotan, viñeta, grano, bokeh y recursos desenfocados delante y detrás.
-
-## Prohibiciones de esta marca
-- Nada de texto en degradé ni el brillo neón del logo: en el carrusel el rayo va plano, en oro.
-- Nada de liquid glass ni partículas en los slides (eso vive en la web y en las presentaciones).
-- No nombrar el programa con el que se hizo cada ejemplo de edición.
+- Pie: `@uribebakes`.
+- Último slide: logo Uribe Bakes + fecha/acción concreta + palabra clave para comentar.

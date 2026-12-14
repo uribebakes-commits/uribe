@@ -1,4 +1,4 @@
-# Carrusel animado · las reglas de la casa (Viegas Estudio)
+# Carrusel animado · las reglas de la casa (Uribe Bakes)
 
 ## Qué hacemos
 - Un carrusel de Instagram en el que cada slide es un MP4 corto en loop: 1080×1350 (4:5), 30 fps, con su propio sonido. Un archivo por slide, nunca uno solo.
