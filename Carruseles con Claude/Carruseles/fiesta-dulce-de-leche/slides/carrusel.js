@@ -33,6 +33,12 @@
   const puesto = (tema) => ({ blur: 14, tinte: TINTE[tema], pos: [0.5, 0.45] });
   const SOMBRA = '6px 8px 6px rgba(0,0,0,.65)';
   V.cab = () => {}; V.pie = () => {}; // sin el texto chico de arriba y de abajo
+  // textos fijos desde el primer cuadro: sin entradas, sin tecleo, sin brillos ni subrayados; se mueven solo los fondos
+  V.revela = () => {}; V.entrada = () => ({ a: 1, b: 0, x: 0, y: 0 });
+  V.escribe = (el, full, t, t0) => { if (el.textContent !== full) el.textContent = full; return t0; };
+  V.brillo = () => ({ at() {} }); V.subrayado = () => ({ at() {} });
+  const slideBase = M.slide; M.slide = (o) => slideBase(Object.assign({}, o, { golpes: [] })); // sin efectos: solo la música
+  const fijo = (fn) => async (q) => { await fn(q); const s0 = window.seek; window.seek = (t) => s0(0); }; // congela un slide del motor en su reposo
 
   // ---------- 01 · portada (video: la mano agarrando las cookies congeladas): "Llevé 900 cookies a una feria y pasó lo que menos esperaba." ----------
   // el video es una secuencia de fotos (recursos/v1/000-215.jpg, 7,2 s a 30 fps); el último 0,75 s funde de vuelta al primer cuadro para que el loop cierre
@@ -107,9 +113,9 @@
       V.revela(P.wTop, t, { a: 0.6, paso: 0.07, estilo: 'sube', blur: 14, y: 26 });
       V.revela([P.num], t, { a: 0.8, dur: 0.9, estilo: 'enfoque', blur: 24 });
       // el contador: 900 → 700 entre 1,0 y 2,5 s (de a 10), después queda en 700
-      let v = 700; if (t >= 0.32 && t < 1.0) v = 900; else if (t >= 1.0 && t < 2.5) v = 900 - Math.round(20 * M.inOutC(M.seg(t, 1.0, 2.5))) * 10;
+      const v = 700;
       if (P.num.textContent !== String(v)) P.num.textContent = String(v);
-      pone(P.num, 'color', t >= 0.32 && t < 2.5 ? c.acento : c.tx);
+      
       sub.at(t, 2.5, 0.6, 0.9, 0.55);
       V.revela(P.wMid, t, { a: 2.7, paso: 0.05, estilo: 'sube', blur: 12, y: 20 });
       V.revela(P.wBody, t, { a: 3.2, paso: 0.05, estilo: 'enfoque', blur: 14 });
@@ -158,6 +164,28 @@
     ] });
   }
 
+  // ---------- 05 · bisagra: "Pero no todo es malo." · ¿QUÉ APRENDÍ? · 3 lecciones ----------
+  function bisagra(q) {
+    const c = V.fondo(q, 'noche', 5); c.tema = 'noche';
+    const P = {};
+    P.l1 = linea(q, 'raj', 'Pero no todo es malo.', { x: 72, base: 300, fs: 88 }, { color: c.tx });
+    M.encaja(P.l1, 936);
+    P.b1 = gigante(q, 'ant', '¿QUÉ', 330, 936, { x: 66, base: 640 }, { color: c.acento });
+    P.b2 = gigante(q, 'ant', 'APRENDÍ?', 330, 936, { x: 66, base: 940 }, { color: c.acento });
+    P.l3 = linea(q, 'raj', '3 lecciones', { x: 72, base: 1050, fs: 84 }, { color: c.tx });
+    P.pills = ['Mentalidad', 'Cabeza fría', 'Contarlo'].map((n, i) => {
+      const e = M.el(q, 'div', 'abs', null, { left: (72 + i * 316) + 'px', top: '1100px', width: '296px', height: '78px', display: 'flex', background: 'rgba(255,248,238,.08)', border: '1px solid rgba(255,248,238,.16)', borderRadius: '14px', overflow: 'hidden' });
+      M.el(e, 'div', null, String(i + 1), { width: '70px', display: 'grid', placeItems: 'center', background: c.acento, color: c.acentoTx, font: '400 44px/1 Anton, sans-serif' });
+      M.el(e, 'div', null, n, { display: 'flex', alignItems: 'center', paddingLeft: '18px', color: c.tx, font: '700 36px/1 Rajdhani, sans-serif', whiteSpace: 'nowrap' });
+      return e;
+    });
+    const esc = V.escena(q, { tema: 'noche', dur: 6, semilla: 15, orbes: 1, bokeh: 6,
+      halos: [{ t: 1.5, dur: 2.0, x: 540, y: 700, r: 600, col: '253,223,15', a: 0.16 }], focos: [{ t: 3.5, dur: 1.6, b: 8 }] });
+    esc.alFrente();
+    window.seek = (t) => { esc.dibuja(t); return true; };
+    M.slide({ indice: 5, duracion: 6, golpes: [] });
+  }
+
   const CTX = {
     3: { tema: 'noche', et: 'EL PLAN', pill: 'EL PLAN', palabra: 'único', def: 'el único puesto de cookies de la feria', gesto: 'brillo', estilo: 'sube', acentoPalabra: true,
       cuerpo: 'Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar.', fecho: 'Y fui el único.' },
@@ -186,15 +214,15 @@
       2: conFoto('../recursos/f2-sobrantes.jpg', { pos: [0.5, 0.5], zoom: 1.0, degrade: [[0, 0.55], [0.4, 0.4], [0.7, 0.6], [1, 0.88]] }, slide2),
       3: conFoto(PUESTO, puesto('noche'), (q) => contexto(q, 3, CTX[3])),
       4: conFoto(PUESTO, puesto('lavanda'), (q) => contexto(q, 4, CTX[4])),
-      5: conFoto(PUESTO, puesto('noche'), (q) => contexto(q, 5, CTX[5])),
+      5: conFoto(PUESTO, puesto('noche'), bisagra),
       6: conFoto(PUESTO, puesto('lavanda'), (q) => S.regla(q, 6, LEC[6])),
       7: conFoto(PUESTO, puesto('noche'), (q) => S.regla(q, 7, LEC[7])),
       8: conFoto(PUESTO, puesto('violeta'), (q) => S.giro(q, { indice: 8, palabras: ['LECCIÓN 3', 'CONTARLO'], l1: 'Todos muestran', l2: 'los logros.', l3: 'Mostrá también', grande: 'los fracasos.', cuerpo: ['Conectan más y te dan credibilidad', 'para cuando te va bien.'] })),
-      9: conFoto(PUESTO, puesto('noche'), (q) => S.cta(q, { indice: 9, kw: 'FERIA', pre: 'y contame la tuya:', foto: '../recursos/f4-cartel.jpg', fotoPos: '50% 30%', seg: ' ', items: [
+      9: conFoto(PUESTO, puesto('noche'), fijo((q) => S.cta(q, { indice: 9, kw: 'FERIA', pre: 'y contame la tuya:', foto: '../recursos/f4-cartel.jpg', fotoPos: '50% 30%', seg: ' ', items: [
         { ic: 'reel', titulo: 'Qué salió mal', sub: 'lo que no esperabas' },
         { ic: 'checklist', titulo: 'Qué hiciste', sub: 'en el momento' },
         { ic: 'diamante', titulo: 'Qué aprendiste', sub: 'lo que te llevaste' },
-      ] })),
+      ] }))),
     }),
   };
 })();
