@@ -16,7 +16,7 @@ Basada en el análisis de 7 Reels reales de @uribebakes (`Mi estilo/referencias/
 ## Tipografía
 - **Título / hook de apertura**: `Impact` (`Mi estilo/tipografias/Impact.ttf`). Blanco `#FFFFFF`. Mayúsculas. Tamaño **140px** @1080×1920.
   - Posición: **centrado horizontalmente**, arranca ~y=420 (1080×1920) — más abajo que el tercio superior, no pegado al borde de la zona segura de 220px.
-- **Línea de acento / subtítulo de apoyo**: `Kepler Std Bold Semicondensed Italic Caption` (`Mi estilo/tipografias/KeplerStdBoldScnItCapt.otf`). Color amarillo `#FDDF0F`. Tamaño **128px**. Centrado horizontalmente, **apenas superpuesto** sobre la línea del título (arranca en ~y=540, solapando con el final del Impact).
+- **Línea de acento / subtítulo de apoyo**: `Kepler Std Bold Semicondensed Italic Caption` (`Mi estilo/tipografias/KeplerStdBoldScnItCapt.otf`). Color amarillo `#FDDF0F`. Tamaño **128px**. Centrado horizontalmente, **apenas superpuesto** sobre la línea del título (arranca en ~y=540, solapando con el final del Impact). **Siempre en minúscula** (la línea en Impact va en mayúsculas, la de Kepler no).
 - **Subtítulos palabra-por-palabra** (cuerpo del video): `Kepler Std Bold Semicondensed Italic Caption`, blanco `#FFFFFF`.
 - **Efecto de texto: sombra, nunca contorno/stroke.** Sombra suave: offset (6px, 8px) a 1080×1920, blur gaussiano ~6px, opacidad ~65% (negro).
 
