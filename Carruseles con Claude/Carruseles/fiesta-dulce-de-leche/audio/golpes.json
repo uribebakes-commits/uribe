@@ -26,33 +26,15 @@
     },
     {
      "t": 3,
-     "tipo": "clic",
-     "que": "entra el recibo",
-     "ganancia": 0.5
-    },
-    {
-     "t": 4,
      "tipo": "barrido",
-     "que": "foco de cámara",
+     "que": "y pasó lo que",
      "ganancia": 0.6
     },
     {
-     "t": 5.5,
-     "tipo": "clic",
-     "que": "3 días",
-     "ganancia": 0.6
-    },
-    {
-     "t": 6,
-     "tipo": "clic",
-     "que": "1 puesto",
-     "ganancia": 0.6
-    },
-    {
-     "t": 6.5,
-     "tipo": "clic",
-     "que": "0 otras cookies",
-     "ganancia": 0.6
+     "t": 3.5,
+     "tipo": "campana",
+     "que": "menos esperaba",
+     "ganancia": 0.8
     }
    ]
   },
