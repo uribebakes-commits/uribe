@@ -134,7 +134,8 @@
     const c = V.fondo(q, d.tema, n); c.tema = d.tema; V.cab(q, c, 'URIBE BAKES', d.et);
     const P = {};
     P.pill = V.pildora(q, d.pill, 72, 170, c.acento, c.acentoTx, -4);
-    P.palabra = gigante(q, 'ant', d.palabra, 420, 936, { x: 66, base: 700 }, { color: d.acentoPalabra ? c.acento : c.tx });
+    P.palabra = gigante(q, 'ant', d.palabra, d.tamPalabra || 420, 936, { x: 66, base: 700 }, { color: d.acentoPalabra ? c.acento : c.tx });
+    if (d.sobre) { const chP = V.cap(parseFloat(P.palabra.style.fontSize)); P.sobre = linea(q, 'raj', d.sobre, { x: 72, base: 700 - chP - 78, fs: 72 }, { color: c.tx }); M.encaja(P.sobre, 936); }
     P.def = linea(q, 'raj', d.def, { x: 72, base: 792, fs: 60 }, { color: c.mudo });
     M.encaja(P.def, 936);
     P.cuerpo = V.bloque(q, 'raj6', d.cuerpo, 72, 850, 920, { color: c.tx, fontSize: '48px' });
@@ -187,7 +188,7 @@
   }
 
   const CTX = {
-    3: { tema: 'noche', et: 'EL PLAN', pill: 'EL PLAN', palabra: 'único', def: 'el único puesto de cookies de la feria', gesto: 'brillo', estilo: 'sube', acentoPalabra: true,
+    3: { tema: 'noche', et: 'EL PLAN', pill: 'EL PLAN', palabra: 'único', sobre: 'Me dio confianza ser el', tamPalabra: 360, def: 'puesto de cookies en la feria', gesto: 'brillo', estilo: 'sube', acentoPalabra: true,
       cuerpo: 'Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar.', fecho: 'Y fui el único.' },
     4: { tema: 'lavanda', et: 'LO QUE PASÓ', pill: 'LO QUE PASÓ', palabra: 'calor', def: 'y la gente buscaba algo más barato', gesto: 'halo', estilo: 'enfoque',
       cuerpo: 'Hacía mucho calor. La gente buscaba algo económico para pasar el día, no una cookie gruesa.', fecho: 'Lo que llevé no era lo que buscaban ese día.' },
@@ -195,17 +196,69 @@
       cuerpo: 'Ser el único no alcanza. Tenés que ser lo que la gente busca ahí, ese día y con ese clima.', fecho: 'Único no es lo mismo que adecuado.' },
   };
 
+  // ---------- 06-08 · lecciones: píldora · palabra · definición · una prueba propia de la feria · barra ----------
+  const caja = (q, x, y, w, h, st) => M.el(q, 'div', 'abs', null, Object.assign({ left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px', borderRadius: '18px', overflow: 'hidden' }, st || {}));
+  const txt = (padre, cls, t, st) => M.el(padre, 'div', cls, t, Object.assign({ position: 'absolute' }, st));
+  const check = (padre, x, y, ok, col, fg) => M.el(padre, 'div', null, ok ? '✓' : '✕', { position: 'absolute', left: x + 'px', top: y + 'px', width: '52px', height: '52px', borderRadius: '50%', display: 'grid', placeItems: 'center',
+    background: ok ? col : 'transparent', border: ok ? 'none' : `3px solid ${fg}`, color: ok ? V.C.noche : fg, font: '700 30px/1 "JetBrains Mono", monospace' });
+  function leccion(q, n, d) {
+    const c = V.fondo(q, d.tema, n); c.tema = d.tema;
+    V.pildora(q, d.pill, 72, 150, c.acento, c.acentoTx, -4);
+    const pal = gigante(q, 'ant', d.palabra, 250, 936, { x: 66, base: 450 }, { color: c.tx });
+    linea(q, 'raj', d.def, { x: 72, base: 528, fs: 52 }, { color: c.mudo });
+    d.prueba(q, c);
+    M.el(q, 'div', 'barra', d.fecho, { top: '1150px', background: c.acento, color: c.acentoTx, fontSize: '42px' });
+    const esc = V.escena(q, Object.assign({ tema: d.tema, dur: 6, semilla: n * 3, orbes: 1, bokeh: 5,
+      fondo: [{ t: 'numero', txt: String(d.numero).padStart(2, '0'), fs: 420, x: 700, y: 90, blur: 1.5, prof: 0.4, a: d.tema === 'noche' ? 0.12 : 0.14, lw: 4 }] }, S.escenaGesto(d.gesto, 1.6, pal, c)));
+    esc.alFrente();
+    window.seek = (t) => { esc.dibuja(t); return true; };
+    M.slide({ indice: n, duracion: 6, golpes: [] });
+  }
+
   const LEC = {
-    6: { tema: 'lavanda', numero: 1, estilo: 'enfoque', gesto: 'foco', et: 'EN LA FERIA', pill: 'LECCIÓN 1', palabra: 'mentalidad', def: 'el obstáculo también es información',
-      cuerpo: 'Cuando vimos que no vendíamos, cambiamos el menú en el mismo puesto.',
-      mal: ['QUEJARSE', 'calor, precio, gente', 'puesto — feria', 'nadie compra cookies con este calor', 'esperar a que cambie el clima'],
-      bien: ['ADAPTARSE', 'mismo puesto, otro menú', 'puesto — feria', '¿qué compra alguien con calor?', 'licuados de frutilla y banana · tragos · cookie con helado'],
-      fecho: 'Así llegamos al punto de equilibrio.' },
-    7: { tema: 'noche', numero: 2, estilo: 'sube', gesto: 'brillo', et: 'DESPUÉS DEL GOLPE', pill: 'LECCIÓN 2', palabra: 'cabeza fría', def: 'no te paralices con el primer fracaso',
-      cuerpo: 'La primera vez que algo sale mal dan ganas de dejar todo. Con la cabeza fría ves lo que tenés a mano.',
-      mal: ['FRUSTRARSE', 'la primera reacción', 'puesto — feria', 'esto no funciona, levantamos todo', 'la frustración decide por vos'],
-      bien: ['BUSCAR', 'sin frustración', 'puesto — feria', '¿qué puerta se abrió con esta?', 'una solución con lo que había en el puesto'],
-      fecho: 'Cuando se cierra una puerta, mirá cuál se abrió.' },
+    // lección 1: el cartel real del puesto + lo que sumamos al menú
+    6: { tema: 'lavanda', numero: 1, gesto: 'halo', pill: 'LECCIÓN 1', palabra: 'mentalidad', def: 'el obstáculo también es información',
+      fecho: 'Así llegamos al punto de equilibrio.',
+      prueba: (q, c) => {
+        const k = caja(q, 72, 580, 936, 530, { background: V.C.noche, boxShadow: '0 30px 60px -28px rgba(30,19,13,.7)' });
+        const f = M.el(k, 'img', null, null, { position: 'absolute', left: '0', top: '0', width: '400px', height: '530px', objectFit: 'cover', objectPosition: '30% 50%' }); f.src = '../recursos/f5-pizarra.jpg';
+        txt(k, 'mono', 'EL CARTEL DEL PUESTO', { left: '440px', top: '44px', fontSize: '22px', color: 'rgba(255,248,238,.6)', fontWeight: 700 });
+        txt(k, 'raj', 'Cuando no vendíamos,', { left: '440px', top: '86px', fontSize: '44px', color: V.C.claro });
+        txt(k, 'raj', 'sumamos:', { left: '440px', top: '136px', fontSize: '44px', color: V.C.claro });
+        ['Licuados de frutilla', 'y banana', 'Tragos', 'Cookies con helado'].forEach((it, i) => {
+          const y = [228, 274, 350, 426][i];
+          if (i !== 1) check(k, 440, y - 6, true, V.C.oro, V.C.claro);
+          txt(k, 'raj', it, { left: '510px', top: y + 'px', fontSize: '40px', color: V.C.claro, whiteSpace: 'nowrap' });
+        });
+      } },
+    // lección 2: la primera reacción contra la cabeza fría
+    7: { tema: 'noche', numero: 2, gesto: 'foco', pill: 'LECCIÓN 2', palabra: 'cabeza fría', def: 'no te paralices con el primer fracaso',
+      fecho: 'Cuando se cierra una puerta, mirá cuál se abrió.',
+      prueba: (q, c) => {
+        [[false, 'LA PRIMERA REACCIÓN', 'Frustrarme y querer', 'levantar todo.'], [true, 'CON LA CABEZA FRÍA', 'Buscar qué tenía a mano', 'y qué puerta se abrió.']].forEach(([ok, et, a, b], i) => {
+          const k = caja(q, 72, 590 + i * 270, 936, 240, ok ? { background: 'rgba(253,223,15,.10)', border: `2px solid ${c.acento}` } : { background: 'rgba(255,248,238,.06)', border: '1px solid rgba(255,248,238,.16)' });
+          check(k, 36, 36, ok, c.acento, 'rgba(255,248,238,.75)');
+          txt(k, 'mono', et, { left: '110px', top: '50px', fontSize: '24px', color: ok ? c.acento : c.mudo, fontWeight: 700 });
+          txt(k, 'raj', a, { left: '110px', top: '100px', fontSize: '50px', color: ok ? c.tx : c.mudo, whiteSpace: 'nowrap' });
+          txt(k, 'raj', b, { left: '110px', top: '158px', fontSize: '50px', color: ok ? c.tx : c.mudo, whiteSpace: 'nowrap' });
+        });
+      } },
+    // lección 3: lo que se muestra y lo que también hay que mostrar, como dos posteos
+    8: { tema: 'violeta', numero: 3, gesto: 'halo', pill: 'LECCIÓN 3', palabra: 'contarlo', def: 'mostrá los fracasos, no solo los logros',
+      fecho: 'Contar cuando te va mal no tiene nada de malo.',
+      prueba: (q, c) => {
+        [['LO QUE SE MUESTRA', 'El puesto armado', '../recursos/f3-puesto.jpg', '50% 40%'], ['LO QUE TAMBIÉN HAY QUE MOSTRAR', '700 cookies que volvieron', '../recursos/f2-sobrantes.jpg', '50% 50%']].forEach(([et, tt, src, pos], i) => {
+          const k = caja(q, 72 + i * 486, 572, 450, 430, { background: V.C.claro, boxShadow: '0 26px 50px -26px rgba(30,19,13,.75)' });
+          const f = M.el(k, 'img', null, null, { position: 'absolute', left: '0', top: '0', width: '450px', height: '300px', objectFit: 'cover', objectPosition: pos }); f.src = src;
+          txt(k, 'mono', et, { left: '24px', top: '322px', fontSize: '17px', color: 'rgba(42,26,16,.6)', fontWeight: 700 });
+          txt(k, 'raj', tt, { left: '24px', top: '358px', fontSize: '38px', color: V.C.tinta, whiteSpace: 'nowrap' });
+        });
+        let x = 72;
+        ['Conecta más', 'Da credibilidad', 'Te acompañan'].forEach((t) => {
+          const e = M.el(q, 'div', 'abs raj', t, { left: x + 'px', top: '1030px', height: '76px', padding: '0 26px', display: 'flex', alignItems: 'center', borderRadius: '38px', border: `2px solid ${V.C.tinta}`, color: V.C.tinta, fontSize: '36px', whiteSpace: 'nowrap' });
+          x += e.offsetWidth + 18;
+        });
+      } },
   };
 
   window.CARRUSEL = {
@@ -215,9 +268,9 @@
       3: conFoto(PUESTO, puesto('noche'), (q) => contexto(q, 3, CTX[3])),
       4: conFoto(PUESTO, puesto('lavanda'), (q) => contexto(q, 4, CTX[4])),
       5: conFoto(PUESTO, puesto('noche'), bisagra),
-      6: conFoto(PUESTO, puesto('lavanda'), (q) => S.regla(q, 6, LEC[6])),
-      7: conFoto(PUESTO, puesto('noche'), (q) => S.regla(q, 7, LEC[7])),
-      8: conFoto(PUESTO, puesto('violeta'), (q) => S.giro(q, { indice: 8, palabras: ['LECCIÓN 3', 'CONTARLO'], l1: 'Todos muestran', l2: 'los logros.', l3: 'Mostrá también', grande: 'los fracasos.', cuerpo: ['Conectan más y te dan credibilidad', 'para cuando te va bien.'] })),
+      6: conFoto(PUESTO, puesto('lavanda'), (q) => leccion(q, 6, LEC[6])),
+      7: conFoto(PUESTO, puesto('noche'), (q) => leccion(q, 7, LEC[7])),
+      8: conFoto(PUESTO, puesto('violeta'), (q) => leccion(q, 8, LEC[8])),
       9: conFoto(PUESTO, puesto('noche'), fijo((q) => S.cta(q, { indice: 9, kw: 'FERIA', pre: 'y contame la tuya:', foto: '../recursos/f4-cartel.jpg', fotoPos: '50% 30%', seg: ' ', items: [
         { ic: 'reel', titulo: 'Qué salió mal', sub: 'lo que no esperabas' },
         { ic: 'checklist', titulo: 'Qué hiciste', sub: 'en el momento' },

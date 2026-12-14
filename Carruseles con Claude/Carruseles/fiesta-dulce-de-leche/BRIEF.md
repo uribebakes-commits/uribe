@@ -16,20 +16,20 @@
 | 3 | contexto | el plan: ser el único | palabra ÚNICO | chocolate |
 | 4 | contexto | lo que pasó: calor, gente buscando algo barato | palabra CALOR | crema |
 | 5 | bisagra | pero no todo es malo: ¿qué aprendí? 3 lecciones | ¿QUÉ APRENDÍ? + 3 pastillas | chocolate |
-| 6 | lección 1 | mentalidad: cambiar el menú en el puesto | regla ✗/✓ | crema |
-| 7 | lección 2 | no paralizarse: cabeza fría | regla ✗/✓ | chocolate |
-| 8 | giro · lección 3 | mostrá también los fracasos | giro | dorado |
+| 6 | lección 1 | mentalidad: cambiar el menú en el puesto | foto del cartel real + lista de lo que sumamos | crema |
+| 7 | lección 2 | no paralizarse: cabeza fría | dos tarjetas: primera reacción ✕ / cabeza fría ✓ | chocolate |
+| 8 | lección 3 | mostrá también los fracasos | dos posteos (lo que se muestra / lo que también hay que mostrar) + 3 chips | dorado |
 | 9 | llamada | comentá FERIA y contame la tuya | cta + foto | chocolate |
 
 ## 3. Copy
 1. LA FIESTA DEL DULCE DE LECHE — "Llevé" / **900** / "cookies a una feria." · `3 DÍAS · 1 PUESTO · 0 OTRAS COOKIES`
 2. "Volví con" / **700** / "cookies sin vender." · "Vendí 200. Fue una decepción enorme." · "Lo que hicimos en el medio, sí funcionó."
-3. EL PLAN — **ÚNICO** · "el único puesto de cookies de la feria" · "Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar." · "Y fui el único."
+3. EL PLAN — "Me dio confianza ser el" / **ÚNICO** / "puesto de cookies en la feria" · "Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar." · "Y fui el único."
 4. LO QUE PASÓ — **CALOR** · "y la gente buscaba algo más barato" · "Hacía mucho calor. La gente buscaba algo económico para pasar el día, no una cookie gruesa." · "Lo que llevé no era lo que buscaban ese día."
 5. "Pero no todo es malo." / **¿QUÉ APRENDÍ?** / "3 lecciones" · 1 Mentalidad · 2 Cabeza fría · 3 Contarlo
-6. LECCIÓN 1 · **MENTALIDAD** · "el obstáculo también es información" · ✗ esperar que cambie el clima / ✓ licuados de frutilla y banana · tragos · cookie con helado · "Así llegamos al punto de equilibrio."
-7. LECCIÓN 2 · **CABEZA FRÍA** · "no te paralices con el primer fracaso" · ✗ levantar todo / ✓ buscar la puerta que se abrió · "Cuando se cierra una puerta, mirá cuál se abrió."
-8. LECCIÓN 3 · CONTARLO — "Todos muestran" / "los logros." / "Mostrá también" / **LOS FRACASOS.** · "Conectan más y te dan credibilidad" / "para cuando te va bien."
+6. LECCIÓN 1 · **MENTALIDAD** · "el obstáculo también es información" · foto del cartel del puesto · "Cuando no vendíamos, sumamos:" ✓ licuados de frutilla y banana · ✓ tragos · ✓ cookies con helado · "Así llegamos al punto de equilibrio."
+7. LECCIÓN 2 · **CABEZA FRÍA** · "no te paralices con el primer fracaso" · ✕ La primera reacción: "Frustrarme y querer levantar todo." / ✓ Con la cabeza fría: "Buscar qué tenía a mano y qué puerta se abrió." · "Cuando se cierra una puerta, mirá cuál se abrió."
+8. LECCIÓN 3 · **CONTARLO** · "mostrá los fracasos, no solo los logros" · posteo 1 "Lo que se muestra: el puesto armado" / posteo 2 "Lo que también hay que mostrar: 700 cookies que volvieron" · chips: Conecta más · Da credibilidad · Te acompañan · "Contar cuando te va mal no tiene nada de malo."
 9. Somos Uribe Bakes — "comentá" **FERIA** "y contame la tuya:" · Qué salió mal · Qué hiciste en el momento · Qué aprendiste · "SEGUINOS PARA LA PRÓXIMA"
 
 ## 4. Leyenda
@@ -44,3 +44,5 @@ Ver `leyenda.txt`.
 Ronda 1 → 2: el 900 se veía oliva (la sombra se mezclaba con el brillo) → sin sombra en el número; los slides de contexto tenían el texto arriba y un hueco abajo → bajé el bloque y agrandé el cuerpo a 48 px.
 
 Cambios pedidos (14/12): portada con el video de la mano agarrando cookies; slide 2 suma "Fui con 900 cookies."; sin cabecera ni pie; textos fijos desde el primer cuadro (sin animación de texto, solo se mueven los fondos); slide 5 pasa a ser la bisagra "¿Qué aprendí?".
+
+- 3ª ronda: slide 3 con "Me dio confianza ser el / ÚNICO / puesto de cookies en la feria"; lecciones 6-8 rediseñadas sin terminales (cartel real, tarjetas ✕/✓, posteos + chips).
