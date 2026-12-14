@@ -45,3 +45,7 @@ Ver `leyenda.txt`.
 ## 5. Notas (la rúbrica de referencias/critica.md, por ronda)
 | Ronda | Ritmo | Movimiento | Jerarquía | Creatividad | Portada | Lectura en móvil | Loop | Sonido |
 |---|---|---|---|---|---|---|---|---|
+| 1 (estático) | 8 | — | 9 | 7 | 7 | 8 | — | — |
+| 2 (estático + animado) | 8 | 8 | 9 | 8 | 8 | 8 | 9 (los 9 cierran; el 2 se corrigió pintando el tachado en canvas) | 8 (-14,1 LUFS, sin salto en la costura) |
+
+Correcciones de la ronda 1 a la 2: bokeh amarillo demasiado saturado → dorado suave; la cookie desenfocada delante parecía una cara → más desenfoque y menos opacidad; definición y cuerpo pegados en los pasos → 12 px más de aire; foto del CTA gris → corrección de color cálida.

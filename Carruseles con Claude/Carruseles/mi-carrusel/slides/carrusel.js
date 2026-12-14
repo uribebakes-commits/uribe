@@ -64,9 +64,12 @@
     P.video = gigante(P.vw, 'ant', 'VIDEO', 380, 700, { cx: 540, base: 640 }, { color: c.tx });
     const vw = P.video.offsetWidth, fs = parseFloat(P.video.style.fontSize);
     const tx0 = 540 - vw / 2 - 44, ty0 = 640 - V.cap(fs) * 0.55 - 19, tw = vw + 88;
-    const tsv = M.el(P.vw, 'div', 'abs', null, { left: '0', top: '0', width: '1080px', height: '1350px' });
-    tsv.innerHTML = `<svg width="1080" height="1350" style="display:block"><rect x="${tx0}" y="${ty0}" width="${tw}" height="38" rx="6" fill="${c.acento}" transform="rotate(-5 ${tx0} ${ty0 + 19})"/></svg>`;
-    P.tacha = tsv.querySelector('rect'); P.tachaW = tw;
+    // el tachado, girado, pintado en canvas (determinista: mismo s, mismo píxel)
+    const tcv = M.el(P.vw, 'canvas', 'abs', null, { left: '0', top: '0' }); tcv.width = 1080; tcv.height = 1350;
+    const tg = tcv.getContext('2d'); let tUlt = -1;
+    P.tacha = (s) => { const k = Math.round(s * 1000); if (k === tUlt) return; tUlt = k; tg.setTransform(1, 0, 0, 1, 0, 0); tg.clearRect(0, 0, 1080, 1350);
+      if (k <= 0) return; tg.translate(tx0, ty0 + 19); tg.rotate(-5 * Math.PI / 180); tg.beginPath(); tg.roundRect(0, -19, tw * k / 1000, 38, 6); tg.fillStyle = c.acento; tg.fill(); };
+    P.tacha(1);
     P.mid = linea(q, 'raj', 'y es una página que se mueve sola', { cx: 540, base: 732, fs: 52 }, { color: c.tx });
     M.encaja(P.mid, 936); M.coloca(P.mid, { cx: 540, base: 732 });
     M.el(q, 'div', 'abs', null, { left: '280px', top: '768px', width: '520px', height: '2px', background: c.fio });
@@ -93,7 +96,7 @@
       V.revela(P.vch, t, { a: 0.8, paso: 0.07, dur: 1.1, estilo: 'enfoque', blur: 26 });
       let s = 1; // el tachado se retira con la salida y se vuelve a dibujar en 2,0
       if (t >= 0.12 && t < 0.32) s = 1 - M.inOutC(M.seg(t, 0.12, 0.32)); else if (t >= 0.32 && t < 2.0) s = 0; else if (t >= 2.0 && t < 2.5) s = V.E.out(M.seg(t, 2.0, 2.5));
-      const tw2 = s === 1 ? String(P.tachaW) : (P.tachaW * s).toFixed(2); if (P.tacha.getAttribute('width') !== tw2) P.tacha.setAttribute('width', tw2);
+      P.tacha(s);
       V.revela(P.wMid, t, { a: 2.6, paso: 0.045, estilo: 'sube', blur: 12, y: 20 });
       V.revela(P.wBody, t, { a: 2.9, clave: (p) => p._linea, paso: 0.16, dur: 0.9, estilo: 'enfoque', blur: 18 });
       V.revela(P.pills, t, { a: 3.3, paso: 0.1, dur: 0.9, estilo: 'sube', blur: 12, y: 26 });
