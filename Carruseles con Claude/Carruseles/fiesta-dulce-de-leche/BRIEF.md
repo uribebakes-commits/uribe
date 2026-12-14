@@ -25,7 +25,7 @@
 1. LA FIESTA DEL DULCE DE LECHE — "Llevé" / **900** / "cookies a una feria." · `3 DÍAS · 1 PUESTO · 0 OTRAS COOKIES`
 2. "Volví con" / **700** / "cookies en el freezer." · "Vendí 200. Fue una decepción enorme." · "Lo que hicimos en el medio, sí funcionó."
 3. EL PLAN — **ÚNICO** · "el único puesto de cookies de la feria" · "Tres días en Cañuelas y 900 cookies congeladas. Pensé que ser el único me iba a hacer destacar." · "Y fui el único."
-4. LO QUE PASÓ — **CALOR** · "y la gente buscaba algo más barato" · "Hacía mucho calor. La gente buscaba algo económico para pasar el día, no una cookie gruesa." · "Nadie estaba buscando lo que yo llevé."
+4. LO QUE PASÓ — **CALOR** · "y la gente buscaba algo más barato" · "Hacía mucho calor. La gente buscaba algo económico para pasar el día, no una cookie gruesa." · "Lo que llevé no era lo que buscaban ese día."
 5. EL ERROR — **LUGAR** · "no era el producto para ese lugar" · "Ser el único no alcanza. Tenés que ser lo que la gente busca ahí, ese día y con ese clima." · "Único no es lo mismo que adecuado."
 6. LECCIÓN 1 · **MENTALIDAD** · "el obstáculo también es información" · ✗ esperar que cambie el clima / ✓ licuados de frutilla y banana · tragos · cookie con helado · "Así llegamos al punto de equilibrio."
 7. LECCIÓN 2 · **CABEZA FRÍA** · "no te paralices con el primer fracaso" · ✗ levantar todo / ✓ buscar la puerta que se abrió · "Cuando se cierra una puerta, mirá cuál se abrió."
