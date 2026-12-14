@@ -1,0 +1,53 @@
+{
+  "tema": "Box navideña de 4 cookies, por encargo para el 24/12",
+  "slides": [
+    {
+      "foto": "fotos/portada.jpg",
+      "encuadre": "center 70%",
+      "posicion": "arriba",
+      "titulo": "Box navideña",
+      "acento": "4 cookies para regalar",
+      "tamAcento": 86
+    },
+    {
+      "foto": "fotos/nutella.jpg",
+      "encuadre": "center 60%",
+      "posicion": "arriba",
+      "titulo": "Nutella",
+      "texto": "con topper de gingerbread"
+    },
+    {
+      "foto": "fotos/redvelvet.jpg",
+      "encuadre": "center 62%",
+      "posicion": "arriba",
+      "titulo": "Red Velvet",
+      "acento": "con cheesecake"
+    },
+    {
+      "foto": "fotos/cacao70.jpg",
+      "encuadre": "center 55%",
+      "posicion": "arriba",
+      "titulo": "Cacao 70%",
+      "acento": "con ganache"
+    },
+    {
+      "foto": "fotos/clasica.jpg",
+      "encuadre": "center 62%",
+      "posicion": "arriba",
+      "titulo": "La clásica",
+      "acento": "con muchos chips"
+    },
+    {
+      "foto": "fotos/cierre.jpg",
+      "encuadre": "center 65%",
+      "posicion": "arriba",
+      "titulo": "Reservá hasta 22/12",
+      "acento": "retirás el 24/12",
+      "texto": "Unidades limitadas 🎄",
+      "logo": true,
+      "logoAbajo": 70,
+      "tamTitulo": 104,
+      "logoAncho": 380
+    }
+  ]
+}
