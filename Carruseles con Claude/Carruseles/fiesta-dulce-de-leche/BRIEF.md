@@ -38,3 +38,7 @@ Ver `leyenda.txt`.
 ## 5. Notas
 | Ronda | Ritmo | Movimiento | Jerarquía | Creatividad | Portada | Lectura en móvil | Loop | Sonido |
 |---|---|---|---|---|---|---|---|---|
+| 1 (estático) | 8 | — | 8 | 8 | 7 | 7 | — | — |
+| 2 (estático + animado) | 8 | 8 | 9 | 8 | 9 | 8 | 9 (los 9 cierran) | 8 (-14 LUFS) |
+
+Ronda 1 → 2: el 900 se veía oliva (la sombra se mezclaba con el brillo) → sin sombra en el número; los slides de contexto tenían el texto arriba y un hueco abajo → bajé el bloque y agrandé el cuerpo a 48 px.

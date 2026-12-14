@@ -1,0 +1,47 @@
+{
+ "01": {
+  "duracion_s": 8,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4
+ },
+ "02": {
+  "duracion_s": 6,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4
+ },
+ "03": {
+  "duracion_s": 6,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4
+ },
+ "04": {
+  "duracion_s": 6,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4
+ },
+ "05": {
+  "duracion_s": 6,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4
+ },
+ "06": {
+  "duracion_s": 6,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4
+ },
+ "07": {
+  "duracion_s": 6,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4
+ },
+ "08": {
+  "duracion_s": 6,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4
+ },
+ "09": {
+  "duracion_s": 8,
+  "lufs": -14.0,
+  "pico_dbtp": -1.4
+ }
+}
