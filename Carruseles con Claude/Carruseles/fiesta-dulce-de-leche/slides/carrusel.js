@@ -247,15 +247,17 @@
     8: { tema: 'violeta', numero: 3, gesto: 'halo', pill: 'LECCIÓN 3', palabra: 'contarlo', def: 'mostrá los fracasos, no solo los logros',
       fecho: 'Contar cuando te va mal no tiene nada de malo.',
       prueba: (q, c) => {
-        [['LO QUE SE MUESTRA', 'El puesto armado', '../recursos/f3-puesto.jpg', '50% 40%'], ['LO QUE TAMBIÉN HAY QUE MOSTRAR', '700 cookies que volvieron', '../recursos/f2-sobrantes.jpg', '50% 50%']].forEach(([et, tt, src, pos], i) => {
-          const k = caja(q, 72 + i * 486, 572, 450, 430, { background: V.C.claro, boxShadow: '0 26px 50px -26px rgba(30,19,13,.75)' });
-          const f = M.el(k, 'img', null, null, { position: 'absolute', left: '0', top: '0', width: '450px', height: '300px', objectFit: 'cover', objectPosition: pos }); f.src = src;
-          txt(k, 'mono', et, { left: '24px', top: '322px', fontSize: '17px', color: 'rgba(42,26,16,.6)', fontWeight: 700 });
-          txt(k, 'raj', tt, { left: '24px', top: '358px', fontSize: '38px', color: V.C.tinta, whiteSpace: 'nowrap' });
+        [['LO QUE SE MUESTRA', ['El puesto', 'armado'], '../recursos/f3-puesto.jpg', '50% 40%', false],
+         ['LO QUE TAMBIÉN HAY QUE MOSTRAR', ['700 cookies', 'que volvieron'], '../recursos/f2-sobrantes.jpg', '50% 50%', false],
+         ['CUANDO CONTÉ UN FRACASO', ['+1,1 M', 'de views'], '../recursos/f6-video.jpg', '50% 45%', true]].forEach(([et, tt, src, pos, dest], i) => {
+          const k = caja(q, 72 + i * 320, 572, 296, 452, { background: dest ? V.C.noche : V.C.claro, boxShadow: '0 26px 50px -26px rgba(30,19,13,.75)' });
+          const f = M.el(k, 'img', null, null, { position: 'absolute', left: '0', top: '0', width: '296px', height: '270px', objectFit: 'cover', objectPosition: pos }); f.src = src;
+          const e = txt(k, 'mono', et, { left: '20px', top: '288px', width: '256px', fontSize: '15px', lineHeight: '1.35', color: dest ? 'rgba(255,248,238,.65)' : 'rgba(42,26,16,.6)', fontWeight: 700, whiteSpace: 'normal' });
+          tt.forEach((l, j) => txt(k, 'raj', l, { left: '20px', top: (346 + j * 42) + 'px', fontSize: dest && j === 0 ? '40px' : '34px', color: dest ? V.C.claro : V.C.tinta, whiteSpace: 'nowrap' }));
         });
         let x = 72;
         ['Conecta más', 'Da credibilidad', 'Te acompañan'].forEach((t) => {
-          const e = M.el(q, 'div', 'abs raj', t, { left: x + 'px', top: '1030px', height: '76px', padding: '0 26px', display: 'flex', alignItems: 'center', borderRadius: '38px', border: `2px solid ${V.C.tinta}`, color: V.C.tinta, fontSize: '36px', whiteSpace: 'nowrap' });
+          const e = M.el(q, 'div', 'abs raj', t, { left: x + 'px', top: '1046px', height: '72px', padding: '0 26px', display: 'flex', alignItems: 'center', borderRadius: '38px', border: `2px solid ${V.C.tinta}`, color: V.C.tinta, fontSize: '36px', whiteSpace: 'nowrap' });
           x += e.offsetWidth + 18;
         });
       } },

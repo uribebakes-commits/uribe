@@ -29,7 +29,7 @@
 5. "Pero no todo es malo." / **¿QUÉ APRENDÍ?** / "3 lecciones" · 1 Mentalidad · 2 Cabeza fría · 3 Contarlo
 6. LECCIÓN 1 · **MENTALIDAD** · "el obstáculo también es información" · foto del cartel del puesto · "Cuando no vendíamos, sumamos lo que la gente buscaba:" ✓ licuados de frutilla y banana · ✓ tragos · ✓ cookies con helado · "Así llegamos al punto de equilibrio."
 7. LECCIÓN 2 · **CABEZA FRÍA** · "no te paralices con el primer fracaso" · ✕ La primera reacción: "Frustrarme y querer levantar todo." / ✓ Con la cabeza fría: "Buscar qué tenía a mano y aplicar rápido." · "Cuando se cierra una puerta, mirá cuál se abrió."
-8. LECCIÓN 3 · **CONTARLO** · "mostrá los fracasos, no solo los logros" · posteo 1 "Lo que se muestra: el puesto armado" / posteo 2 "Lo que también hay que mostrar: 700 cookies que volvieron" · chips: Conecta más · Da credibilidad · Te acompañan · "Contar cuando te va mal no tiene nada de malo."
+8. LECCIÓN 3 · **CONTARLO** · "mostrá los fracasos, no solo los logros" · posteo 1 "Lo que se muestra: el puesto armado" / posteo 2 "Lo que también hay que mostrar: 700 cookies que volvieron" / posteo 3 (captura del reel "Nuestra MAYOR DECEPCIÓN del año") "Cuando conté un fracaso: +1,1 M de views" · chips: Conecta más · Da credibilidad · Te acompañan · "Contar cuando te va mal no tiene nada de malo."
 9. Somos Uribe Bakes — "comentá" **FERIA** "y contame la tuya:" · Qué salió mal · Qué hiciste en el momento · Qué aprendiste · "SEGUINOS PARA LA PRÓXIMA"
 
 ## 4. Leyenda
