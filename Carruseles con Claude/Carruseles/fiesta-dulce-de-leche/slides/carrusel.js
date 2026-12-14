@@ -32,42 +32,53 @@
   const PUESTO = '../recursos/f3-puesto.jpg';
   const puesto = (tema) => ({ blur: 14, tinte: TINTE[tema], pos: [0.5, 0.45] });
   const SOMBRA = '6px 8px 6px rgba(0,0,0,.65)';
+  V.cab = () => {}; V.pie = () => {}; // sin el texto chico de arriba y de abajo
 
-  // ---------- 01 · portada (foto: las bateas de cookies congeladas): "Llevé 900 cookies a una feria." ----------
-  function portada(q) {
-    const c = V.fondo(q, 'noche', 11); c.tema = 'noche'; V.cab(q, c, 'URIBE BAKES', 'FIESTA DEL DULCE DE LECHE');
+  // ---------- 01 · portada (video: la mano agarrando las cookies congeladas): "Llevé 900 cookies a una feria y pasó lo que menos esperaba." ----------
+  // el video es una secuencia de fotos (recursos/v1/000-215.jpg, 7,2 s a 30 fps); el último 0,75 s funde de vuelta al primer cuadro para que el loop cierre
+  const NV = 216, FUNDE = 7.2;
+  async function portada(q) {
+    const imgs = await Promise.all(Array.from({ length: NV }, (_, i) => carga(`../recursos/v1/${String(i).padStart(3, '0')}.jpg`)));
+    const c = V.fondo(q, 'noche', 11); c.tema = 'noche';
+    const vcv = M.el(q, 'canvas', 'capa'); vcv.width = M.W; vcv.height = M.H; q.firstChild.after(vcv);
+    const vg = vcv.getContext('2d'); let ultimo = '';
+    const capa = () => { const gr = vg.createLinearGradient(0, 0, 0, M.H);
+      [[0, 0.6], [0.3, 0.3], [0.55, 0.45], [1, 0.88]].forEach(([p, a]) => gr.addColorStop(p, `rgba(20,12,8,${a})`)); vg.fillStyle = gr; vg.fillRect(0, 0, M.W, M.H); };
+    const video = (t) => {
+      let i = Math.min(NV - 1, Math.floor(t * 30 + 1e-6)), u = 0;
+      if (t >= FUNDE) { i = NV - 1; u = Math.min(1, M.inOutC(M.seg(t, FUNDE, 7.95))); }
+      const k = i + ':' + u.toFixed(3); if (k === ultimo) return; ultimo = k;
+      vg.globalAlpha = 1; vg.drawImage(imgs[i], 0, 0, M.W, M.H);
+      if (u > 0) { vg.globalAlpha = u; vg.drawImage(imgs[0], 0, 0, M.W, M.H); vg.globalAlpha = 1; }
+      capa();
+    };
     const P = {};
     P.l1 = linea(q, 'raj', 'Llevé', { x: 72, base: 330, fs: 96 }, { color: c.tx, textShadow: SOMBRA });
-    P.big = gigante(q, 'ant', '900', 600, 936, { x: 60, base: 860 }, { color: c.acento });
+    P.big = gigante(q, 'ant', '900', 560, 936, { x: 60, base: 780 }, { color: c.acento });
     const ch = V.cap(parseFloat(P.big.style.fontSize));
-    M.coloca(P.l1, { x: 72, base: 860 - ch - 50 });
-    P.l3 = linea(q, 'raj', 'cookies a una feria.', { x: 72, base: 962, fs: 92 }, { color: c.tx, textShadow: SOMBRA });
+    M.coloca(P.l1, { x: 72, base: 780 - ch - 50 });
+    P.l3 = linea(q, 'raj', 'cookies a una feria', { x: 72, base: 880, fs: 92 }, { color: c.tx, textShadow: SOMBRA });
     M.encaja(P.l3, 936);
-    let x = 72; P.trio = [];
-    ['3 DÍAS', '1 PUESTO', '0 OTRAS COOKIES'].forEach((s, i) => {
-      if (i) { P.trio.push(linea(q, 'mono', '·', { x, base: 1080 }, { fontSize: '28px', color: c.acento, fontWeight: 700 })); x += 42; }
-      const e = linea(q, 'mono', s, { x, base: 1080 }, { fontSize: '28px', color: c.tx, fontWeight: 700, textShadow: '3px 4px 4px rgba(0,0,0,.7)' }); e._clave = true; P.trio.push(e); x += e.offsetWidth + 26;
-    });
-    V.pie(q, c);
-    const esc = V.escena(q, { tema: 'noche', dur: 8, semilla: 1, orbes: 0, bokeh: 4,
-      halos: [{ t: 1.9, dur: 1.8, x: 60 + P.big.offsetWidth / 2, y: 860 - ch / 2, r: 520, col: '253,223,15', a: 0.18 }], focos: [{ t: 4.0, dur: 1.8, b: 8 }] });
+    P.l4 = linea(q, 'raj', 'y pasó lo que', { x: 72, base: 1060, fs: 84 }, { color: c.tx, textShadow: SOMBRA });
+    P.l5 = linea(q, 'raj', 'menos esperaba.', { x: 72, base: 1150, fs: 84 }, { color: c.acento, textShadow: SOMBRA });
+    const esc = V.escena(q, { tema: 'noche', dur: 8, semilla: 1, orbes: 0, bokeh: 0,
+      halos: [{ t: 1.9, dur: 1.8, x: 60 + P.big.offsetWidth / 2, y: 780 - ch / 2, r: 520, col: '253,223,15', a: 0.18 }] });
     const brillo = V.brillo(P.big, 'rgba(255,255,255,.9)');
-    P.w1 = V.partir(P.l1, 'word'); P.ch = V.partir(P.big, 'char'); P.w3 = V.partir(P.l3, 'word');
+    P.w1 = V.partir(P.l1, 'word'); P.ch = V.partir(P.big, 'char'); P.w3 = V.partir(P.l3, 'word'); P.w4 = V.partir(P.l4, 'word'); P.w5 = V.partir(P.l5, 'word');
     esc.alFrente();
     window.seek = (t) => {
-      esc.dibuja(t);
+      video(t); esc.dibuja(t);
       V.revela(P.w1, t, { a: 0.5, paso: 0.07, estilo: 'sube', blur: 14, y: 26 });
       V.revela(P.ch, t, { a: 0.85, paso: 0.12, dur: 1.1, estilo: 'sube', blur: 22, y: 60 });
       brillo.at(t, 2.0, 1.2);
       V.revela(P.w3, t, { a: 1.5, paso: 0.06, estilo: 'sube', blur: 12, y: 22 });
-      V.revela(P.trio, t, { a: 2.6, paso: 0.08, estilo: 'enfoque', blur: 18 });
-      P.trio.filter((e) => e._clave).forEach((e, i) => pone(e, 'color', t >= 5.5 + i * 0.5 && t < 5.95 + i * 0.5 ? c.acento : c.tx));
+      V.revela(P.w4, t, { a: 3.0, paso: 0.09, estilo: 'enfoque', blur: 18 });
+      V.revela(P.w5, t, { a: 3.5, paso: 0.12, dur: 1.0, estilo: 'enfoque', blur: 22 });
       return true;
     };
     M.slide({ indice: 1, duracion: 8, golpes: [
       { t: 0.5, tipo: 'barrido', que: 'entra Llevé' }, { t: 1.0, tipo: 'barrido', que: 'entra 900' }, { t: 2.0, tipo: 'brillo', que: 'brillo en 900' },
-      { t: 3.0, tipo: 'clic', que: 'entra el recibo', ganancia: 0.5 }, { t: 4.0, tipo: 'barrido', que: 'foco de cámara', ganancia: 0.6 },
-      { t: 5.5, tipo: 'clic', que: '3 días', ganancia: 0.6 }, { t: 6.0, tipo: 'clic', que: '1 puesto', ganancia: 0.6 }, { t: 6.5, tipo: 'clic', que: '0 otras cookies', ganancia: 0.6 },
+      { t: 3.0, tipo: 'barrido', que: 'y pasó lo que', ganancia: 0.6 }, { t: 3.5, tipo: 'campana', que: 'menos esperaba', ganancia: 0.8 },
     ] });
   }
 
@@ -75,10 +86,11 @@
   function slide2(q) {
     const c = V.fondo(q, 'noche', 12); c.tema = 'noche'; V.cab(q, c);
     const P = {};
+    P.fui = linea(q, 'raj', 'Fui con 900 cookies.', { x: 72, base: 230, fs: 64 }, { color: c.tx, textShadow: SOMBRA });
     P.top = linea(q, 'raj', 'Volví con', { x: 72, base: 300, fs: 96 }, { color: c.tx, textShadow: SOMBRA });
     P.num = gigante(q, 'ant', '700', 600, 936, { x: 60, base: 820 }, { color: c.tx, textShadow: SOMBRA });
     const ch = V.cap(parseFloat(P.num.style.fontSize));
-    M.coloca(P.top, { x: 72, base: 820 - ch - 50 });
+    M.coloca(P.top, { x: 72, base: 820 - ch - 50 }); M.coloca(P.fui, { x: 72, base: 820 - ch - 50 - 120 });
     P.mid = linea(q, 'raj', 'cookies sin vender.', { x: 72, base: 922, fs: 92 }, { color: c.tx, textShadow: SOMBRA });
     M.encaja(P.mid, 936);
     P.body = linea(q, 'raj6', 'Vendí 200. Fue una decepción enorme.', { x: 72, base: 1010, fs: 46 }, { color: c.tx, textShadow: SOMBRA });
@@ -87,11 +99,12 @@
     const esc = V.escena(q, { tema: 'noche', dur: 6, semilla: 2, orbes: 0, bokeh: 4,
       halos: [{ t: 2.6, dur: 1.6, x: 60 + P.num.offsetWidth / 2, y: 820 - ch / 2, r: 480, col: '255,244,220', a: 0.16 }] });
     const sub = V.subrayado(q, P.num, c.acento, 7, 9);
-    P.wTop = V.partir(P.top, 'word'); P.wMid = V.partir(P.mid, 'word'); P.wBody = V.partir(P.body, 'word');
+    P.wFui = V.partir(P.fui, 'word'); P.wTop = V.partir(P.top, 'word'); P.wMid = V.partir(P.mid, 'word'); P.wBody = V.partir(P.body, 'word');
     esc.alFrente();
     window.seek = (t) => {
       esc.dibuja(t);
-      V.revela(P.wTop, t, { a: 0.5, paso: 0.07, estilo: 'sube', blur: 14, y: 26 });
+      V.revela(P.wFui, t, { a: 0.4, paso: 0.05, estilo: 'sube', blur: 12, y: 20 });
+      V.revela(P.wTop, t, { a: 0.6, paso: 0.07, estilo: 'sube', blur: 14, y: 26 });
       V.revela([P.num], t, { a: 0.8, dur: 0.9, estilo: 'enfoque', blur: 24 });
       // el contador: 900 → 700 entre 1,0 y 2,5 s (de a 10), después queda en 700
       let v = 700; if (t >= 0.32 && t < 1.0) v = 900; else if (t >= 1.0 && t < 2.5) v = 900 - Math.round(20 * M.inOutC(M.seg(t, 1.0, 2.5))) * 10;
@@ -177,7 +190,7 @@
       6: conFoto(PUESTO, puesto('lavanda'), (q) => S.regla(q, 6, LEC[6])),
       7: conFoto(PUESTO, puesto('noche'), (q) => S.regla(q, 7, LEC[7])),
       8: conFoto(PUESTO, puesto('violeta'), (q) => S.giro(q, { indice: 8, palabras: ['LECCIÓN 3', 'CONTARLO'], l1: 'Todos muestran', l2: 'los logros.', l3: 'Mostrá también', grande: 'los fracasos.', cuerpo: ['Conectan más y te dan credibilidad', 'para cuando te va bien.'] })),
-      9: conFoto(PUESTO, puesto('noche'), (q) => S.cta(q, { indice: 9, kw: 'FERIA', pre: 'y contame la tuya:', foto: '../recursos/f4-cartel.jpg', fotoPos: '50% 30%', seg: 'SEGUINOS PARA LA PRÓXIMA', items: [
+      9: conFoto(PUESTO, puesto('noche'), (q) => S.cta(q, { indice: 9, kw: 'FERIA', pre: 'y contame la tuya:', foto: '../recursos/f4-cartel.jpg', fotoPos: '50% 30%', seg: ' ', items: [
         { ic: 'reel', titulo: 'Qué salió mal', sub: 'lo que no esperabas' },
         { ic: 'checklist', titulo: 'Qué hiciste', sub: 'en el momento' },
         { ic: 'diamante', titulo: 'Qué aprendiste', sub: 'lo que te llevaste' },
