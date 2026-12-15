@@ -1,6 +1,6 @@
-CÓMO SUBIRLO (8 imágenes)
+CÓMO SUBIRLO (8 slides: 5 fotos y 3 videos)
 
-1. Pasá las imágenes al celular sin comprimir (Drive, iCloud o AirDrop; por WhatsApp, como Documento).
-2. Instagram: + → Publicación → Seleccionar varios → elegí 01 a 08 en orden.
-3. Pegá el texto de leyenda.txt.
-4. Si querés, sumá una música tranquila de Instagram.
+1. Pasá los archivos al celular sin comprimir (Drive, iCloud o AirDrop; por WhatsApp, como Documento).
+2. Instagram: + → Publicación → Seleccionar varios → elegí del 01 al 08 en orden (03, 06 y 07 son videos).
+3. Los videos van sin sonido: podés sumar una música tranquila de Instagram para todo el carrusel.
+4. Pegá el texto de leyenda.txt.
