@@ -9,3 +9,6 @@ Reels con Claude - Naty Uribelarrea/trabajo/
 Reels con Claude - Naty Uribelarrea/graficos/
 __pycache__/
 *.pyc
+
+# Análisis y Guiones: archivos de trabajo (fotogramas, audio, transcripciones crudas)
+Análisis y Guiones/Análisis/*/trabajo/
