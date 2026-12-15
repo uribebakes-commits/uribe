@@ -1,5 +1,5 @@
 """python3 videos.py → resultados/slide-03.mp4, slide-06.mp4, slide-07.mp4
-Cada video: el clip en blanco y negro (mismo tratamiento que las fotos de slides.html),
+Cada video: el clip en color (mismo tratamiento que las fotos de slides.html),
 recortado a 1080×1350 (o dos mitades de 1080×675) y el texto de resultados/capas/ encima.
 Correr antes: node render.js (genera las capas de texto)."""
 import subprocess, os
@@ -10,10 +10,10 @@ R = os.path.join(D, 'resultados')
 
 
 def trato(w, h, pos, oscuro):
-    # cubrir w×h, recortar en la posición vertical pos (como object-position), blanco y negro y oscurecer
-    k = 0.84 * (1 - oscuro)
+    # cubrir w×h, recortar en la posición vertical pos (como object-position), en color y oscurecer
+    k = 0.88 * (1 - oscuro)
     return (f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}:(iw-{w})/2:(ih-{h})*{pos},"
-            f"fps=30,hue=s=0,eq=contrast=1.18,colorchannelmixer=rr={k:.3f}:gg={k:.3f}:bb={k:.3f},setsar=1")
+            f"fps=30,eq=contrast=1.06:saturation=0.92,colorchannelmixer=rr={k:.3f}:gg={k:.3f}:bb={k:.3f},setsar=1")
 
 
 SLIDES = {
