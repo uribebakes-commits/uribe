@@ -34,7 +34,11 @@ Por eso cambiamos: capítulos de 30 minutos, más fáciles de escuchar. Y con el
 
 Comentá PODCAST y te mandamos nuestro último capítulo.
 
+## Fotos usadas (todo en blanco y negro)
+1 f1-estudio (los 3 en el estudio) · 2 f2-edicion (editando en la compu) · 3 f3a-armando + f3b-amigos (armando el estudio / charlando) · 4 f4a-sala + f4b-mesa (sala vacía / dos en la mesa) · 5 f5-pulgar · 6 f6-risa · 7 f7-camara · 8 f1-estudio oscurecida con el CTA.
+Cuadros sacados de los videos que mandaron. Fuente: `slides.html` → `node render.js` → `resultados/`.
+
 ## Pendiente
-- [ ] Fotos de ustedes (estudio, grabando, los 3 juntos, detalles). Sin fotos, la alternativa es la versión tipográfica sobre negro / hueso.
+- [x] Fotos: van con fotos (cuadros de sus videos).
 - [ ] Estático o animado (zoom lento de la foto + música tranquila).
 - [ ] OK del copy.
