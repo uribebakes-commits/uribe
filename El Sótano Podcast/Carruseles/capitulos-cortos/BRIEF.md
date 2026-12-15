@@ -34,7 +34,7 @@ Por eso cambiamos: capítulos de 30 minutos, más fáciles de escuchar. Y con el
 
 Comentá PODCAST y te mandamos nuestro último capítulo.
 
-## Fotos usadas (en color, levemente oscurecidas para leer el texto)
+## Fotos usadas (slides 1, 2 y 8 en blanco y negro; el resto en color, levemente oscurecidas)
 1 f1-estudio (los 3 en el estudio) · 2 f2-edicion (editando en la compu) · 3 f3a-armando + f3b-amigos (armando el estudio / charlando) · 4 f4a-escritorio + f4b-mesa (uno solo en el escritorio del estudio / dos en la mesa) · 5 f5-pulgar · 6 f6-risa · 7 f7-camara · 8 f1-estudio oscurecida con el CTA.
 Cuadros sacados de los videos que mandaron. **Slides 3, 6 y 7 son video** (`python3 videos.py`): 3 = los dos clips apilados (armando el estudio / charlando, 4,4 s), 6 = la escena de la risa (3,5 s), 7 = el video entero de la cámara (4,7 s). Sin sonido. En color. Fuente: `slides.html` → `node render.js` → `resultados/`.
 

@@ -7,6 +7,7 @@
   .f { position: absolute; left: 0; width: 1080px; overflow: hidden; }
   .f img { width: 100%; height: 100%; object-fit: cover; filter: contrast(1.06) saturate(.92) brightness(.88); display: block; }
   .f::after { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,var(--o, .22)); }
+  .bn .f img { filter: grayscale(1) contrast(1.18) brightness(.84); }
   .full { top: 0; height: 1350px; }
   .arr { top: 0; height: 675px; }
   .abj { top: 675px; height: 675px; }
@@ -19,13 +20,13 @@
 </style></head><body>
 
 <!-- 01 · gancho -->
-<div class="s" id="s1">
+<div class="s bn" id="s1">
   <div class="f full" style="--o:.30"><img src="recursos/f1-estudio.jpg" style="object-position: 50% 62%"></div>
   <div class="t c" style="top: 300px">Mientras todos hacen capítulos<br>de más de 1 hora,<br>nosotros decidimos que <span class="y">no</span>.</div>
 </div>
 
 <!-- 02 · pregunta -->
-<div class="s" id="s2">
+<div class="s bn" id="s2">
   <div class="f full" style="--o:.35"><img src="recursos/f2-edicion.jpg" style="object-position: 50% 60%"></div>
   <div class="t c" style="top: 170px">¿Por qué elegimos hacer<br>capítulos más cortos,<br>si todos hacen de +1 hora?</div>
 </div>
@@ -65,7 +66,7 @@
 </div>
 
 <!-- 08 · cta -->
-<div class="s" id="s8">
+<div class="s bn" id="s8">
   <div class="f full" style="--o:.55"><img src="recursos/f1-estudio.jpg" style="object-position: 50% 58%"></div>
   <div class="t c" style="top: 420px">Si querés acompañarnos y aprender<br>con nosotros todas las semanas,</div>
   <div class="t c" style="top: 600px; font-size: 64px; letter-spacing: -1px">comentá <span class="y">PODCAST</span></div>
