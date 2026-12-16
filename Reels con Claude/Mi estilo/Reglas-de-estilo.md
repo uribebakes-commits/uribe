@@ -2,6 +2,9 @@
 
 Basada en el análisis de 7 Reels reales de @uribebakes (`Mi estilo/referencias/`), medidos con ffmpeg y muestreo de píxeles directo sobre los fotogramas.
 
+## Catálogo de tomas (`Tomas/catalogo-clips.json`)
+Todo clip que el usuario sube para un proyecto se guarda en `Tomas/` con su nombre original (sin el prefijo de subida) y se agrega una entrada a `Tomas/catalogo-clips.json`: `{"tags": [...], "desc": "..."}` con 3-6 palabras clave en español y una descripción corta de qué muestra (local/sucursal, producto, proceso, exterior/interior, si sale una cara, etc.), basada en inspección real de fotogramas — nunca en el nombre de archivo solo. Antes de armar el plan de B-roll de un nuevo reel, **leer este catálogo primero** y cruzarlo contra las menciones de la narración/guion (ej. "Uribelarrea", "relleno", "Versalles") para proponer qué clips ya guardados encajan, en vez de usar siempre los mismos o preguntarle al usuario qué tiene. Si un clip no se llegó a inspeccionar en detalle, anotarlo como `"sin revisar"` en vez de inventar una descripción.
+
 ## Marca y tono
 - Marca: **Uribe Bakes** — "NY cookies", Versalles y Uribelarrea, Buenos Aires.
 - Tono: español rioplatense, casual, directo. CTAs cortos ("Pedí ya tu cookie", "Reservá por acá"). Preguntas retóricas ocasionales. Emojis con moderación (🎄🎁💰), nunca saturado.
