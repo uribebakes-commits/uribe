@@ -1,0 +1,14 @@
+{
+  "toma": "Voz en off (Audios/SEMANA_NAVIDAD_16-12.m4a) + clips a recibir",
+  "resolucion": "1080",
+  "estilo": "Reels con Claude/Mi estilo/Reglas-de-estilo.md",
+  "revision": "guiada",
+  "graficos": "pocos (solo si es necesario, no sobrecargar)",
+  "detras_de_cabeza": false,
+  "musica": "por definir",
+  "red": "todas",
+  "python": "/usr/local/bin/python3",
+  "perfil": "lento",
+  "tema": "Semana de Navidad - Uribe Bakes",
+  "notas_usuario": "Voz en off sobre clips que se van a ir pasando. Cortes rápidos, tomas dinámicas, zooms de vez en cuando. Subtítulos Kepler con keywords en acento. Título Impact+Kepler. Motion graphics mínimos."
+}
