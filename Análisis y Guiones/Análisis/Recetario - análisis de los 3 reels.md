@@ -34,3 +34,17 @@ Fecha: 2026-12-16 · Datos medidos en `datos.json` de cada carpeta. Transcripci�
 
 ## Falta
 - Métricas de cada reel (vistas, comentarios, ventas generadas) para saber cuál convirtió mejor.
+
+## Anexo · Métricas de Instagram, últimos 30 días (Windsor.ai, 2026-12-16)
+Los reels del recetario son más viejos: el plan de prueba de Windsor solo da 30 días de historia.
+
+| Fecha | Publicación | Vistas | Guardados | Compartidos | Saltan en 3 s |
+|---|---|---|---|---|---|
+| 12/12 | (sin texto) | 11.178 | 41 | 40 | 45% |
+| 14/12 | "En la Fiesta del Dulce de Leche no nos fue bien" | 10.568 | 24 | 11 | — |
+| 26/11 | "Así empieza una semana haciendo cookies" | 3.924 | 29 | 17 | 31% |
+| 27/11 | Cookie con helado, precio | 2.406 | 10 | 17 | 31% |
+| 12/12 | Box navideña (venta) | 996 | 4 | 4 | 52% |
+| 14/12 | Box navideña, ChatGPT $15.000 (venta) | 371 | 0 | 1 | 53% |
+
+Lectura: lo que más rinde es la historia de emprender (detrás de escena, fracasos y aprendizajes): hasta 10x más vistas que los reels de venta de producto, que además pierden a más de la mitad en los primeros 3 s. Es el mismo terreno del recetario: el relanzamiento debería apoyarse en contenido de emprendedor, no en "comprá".
