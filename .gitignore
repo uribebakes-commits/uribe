@@ -9,3 +9,6 @@ Reels con Claude - Naty Uribelarrea/trabajo/
 Reels con Claude - Naty Uribelarrea/graficos/
 __pycache__/
 *.pyc
+
+# Entregables que superan el limite de 100MB de GitHub (se mandan directo al usuario, no se versionan)
+Reels con Claude/Reels/2026-12-17 - Fiesta Uribelarrea/FINAL - Fiesta Uribelarrea.mp4
