@@ -774,7 +774,16 @@
   ],
   "desc": "Sin revisar en detalle"
  },
- "mostrador-navidad-blurred.jpg": {
+ "1000313182.mp4": {
+  "tags": [
+   "horno",
+   "produccion",
+   "hornear",
+   "cookies crudas"
+  ],
+  "desc": "Bandeja de bollos de masa cruda con chips de chocolate entrando/saliendo del horno, mano sosteniendo la bandeja. Sin caras."
+ },
+ "mostrador-navidad-sincensura.jpg": {
   "tags": [
    "mostrador",
    "local",
@@ -782,6 +791,6 @@
    "decoracion",
    "empleado"
   ],
-  "desc": "Mostrador de un local de Uribe Bakes decorado para Navidad, empleado empaquetando un pedido, vitrina con cookies, arbol de navidad al costado. Cara del empleado ya difuminada (no es Benja)."
+  "desc": "Mostrador de un local de Uribe Bakes decorado para Navidad, empleado empaquetando un pedido, vitrina con cookies, arbol de navidad al costado. Cara del empleado visible sin difuminar por pedido explicito del usuario."
  }
 }
