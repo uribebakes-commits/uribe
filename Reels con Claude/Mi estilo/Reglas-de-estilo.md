@@ -61,6 +61,7 @@ Todo clip que el usuario sube para un proyecto se guarda en `Tomas/` con su nomb
 - Caras de clientes sin permiso explícito (difuminar o cortar).
 - Mencionar o comparar con la competencia.
 - Contornos/stroke en el texto (usar solo sombra).
+- **Regla obligatoria de chequeo (no opcional): antes de entregar cualquier reel, revisar cada clip de B-roll usado buscando caras de terceros** (clientes, gente de fondo, cola, mostrador) — nunca asumir que un clip "de producto" no tiene gente solo por su descripción en el catálogo. Usar detección de caras (`cv2.CascadeClassifier` con `haarcascade_frontalface_default.xml` — instalar `opencv-python-headless==4.10.0.84`, NO la versión 5.x que quitó `CascadeClassifier`) sobre varios fotogramas de cada clip, confirmar visualmente los positivos (el detector da falsos positivos sobre texturas de comida), y difuminar con blur gaussiano doble solo las caras ajenas — nunca la cara del dueño/narrador.
 
 ## Método de exportación final (correr siempre, en todo proyecto, como último paso antes de entregar el `FINAL - <tema>.mp4`)
 Después de tener el video terminado (con música y máster), aplicar SIEMPRE este remux de cierre — no es un parche puntual, es el paso final estándar de exportación:
