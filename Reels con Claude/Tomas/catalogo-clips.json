@@ -840,5 +840,15 @@
    "local"
   ],
   "desc": "Empleado de espaldas acomodando y cargando cajas de pedidos mayoristas etiquetadas por sabor, en el local. Tramo usado muestra solo la espalda/nuca, sin cara visible."
+ },
+ "1000312455.mp4": {
+  "tags": [
+   "local",
+   "uribelarrea",
+   "interior",
+   "clientes",
+   "cola"
+  ],
+  "desc": "Interior del local de Uribelarrea (techo de madera a dos aguas, lamparas colgantes), clientes haciendo fila en el mostrador. Video grabado en horizontal con metadata de rotacion -180 (requiere transpose=2 para verse derecho). Caras de clientes difuminadas con blur_box en el carrusel."
  }
 }
