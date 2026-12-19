@@ -849,6 +849,6 @@
    "clientes",
    "cola"
   ],
-  "desc": "Interior del local de Uribelarrea (techo de madera a dos aguas, lamparas colgantes), clientes haciendo fila en el mostrador. Video grabado en horizontal con metadata de rotacion -180 (requiere transpose=2 para verse derecho). Caras de clientes difuminadas con blur_box en el carrusel."
+  "desc": "Interior del local de Uribelarrea (techo de madera a dos aguas, lamparas colgantes), clientes haciendo fila en el mostrador. Video grabado en horizontal con metadata de rotacion -180 (requiere transpose=2 para verse derecho). Caras sin difuminar en el carrusel por pedido explicito del usuario."
  }
 }
