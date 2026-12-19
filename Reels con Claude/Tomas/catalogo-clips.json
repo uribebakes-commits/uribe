@@ -792,5 +792,16 @@
    "empleado"
   ],
   "desc": "Mostrador de un local de Uribe Bakes decorado para Navidad, empleado empaquetando un pedido, vitrina con cookies, arbol de navidad al costado. Cara del empleado visible sin difuminar por pedido explicito del usuario."
+ },
+ "horno-prender.MOV": {
+  "tags": [
+   "local",
+   "exterior",
+   "noche",
+   "apertura",
+   "interior",
+   "navidad"
+  ],
+  "desc": "Recorrido nocturno del local: cartel iluminado afuera, entra y recorre el interior decorado para Navidad, vitrina, bandejas de cookies, termina saliendo a la calle y mostrando la vitrina de nuevo con un empleado de fondo."
  }
 }
