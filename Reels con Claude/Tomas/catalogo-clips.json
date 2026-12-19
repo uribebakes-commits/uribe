@@ -850,5 +850,15 @@
    "cola"
   ],
   "desc": "Interior del local de Uribelarrea (techo de madera a dos aguas, lamparas colgantes), clientes haciendo fila en el mostrador. Video grabado en horizontal con metadata de rotacion -180 (requiere transpose=2 para verse derecho). Caras sin difuminar en el carrusel por pedido explicito del usuario."
+ },
+ "1000210006-blurred.jpg": {
+  "tags": [
+   "cocina",
+   "casera",
+   "receta",
+   "produccion",
+   "dueno"
+  ],
+  "desc": "Foto en una cocina domestica: el dueño (Benja, cara visible) preparando masa junto a una mujer (cara difuminada, tercero no identificado explicitamente). Usada en la ultima slide del carrousel junto al CTA de la receta."
  }
 }
