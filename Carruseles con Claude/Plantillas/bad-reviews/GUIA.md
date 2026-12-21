@@ -1,4 +1,4 @@
-# Plantilla · BAD REVIEWS (Uribe Bakes)
+# Plantilla · MALAS RESEÑAS (Uribe Bakes)
 
 Fuente: *Pucho's Report* Vol. 039 (Guille Collado, 21/12/2026), trend 8, págs. 23-24.
 
@@ -22,24 +22,14 @@ Podés poner de 3 a 6 reseñas: el carrusel se arma solo con las que haya.
 3. `node render.js` genera `resultados/slide-01.png`… y `resultados/hoja.png`.
    Lo que quede entre corchetes sale resaltado en amarillo: es un hueco sin completar.
 
-## Reglas
-- **Solo reseñas reales**, copiadas tal cual (Google Maps, comentarios de Instagram, mensajes). Si son inventadas, el trend pierde la gracia y engaña a la gente.
-- **Nombre o inicial, sin apellido** ni foto de la persona, salvo que te dé permiso.
-- **La respuesta nunca va a la defensiva:** humor, agradecimiento o dar vuelta la queja. Si la queja era justa, decí qué cambiaron.
-- Elegí quejas que, leídas de nuevo, hablen bien de Uribe. Las de mala atención o de un producto en mal estado no van acá: esas se contestan en privado.
-
-## Qué reseñas buscar (y cómo responder)
-| Tipo de queja | Por qué suma | Forma de la respuesta |
-|---|---|---|
-| "Se agotaron" / "llegué tarde y no había" | Muestra que vuelan | "Perdón 😅 · Tip: los [día] a las [hora] sale tanda nueva" |
-| "Son enormes / no pude terminarla" | Muestra tamaño y relleno | "Para eso existe la caja para llevar" |
-| "Muy dulce / muy rellena" | Muestra que no escatiman | "Culpables. Probá la [sabor menos dulce]" |
-| "Había fila / tuve que esperar" | Muestra demanda | "Valió la pena, ¿no? 👀" |
-| "Ahora no puedo comer otras cookies" | Elogio disfrazado | "No nos hacemos cargo" |
-| "Queda lejos" (Versalles / Uribelarrea) | Muestra que viajan | "Tenemos dos locales para que te quede uno cerca" |
+## El formato de las reseñas (versión humor)
+Empiezan como una queja fuerte ("La peor decisión de mi semana", "Una estafa", "No vuelvo nunca más") y en la segunda frase se dan vuelta: la "queja" es un elogio.
+Las de este carrusel están inventadas, en ese tono, y firmadas con apodos ("Alguien que iba por una sola", "Viajero frecuente") y "Reseña sincera":
+no se presentan como reseñas de Google ni de personas reales. Mantené eso si sumás otras: apodo, no nombre real, y sin logo de Google.
+La respuesta de Uribe sigue el chiste ("Lo lamentamos mucho. La próxima te recomendamos la caja de 6.").
 
 ## Leyenda sugerida
-Nos animamos a mostrar nuestras peores reseñas 🙈
-Spoiler: algunas nos encantan.
+Estas son las peores reseñas que nos podrían dejar 🙈
+Spoiler: nos encantan.
 ¿Y vos? Dejanos la tuya, buena o mala, las leemos todas 👇
 📍 Versalles y Uribelarrea
