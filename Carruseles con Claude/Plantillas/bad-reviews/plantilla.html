@@ -60,13 +60,18 @@ const RESENAS = [
 const CIERRE = { foto: 'v-batidora.jpg', video: { src: 'clip-produccion.mp4', desde: 6.6, dur: 3.8 }, titulo: '¿Ya nos probaste?', texto: 'Dejanos tu reseña.<br>Buena o mala, las leemos todas.' };
 /* ====================================================================== */
 
+// ?tiktok → 1080×1920, con márgenes para la interfaz de TikTok (arriba y abajo)
+const TT = location.search.includes('tiktok');
+const L = TT ? { alto: 1920, portada: 230, num: 250, tarjeta: 330, cierre: 560, logo: 520 }
+             : { alto: 1350, portada: 70, num: 72, tarjeta: 130, cierre: 300, logo: 180 };
+if (TT) document.head.insertAdjacentHTML('beforeend', `<style>.s{height:${L.alto}px}</style>`);
 const ph = (t) => (t && t.trim().startsWith('[')) ? `<span class="ph">${t}</span>` : t;
 const total = RESENAS.length + 2;
 const html = [];
 html.push(`<div class="s" id="s1">
   <div class="foto" style="background-image:url('fotos/${PORTADA.foto}'); background-position: center 100%"></div>
   <div class="velo" style="background: linear-gradient(180deg, rgba(30,19,13,.85) 0%, rgba(30,19,13,.5) 26%, rgba(30,19,13,0) 42%)"></div>
-  <div class="abs" style="left:60px; right:60px; top:70px; text-align:center">
+  <div class="abs" style="left:60px; right:60px; top:${L.portada}px; text-align:center">
     <div class="estrellas" style="font-size:56px; margin:0 0 14px"><b>★</b>☆☆☆☆</div>
     <div class="imp sombra" style="font-size:150px; color:var(--amarillo); transform:rotate(-2deg); white-space:nowrap">${ph(PORTADA.titulo)}</div>
     <div class="kep sombra" style="font-size:72px; color:var(--claro); margin-top:18px">${ph(PORTADA.sub)}</div>
@@ -76,10 +81,10 @@ RESENAS.forEach((r, i) => {
   const n = i + 2, est = '<b>' + '★'.repeat(r.estrellas) + '</b>' + '☆'.repeat(5 - r.estrellas);
   const ini = r.nombre.replace(/[\[\]]/g, '').trim().charAt(0).toUpperCase() || '?';
   html.push(`<div class="s" id="s${n}">
-    <div class="foto" style="background-image:url('fotos/${r.foto}'); background-position:${r.pos || 'center'}; background-size:${r.tam || 'cover'}; ${r.nitida ? '' : 'filter: blur(3px); transform: scale(1.04)'}"></div>
+    <div class="foto" style="background-image:url('fotos/${r.foto}'); background-position:${TT ? (r.nitida ? 'center 0%' : 'center') : (r.pos || 'center')}; background-size:${TT ? (r.nitida ? 'auto 118%' : 'cover') : (r.tam || 'cover')}; ${r.nitida ? '' : 'filter: blur(3px); transform: scale(1.04)'}"></div>
     <div class="velo" style="background: ${r.nitida ? 'linear-gradient(180deg, rgba(30,19,13,.7) 0%, rgba(30,19,13,.45) 45%, rgba(30,19,13,.15) 100%)' : 'rgba(30,19,13,.62)'}"></div>
-    <div class="num">${n - 1}/${total - 2}</div>
-    <div class="abs" style="left:150px; right:150px; top:0; bottom:0; display:flex; flex-direction:column; justify-content:flex-start; padding-top:130px; gap:80px">
+    <div class="num" style="top:${L.num}px">${n - 1}/${total - 2}</div>
+    <div class="abs" style="left:150px; right:150px; top:0; bottom:0; display:flex; flex-direction:column; justify-content:flex-start; padding-top:${L.tarjeta}px; gap:80px">
       <div class="card" style="position:relative; left:auto; right:auto">
         <div class="cab"><div class="avatar">${ini}</div><div><div class="nombre">${ph(r.nombre)}</div><div class="meta">${ph(r.meta)}</div></div></div>
         <div class="estrellas">${est}</div>
@@ -91,12 +96,12 @@ RESENAS.forEach((r, i) => {
 html.push(`<div class="s" id="s${total}">
   <div class="foto" style="background-image:url('fotos/${CIERRE.foto}'); background-position: center"></div>
   <div class="velo" style="background: rgba(30,19,13,.68)"></div>
-  <div class="abs" style="left:72px; right:72px; top:300px; text-align:center">
+  <div class="abs" style="left:72px; right:72px; top:${L.cierre}px; text-align:center">
     <div class="estrellas" style="font-size:64px; margin:0 0 30px"><b>★★★★★</b></div>
     <div class="imp sombra" style="font-size:132px; color:var(--claro)">${ph(CIERRE.titulo)}</div>
     <div class="kep sombra" style="font-size:60px; color:var(--amarillo); margin-top:34px; line-height:1.2">${CIERRE.texto}</div>
   </div>
-  <div class="abs" style="left:50%; bottom:180px; width:230px; height:230px; transform:translateX(-50%); border-radius:50%; background:var(--claro); display:grid; place-items:center; box-shadow:0 20px 50px -20px rgba(0,0,0,.6)"><img src="fotos/logo.png" style="width:190px"></div>
+  <div class="abs" style="left:50%; bottom:${L.logo}px; width:230px; height:230px; transform:translateX(-50%); border-radius:50%; background:var(--claro); display:grid; place-items:center; box-shadow:0 20px 50px -20px rgba(0,0,0,.6)"><img src="fotos/logo.png" style="width:190px"></div>
 </div>`);
 document.getElementById('carrusel').innerHTML = html.join('');
 // para videos.py: qué slides llevan video de fondo
