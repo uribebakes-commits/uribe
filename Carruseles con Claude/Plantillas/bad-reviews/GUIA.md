@@ -19,7 +19,7 @@ Podés poner de 3 a 6 reseñas: el carrusel se arma solo con las que haya.
 ## Cómo usarla
 1. Abrí `plantilla.html` y editá solo el bloque de arriba (`PORTADA`, `RESENAS`, `CIERRE`).
 2. Las fotos van en `fotos/`. Para cada reseña, si se puede, usá la foto de la cookie de la que habla.
-3. `node render.js` genera `resultados/slide-01.png`… y `resultados/hoja.png`.
+3. `node render.js` y después `python3 videos.py` (para las slides con `video:` de fondo) generan `resultados/slide-01.png`… y `resultados/hoja.png`.
    Lo que quede entre corchetes sale resaltado en amarillo: es un hueco sin completar.
 
 ## El formato de las reseñas (versión humor)
@@ -33,3 +33,6 @@ Estas son las peores reseñas que nos podrían dejar 🙈
 Spoiler: nos encantan.
 ¿Y vos? Dejanos la tuya, buena o mala, las leemos todas 👇
 📍 Versalles y Uribelarrea
+
+## Fondos actuales
+1 portada-pistacho · 2 video de las cajas (clip-produccion 0-3,3 s) · 3 foto Kinder/Ferrero · 4 video de la fila en el local (clip-fila) · 5 video de cajas y bandeja (clip-produccion 3,3-6,6 s) · 6 foto pistacho · 7 video de la batidora (clip-produccion 6,6-10,4 s). Las slides con video salen en MP4 sin sonido.

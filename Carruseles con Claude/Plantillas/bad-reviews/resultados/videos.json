@@ -1,0 +1,30 @@
+{
+ "2": {
+  "velo": 0.62,
+  "blur": 3,
+  "src": "clip-produccion.mp4",
+  "desde": 0,
+  "dur": 3.3
+ },
+ "4": {
+  "velo": 0.62,
+  "blur": 3,
+  "src": "clip-fila.mp4",
+  "desde": 0,
+  "dur": 4
+ },
+ "5": {
+  "velo": 0.62,
+  "blur": 3,
+  "src": "clip-produccion.mp4",
+  "desde": 3.3,
+  "dur": 3.3
+ },
+ "7": {
+  "velo": 0.68,
+  "blur": 0,
+  "src": "clip-produccion.mp4",
+  "desde": 6.6,
+  "dur": 3.8
+ }
+}
