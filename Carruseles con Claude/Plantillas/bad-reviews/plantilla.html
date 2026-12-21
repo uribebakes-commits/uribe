@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Plantilla · Bad Reviews · Uribe Bakes</title>
+<style>
+  @font-face { font-family: 'Impact'; src: url('../../../Reels con Claude/Mi estilo/tipografias/Impact.ttf'); }
+  @font-face { font-family: 'Kepler'; src: url('../../../Reels con Claude/Mi estilo/tipografias/KeplerStdBoldScnItCapt.otf'); }
+  :root { --noche: #1E130D; --tinta: #2A1A10; --crema: #F5EEE3; --claro: #FFF8EE; --dorado: #C7A165; --amarillo: #FDDF0F; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #333; }
+  .s { width: 1080px; height: 1350px; position: relative; overflow: hidden; background: var(--noche); margin-bottom: 40px; }
+  .foto { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .velo { position: absolute; inset: 0; }
+  .imp { font-family: Impact, sans-serif; text-transform: uppercase; line-height: .92; }
+  .kep { font-family: Kepler, Georgia, serif; }
+  .sombra { text-shadow: 0 4px 24px rgba(0,0,0,.45); }
+  .abs { position: absolute; }
+
+  /* tarjeta de reseña, estilo Google */
+  .card { position: absolute; left: 90px; right: 90px; background: var(--claro); border-radius: 28px; padding: 44px 48px 48px;
+          box-shadow: 0 40px 80px -30px rgba(0,0,0,.7); transform: rotate(-1.5deg); }
+  .cab { display: flex; align-items: center; gap: 22px; }
+  .avatar { width: 84px; height: 84px; border-radius: 50%; background: var(--dorado); color: var(--claro); display: grid; place-items: center; font: 44px Impact, sans-serif; }
+  .nombre { font: 600 34px/1.1 Inter, Arial, sans-serif; color: var(--tinta); }
+  .meta { font: 400 24px/1.3 Inter, Arial, sans-serif; color: rgba(42,26,16,.55); margin-top: 4px; }
+  .estrellas { font-size: 52px; letter-spacing: 6px; margin: 26px 0 18px; color: #D9CFC2; }
+  .estrellas b { color: #F4B400; font-weight: 400; }
+  .resena { font-family: Kepler, Georgia, serif; font-size: 50px; line-height: 1.18; color: var(--tinta); }
+  .etiqueta { display: inline-block; background: var(--amarillo); color: var(--noche); font: 30px Impact, sans-serif; letter-spacing: 2px; padding: 10px 20px 8px; border-radius: 8px; transform: rotate(-2deg); }
+  .respuesta { color: var(--claro); font-family: Kepler, Georgia, serif; font-size: 54px; line-height: 1.15; }
+  .num { position: absolute; left: 72px; top: 72px; color: rgba(255,248,238,.7); font: 600 26px Inter, Arial, sans-serif; letter-spacing: 3px; }
+  .ph { background: rgba(253,223,15,.35); outline: 3px dashed var(--amarillo); outline-offset: 4px; }
+</style></head><body>
+<div id="carrusel"></div>
+<script>
+/* ======================================================================
+   EDITÁ SOLO ESTE BLOQUE
+   - resenas: una por slide. Copiá las reseñas REALES tal cual (Google Maps, comentarios, mensajes).
+     Nombre: solo el nombre o la inicial, sin apellido, salvo que la persona te dé permiso.
+   - respuesta: lo que contesta Uribe Bakes (con humor, nunca a la defensiva).
+   - foto: una de fotos/ (la cookie de la que habla la reseña si se puede).
+   - Si un texto empieza con "[" se pinta resaltado: es un hueco para completar.
+   ====================================================================== */
+const PORTADA = { foto: 'portada.jpg', titulo: 'Bad reviews', sub: 'en Uribe Bakes', bajada: '(y por qué nos encantan)' };
+const RESENAS = [
+  { nombre: '[Nombre]', meta: 'Reseña de Google · [hace 2 semanas]', estrellas: 1, texto: '[Copiá acá la reseña real tal cual la escribieron]', respuesta: '[La respuesta de Uribe: con humor, dando vuelta lo malo]', foto: 'clasica.jpg' },
+  { nombre: '[Nombre]', meta: 'Reseña de Google · [hace 1 mes]', estrellas: 2, texto: '[Segunda reseña real]', respuesta: '[Respuesta]', foto: 'cacao70.jpg' },
+  { nombre: '[Nombre]', meta: 'Comentario en Instagram', estrellas: 1, texto: '[Tercera reseña real]', respuesta: '[Respuesta]', foto: 'nutella.jpg' },
+  { nombre: '[Nombre]', meta: 'Reseña de Google · [hace 3 meses]', estrellas: 1, texto: '[Cuarta reseña real]', respuesta: '[Respuesta]', foto: 'redvelvet.jpg' },
+];
+const CIERRE = { foto: 'cierre.jpg', titulo: '¿Ya nos probaste?', texto: 'Dejanos tu reseña.<br>Buena o mala, las leemos todas.', usuario: '@uribebakes', lugar: 'Versalles · Uribelarrea' };
+/* ====================================================================== */
+
+const ph = (t) => (t && t.trim().startsWith('[')) ? `<span class="ph">${t}</span>` : t;
+const total = RESENAS.length + 2;
+const html = [];
+html.push(`<div class="s" id="s1">
+  <div class="foto" style="background-image:url('fotos/${PORTADA.foto}'); background-position: center 60%"></div>
+  <div class="velo" style="background: linear-gradient(180deg, rgba(30,19,13,.25) 0%, rgba(30,19,13,.55) 45%, rgba(30,19,13,.85) 100%)"></div>
+  <div class="abs" style="left:72px; right:72px; top:420px; text-align:center">
+    <div class="estrellas" style="font-size:64px; margin:0 0 20px"><b>★</b>☆☆☆☆</div>
+    <div class="imp sombra" style="font-size:230px; color:var(--amarillo); transform:rotate(-3deg)">${ph(PORTADA.titulo)}</div>
+    <div class="kep sombra" style="font-size:84px; color:var(--claro); margin-top:26px">${ph(PORTADA.sub)}</div>
+    <div class="kep sombra" style="font-size:46px; color:rgba(255,248,238,.8); margin-top:18px">${ph(PORTADA.bajada)}</div>
+  </div>
+  <div class="abs" style="left:0; right:0; bottom:90px; text-align:center; font:600 26px Inter, Arial, sans-serif; letter-spacing:4px; color:rgba(255,248,238,.75)">DESLIZÁ →</div>
+</div>`);
+RESENAS.forEach((r, i) => {
+  const n = i + 2, est = '<b>' + '★'.repeat(r.estrellas) + '</b>' + '☆'.repeat(5 - r.estrellas);
+  const ini = r.nombre.replace(/[\[\]]/g, '').trim().charAt(0).toUpperCase() || '?';
+  html.push(`<div class="s" id="s${n}">
+    <div class="foto" style="background-image:url('fotos/${r.foto}'); filter: blur(3px); transform: scale(1.04)"></div>
+    <div class="velo" style="background: rgba(30,19,13,.62)"></div>
+    <div class="num">${n - 1}/${total - 2}</div>
+    <div class="card" style="top:190px">
+      <div class="cab"><div class="avatar">${ini}</div><div><div class="nombre">${ph(r.nombre)}</div><div class="meta">${ph(r.meta)}</div></div></div>
+      <div class="estrellas">${est}</div>
+      <div class="resena">“${ph(r.texto)}”</div>
+    </div>
+    <div class="abs" style="left:90px; right:90px; top:930px">
+      <div class="etiqueta">NUESTRA RESPUESTA</div>
+      <div class="respuesta sombra" style="margin-top:28px">${ph(r.respuesta)}</div>
+    </div>
+  </div>`);
+});
+html.push(`<div class="s" id="s${total}">
+  <div class="foto" style="background-image:url('fotos/${CIERRE.foto}'); background-position: center 55%"></div>
+  <div class="velo" style="background: rgba(30,19,13,.68)"></div>
+  <div class="abs" style="left:72px; right:72px; top:300px; text-align:center">
+    <div class="estrellas" style="font-size:64px; margin:0 0 30px"><b>★★★★★</b></div>
+    <div class="imp sombra" style="font-size:132px; color:var(--claro)">${ph(CIERRE.titulo)}</div>
+    <div class="kep sombra" style="font-size:60px; color:var(--amarillo); margin-top:34px; line-height:1.2">${CIERRE.texto}</div>
+  </div>
+  <div class="abs" style="left:50%; bottom:180px; width:230px; height:230px; transform:translateX(-50%); border-radius:50%; background:var(--claro); display:grid; place-items:center; box-shadow:0 20px 50px -20px rgba(0,0,0,.6)"><img src="fotos/logo.png" style="width:190px"></div>
+  <div class="abs" style="left:0; right:0; bottom:110px; text-align:center; font:600 30px Inter, Arial, sans-serif; color:var(--claro); letter-spacing:1px">${CIERRE.usuario} · ${CIERRE.lugar}</div>
+</div>`);
+document.getElementById('carrusel').innerHTML = html.join('');
+</script>
+</body></html>
