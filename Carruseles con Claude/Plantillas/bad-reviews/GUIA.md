@@ -26,7 +26,7 @@ Podés poner de 3 a 6 reseñas: el carrusel se arma solo con las que haya.
 Empiezan como una queja fuerte ("La peor decisión de mi semana", "Una estafa", "No vuelvo nunca más") y en la segunda frase se dan vuelta: la "queja" es un elogio.
 Las de este carrusel están inventadas, en ese tono, y firmadas con apodos ("Alguien que iba por una sola", "Viajero frecuente") y "Reseña sincera":
 no se presentan como reseñas de Google ni de personas reales. Mantené eso si sumás otras: apodo, no nombre real, y sin logo de Google.
-La respuesta de Uribe sigue el chiste ("Lo lamentamos mucho. La próxima te recomendamos la caja de 6.").
+Las slides de reseña llevan solo la reseña (sin respuesta de Uribe). El campo `respuesta` queda en la plantilla por si algún día lo querés volver a usar, pero no se muestra.
 
 ## Leyenda sugerida
 Estas son las peores reseñas que nos podrían dejar 🙈

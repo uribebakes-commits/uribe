@@ -39,7 +39,7 @@
    - foto: una de fotos/ (la cookie de la que habla la reseña si se puede).
    - Si un texto empieza con "[" se pinta resaltado: es un hueco para completar.
    ====================================================================== */
-const PORTADA = { foto: 'portada.jpg', titulo: 'Malas reseñas', sub: 'en Uribe Bakes', bajada: '(y por qué nos encantan)' };
+const PORTADA = { foto: 'portada-pistacho.jpg', titulo: 'Malas reseñas', sub: 'en Uribe Bakes' };
 const RESENAS = [
   { nombre: 'Alguien que iba por una sola', meta: 'Reseña sincera', estrellas: 1,
     texto: 'La peor decisión de mi semana. Fui por UNA cookie y salí con la caja de 4. Mi dieta no sobrevivió al primer bocado.',
@@ -64,15 +64,13 @@ const ph = (t) => (t && t.trim().startsWith('[')) ? `<span class="ph">${t}</span
 const total = RESENAS.length + 2;
 const html = [];
 html.push(`<div class="s" id="s1">
-  <div class="foto" style="background-image:url('fotos/${PORTADA.foto}'); background-position: center 60%"></div>
-  <div class="velo" style="background: linear-gradient(180deg, rgba(30,19,13,.25) 0%, rgba(30,19,13,.55) 45%, rgba(30,19,13,.85) 100%)"></div>
-  <div class="abs" style="left:72px; right:72px; top:420px; text-align:center">
-    <div class="estrellas" style="font-size:64px; margin:0 0 20px"><b>★</b>☆☆☆☆</div>
-    <div class="imp sombra" style="font-size:200px; color:var(--amarillo); transform:rotate(-3deg)">${ph(PORTADA.titulo)}</div>
-    <div class="kep sombra" style="font-size:84px; color:var(--claro); margin-top:26px">${ph(PORTADA.sub)}</div>
-    <div class="kep sombra" style="font-size:46px; color:rgba(255,248,238,.8); margin-top:18px">${ph(PORTADA.bajada)}</div>
+  <div class="foto" style="background-image:url('fotos/${PORTADA.foto}'); background-position: center 100%"></div>
+  <div class="velo" style="background: linear-gradient(180deg, rgba(30,19,13,.85) 0%, rgba(30,19,13,.5) 26%, rgba(30,19,13,0) 42%)"></div>
+  <div class="abs" style="left:60px; right:60px; top:70px; text-align:center">
+    <div class="estrellas" style="font-size:56px; margin:0 0 14px"><b>★</b>☆☆☆☆</div>
+    <div class="imp sombra" style="font-size:150px; color:var(--amarillo); transform:rotate(-2deg); white-space:nowrap">${ph(PORTADA.titulo)}</div>
+    <div class="kep sombra" style="font-size:72px; color:var(--claro); margin-top:18px">${ph(PORTADA.sub)}</div>
   </div>
-  <div class="abs" style="left:0; right:0; bottom:90px; text-align:center; font:600 26px Inter, Arial, sans-serif; letter-spacing:4px; color:rgba(255,248,238,.75)">DESLIZÁ →</div>
 </div>`);
 RESENAS.forEach((r, i) => {
   const n = i + 2, est = '<b>' + '★'.repeat(r.estrellas) + '</b>' + '☆'.repeat(5 - r.estrellas);
@@ -86,10 +84,6 @@ RESENAS.forEach((r, i) => {
         <div class="cab"><div class="avatar">${ini}</div><div><div class="nombre">${ph(r.nombre)}</div><div class="meta">${ph(r.meta)}</div></div></div>
         <div class="estrellas">${est}</div>
         <div class="resena">“${ph(r.texto)}”</div>
-      </div>
-      <div>
-        <div class="etiqueta">NUESTRA RESPUESTA</div>
-        <div class="respuesta sombra" style="margin-top:28px">${ph(r.respuesta)}</div>
       </div>
     </div>
   </div>`);
