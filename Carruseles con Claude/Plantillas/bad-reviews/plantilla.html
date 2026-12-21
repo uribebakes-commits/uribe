@@ -46,7 +46,7 @@ const RESENAS = [
     respuesta: 'Lo lamentamos mucho. La próxima te recomendamos la caja de 6.', foto: 'v-caja.jpg', video: { src: 'clip-produccion.mp4', desde: 0, dur: 3.3 } },
   { nombre: 'Fan de la Nutella (sin querer)', meta: 'Reseña sincera', estrellas: 1,
     texto: 'Una estafa. Me vendieron una cookie y adentro había más Nutella que masa. Me tuve que lavar las manos tres veces.',
-    respuesta: 'Es cierto, no escatimamos. Y no pensamos cambiar.', foto: 'kinder-ferrero.jpg', pos: 'center 45%' },
+    respuesta: 'Es cierto, no escatimamos. Y no pensamos cambiar.', foto: 'kinder-ferrero.jpg', pos: 'center 8%', tam: '128%', nitida: true },
   { nombre: 'Ex cliente (según él)', meta: 'Reseña sincera', estrellas: 1,
     texto: 'No vuelvo nunca más. Eso dije la semana pasada. Ya fui cuatro veces: pedí un café frío y terminé llevándome una red velvet para el camino.',
     respuesta: 'Te guardamos una para el jueves.', foto: 'v-fila.jpg', video: { src: 'clip-fila.mp4', desde: 0, dur: 4 } },
@@ -55,7 +55,7 @@ const RESENAS = [
     respuesta: 'Perdón. No nos hacemos cargo.', foto: 'v-cajas2.jpg', video: { src: 'clip-produccion.mp4', desde: 3.3, dur: 3.3 } },
   { nombre: 'Viajero frecuente', meta: 'Reseña sincera', estrellas: 2,
     texto: 'Pésima ubicación. Manejé una hora hasta Uribelarrea por una cookie. Valió cada kilómetro, pero no se lo cuenten a nadie.',
-    respuesta: 'Tenemos otro local en Versalles, por si te queda más cerca.', foto: 'pistacho.jpg', pos: 'center 30%' },
+    respuesta: 'Tenemos otro local en Versalles, por si te queda más cerca.', foto: 'pistacho.jpg', pos: '55% 12%', tam: '128%', nitida: true },
 ];
 const CIERRE = { foto: 'v-batidora.jpg', video: { src: 'clip-produccion.mp4', desde: 6.6, dur: 3.8 }, titulo: '¿Ya nos probaste?', texto: 'Dejanos tu reseña.<br>Buena o mala, las leemos todas.' };
 /* ====================================================================== */
@@ -76,10 +76,10 @@ RESENAS.forEach((r, i) => {
   const n = i + 2, est = '<b>' + '★'.repeat(r.estrellas) + '</b>' + '☆'.repeat(5 - r.estrellas);
   const ini = r.nombre.replace(/[\[\]]/g, '').trim().charAt(0).toUpperCase() || '?';
   html.push(`<div class="s" id="s${n}">
-    <div class="foto" style="background-image:url('fotos/${r.foto}'); background-position:${r.pos || 'center'}; filter: blur(3px); transform: scale(1.04)"></div>
-    <div class="velo" style="background: rgba(30,19,13,.62)"></div>
+    <div class="foto" style="background-image:url('fotos/${r.foto}'); background-position:${r.pos || 'center'}; background-size:${r.tam || 'cover'}; ${r.nitida ? '' : 'filter: blur(3px); transform: scale(1.04)'}"></div>
+    <div class="velo" style="background: ${r.nitida ? 'linear-gradient(180deg, rgba(30,19,13,.7) 0%, rgba(30,19,13,.45) 45%, rgba(30,19,13,.15) 100%)' : 'rgba(30,19,13,.62)'}"></div>
     <div class="num">${n - 1}/${total - 2}</div>
-    <div class="abs" style="left:90px; right:90px; top:0; bottom:0; display:flex; flex-direction:column; justify-content:center; gap:80px">
+    <div class="abs" style="left:90px; right:90px; top:0; bottom:0; display:flex; flex-direction:column; justify-content:flex-start; padding-top:130px; gap:80px">
       <div class="card" style="position:relative; left:auto; right:auto">
         <div class="cab"><div class="avatar">${ini}</div><div><div class="nombre">${ph(r.nombre)}</div><div class="meta">${ph(r.meta)}</div></div></div>
         <div class="estrellas">${est}</div>
