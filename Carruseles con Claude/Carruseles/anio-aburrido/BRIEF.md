@@ -13,7 +13,7 @@ Mezcla éxitos y fracasos en orden, como la tendencia: cada slide = foto real a 
 |---|---|
 | 1 | "2026 fue muy aburrido" (video del perro durmiendo en el local) |
 | 2 | Un día normal de febrero (decidí que pasemos de casa al local) · video del frente con papeles |
-| 3 | Un día normal de marzo (estábamos en nuestro local totalmente pelado) |
+| 3 | Un día normal de marzo (estábamos en nuestro local totalmente pelado) · video de la heladera en el local vacío |
 | 4 | Un día normal de abril (pasamos a nuestra primera batidora de 20 litros) |
 | 5 | Un día normal de abril (y apoyábamos las cosas donde podíamos) |
 | 6 | Un día normal de mayo (abrimos nuestro 2do local) |
