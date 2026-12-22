@@ -17,7 +17,7 @@ Mezcla éxitos y fracasos en orden, como la tendencia: cada slide = foto real a 
 | 4 | Un día normal de abril (pasamos a nuestra primera batidora de 20 litros y apoyábamos las cosas donde podíamos) · slide doble: batidora + local lleno de cajas |
 | 5 | Un día normal de mayo (abrimos nuestro 2do local) · video del local de Uribelarrea, texto arriba |
 | 6 | Un día normal de junio (me animé a abrir la puerta por primera vez) · foto de la mesa con cookies frente a la puerta |
-| 8 | Un día normal de julio (dejamos listo el local para atender a la gente) |
+| 7 | Un día normal de julio (dejamos listo el local para atender a la gente) · foto del frente de noche con el vinilo, texto en la vereda |
 | 9 | Un día normal de agosto (estuve 24 h horneando: +600 cookies) |
 | 10 | Un día normal de septiembre (empezaba el boom de los cuchareables) |
 | 11 | Un día normal de octubre (fue nuestro día más movido: Día de la Madre) |
