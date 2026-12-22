@@ -18,11 +18,11 @@ Mezcla éxitos y fracasos en orden, como la tendencia: cada slide = foto real a 
 | 5 | Un día normal de mayo (abrimos nuestro 2do local) · video del local de Uribelarrea, texto arriba |
 | 6 | Un día normal de junio (me animé a abrir la puerta por primera vez) · foto de la mesa con cookies frente a la puerta |
 | 7 | Un día normal de julio (dejamos listo el local para atender a la gente) · foto del frente de noche con el vinilo, texto en la vereda |
-| 9 | Un día normal de agosto (estuve 24 h horneando: +600 cookies) |
-| 10 | Un día normal de septiembre (empezaba el boom de los cuchareables) |
-| 11 | Un día normal de octubre (fue nuestro día más movido: Día de la Madre) |
-| 12 | Un día normal de noviembre (fue nuestro peor día del año: Fiesta del Dulce de Leche) |
-| 13 | Un día normal de diciembre (subimos esto) + @uribebakes |
+| 8 | Un día normal de agosto (estuve 24 h horneando: +600 cookies) · video del pedido de 600 (texto original borrado con desenfoque) |
+| 9 | Un día normal de septiembre (empezaba el boom de los cuchareables) · video de las bandejas de cuchareables (primeros 6,5 s) |
+| 10 | Un día normal de octubre (fue nuestro día más movido: Día de la Madre) · falta el video |
+| 11 | Un día normal de noviembre (fue nuestro peor día del año: Fiesta del Dulce de Leche) · foto de la caja de cookies |
+| 12 | Un día normal de diciembre (subimos esto) + @uribebakes · falta |
 
 Archivos: `plantilla.html` (datos arriba: poné el nombre de la foto en `foto:`), `node render.js` (Instagram 4:5) y `node render.js tiktok` (9:16).
 
