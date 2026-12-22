@@ -17,7 +17,7 @@
 /* ======================= DATOS: completá acá ========================= */
 // video: archivo en videos/ (en Instagram la slide sale en MP4; foto = cuadro fijo para PNG/TikTok).
 // foto: archivo en fotos/ (vacío = muestra el hueco). pos: encuadre (como CSS background-position).
-const PORTADA = { foto: '', frase: '“2026 fue un año aburrido”', sub: 'yo un día cualquiera en 2026:' };
+const PORTADA = { foto: 'portada.jpg', video: 'portada.mp4', frase: '“2026 fue muy aburrido”', sub: '' };
 const MESES = [
   { mes: 'febrero',   que: 'decidí que pasemos de casa al local', foto: 'febrero.jpg', video: 'febrero.mp4' },
   { mes: 'marzo',     que: 'estábamos en nuestro local totalmente pelado', foto: '' },
@@ -41,7 +41,7 @@ const fondo = (f, pos, etiqueta) => f
   : `<div class="falta">[ foto: ${etiqueta} ]</div>`;
 const html = [];
 html.push(`<div class="s" id="s1">${fondo(PORTADA.foto, PORTADA.pos, 'portada')}
-  <div class="txt" style="top:${H * 0.46}px">${PORTADA.frase}<span class="chico">${PORTADA.sub}</span></div></div>`);
+  <div class="txt" style="top:${H * 0.19}px; font-size:56px">${PORTADA.frase}${PORTADA.sub ? `<span class="chico">${PORTADA.sub}</span>` : ''}</div></div>`);
 MESES.forEach((m, i) => {
   const ultimo = i === MESES.length - 1;
   html.push(`<div class="s" id="s${i + 2}">${fondo(m.foto, m.pos, m.mes)}
