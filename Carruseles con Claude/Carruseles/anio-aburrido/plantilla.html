@@ -15,10 +15,11 @@
 <body><div id="carrusel"></div>
 <script>
 /* ======================= DATOS: completá acá ========================= */
+// video: archivo en videos/ (en Instagram la slide sale en MP4; foto = cuadro fijo para PNG/TikTok).
 // foto: archivo en fotos/ (vacío = muestra el hueco). pos: encuadre (como CSS background-position).
 const PORTADA = { foto: '', frase: '“2026 fue un año aburrido”', sub: 'yo un día cualquiera en 2026:' };
 const MESES = [
-  { mes: 'febrero',   que: 'decidí que pasemos de casa al local', foto: '' },
+  { mes: 'febrero',   que: 'decidí que pasemos de casa al local', foto: 'febrero.jpg', video: 'febrero.mp4' },
   { mes: 'marzo',     que: 'estábamos en nuestro local totalmente pelado', foto: '' },
   { mes: 'abril',     que: 'pasamos a nuestra primera batidora de 20 litros', foto: '' },
   { mes: 'abril',     que: 'y apoyábamos las cosas donde podíamos', foto: '' },
@@ -48,4 +49,6 @@ MESES.forEach((m, i) => {
     ${ultimo ? `<div class="firma" style="bottom:${TT ? 460 : 90}px">@uribebakes</div>` : ''}</div>`);
 });
 document.getElementById('carrusel').innerHTML = html.join('');
+window.VIDEOS = {}; MESES.forEach((m, i) => { if (m.video) window.VIDEOS[i + 2] = m.video; });
+if (PORTADA.video) window.VIDEOS[1] = PORTADA.video;
 </script></body></html>
