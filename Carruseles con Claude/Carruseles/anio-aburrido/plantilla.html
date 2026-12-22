@@ -7,7 +7,7 @@
   .falta { position: absolute; inset: 0; display: grid; place-items: end center; padding-bottom: 60px; color: rgba(255,248,238,.35);
            font: 600 30px Arial, sans-serif; letter-spacing: 2px; background: repeating-linear-gradient(45deg, #2A1A10 0 40px, #24160d 40px 80px); }
   /* texto estilo TikTok: blanco, chico, centrado, con sombra suave */
-  .txt { position: absolute; left: 110px; right: 110px; text-align: center; color: #fff; font: 600 46px/1.25 Arial, Helvetica, sans-serif;
+  .txt { position: absolute; left: 60px; right: 60px; text-align: center; color: #fff; font: 600 46px/1.25 Arial, Helvetica, sans-serif;
          text-shadow: 0 0 3px rgba(0,0,0,.9), 0 0 1px rgba(0,0,0,1), 0 2px 12px rgba(0,0,0,.8); transform: translateY(-50%); }
   .txt .chico { display: block; font-size: 40px; font-weight: 400; margin-top: 6px; }
   .firma { position: absolute; left: 0; right: 0; text-align: center; color: rgba(255,255,255,.85); font: 600 30px Arial, sans-serif; text-shadow: 0 2px 6px rgba(0,0,0,.7); }
@@ -17,13 +17,14 @@
 /* ======================= DATOS: completá acá ========================= */
 // video: archivo en videos/ (en Instagram la slide sale en MP4; foto = cuadro fijo para PNG/TikTok).
 // alto: dónde va el texto (0 = arriba, 1 = abajo; por defecto 0.46).
+// fotos: [izquierda, derecha] para una slide doble (pos también en lista).
 // foto: archivo en fotos/ (vacío = muestra el hueco). pos: encuadre (como CSS background-position).
 const PORTADA = { foto: 'portada.jpg', video: 'portada.mp4', frase: '“2026 fue muy aburrido”', sub: '' };
 const MESES = [
   { mes: 'febrero',   que: 'decidí que pasemos de casa al local', foto: 'febrero.jpg', video: 'febrero.mp4' },
   { mes: 'marzo',     que: 'estábamos en nuestro local totalmente pelado', foto: 'marzo.jpg', video: 'marzo.mp4' },
-  { mes: 'abril',     que: 'pasamos a nuestra primera batidora de 20&nbsp;litros', foto: 'abril-batidora.jpg', pos: 'center 40%', alto: 0.8 },
-  { mes: 'abril',     que: 'y apoyábamos las cosas donde podíamos', foto: '' },
+  { mes: 'abril',     que: 'pasamos a nuestra primera batidora de 20&nbsp;litros<br>y apoyábamos las cosas donde podíamos',
+    fotos: ['abril-batidora.jpg', 'abril-local.jpg'], pos: ['58% 40%', '47% center'], alto: 0.8 },
   { mes: 'mayo',      que: 'abrimos nuestro 2do local', foto: '' },
   { mes: 'junio',     que: 'me animé a abrir la puerta por primera vez', foto: '' },
   { mes: 'julio',     que: 'dejamos listo el local para atender a la gente', foto: '' },
@@ -45,7 +46,10 @@ html.push(`<div class="s" id="s1">${fondo(PORTADA.foto, PORTADA.pos, 'portada')}
   <div class="txt" style="top:${H * 0.19}px; font-size:56px">${PORTADA.frase}${PORTADA.sub ? `<span class="chico">${PORTADA.sub}</span>` : ''}</div></div>`);
 MESES.forEach((m, i) => {
   const ultimo = i === MESES.length - 1;
-  html.push(`<div class="s" id="s${i + 2}">${fondo(m.foto, m.pos, m.mes)}
+  const bg = m.fotos
+    ? m.fotos.map((f, k) => `<div class="foto" style="background-image:url('fotos/${f}'); background-position:${m.pos[k]}; ${k ? 'left:50%; border-left:6px solid #fff' : 'right:50%'}"></div>`).join('')
+    : fondo(m.foto, m.pos, m.mes);
+  html.push(`<div class="s" id="s${i + 2}">${bg}
     <div class="txt" style="top:${H * (m.alto || 0.46)}px">Un día normal de ${m.mes}<span class="chico">(${m.que})</span></div>
     ${ultimo ? `<div class="firma" style="bottom:${TT ? 460 : 90}px">@uribebakes</div>` : ''}</div>`);
 });
