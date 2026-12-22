@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>2026 fue un año aburrido</title>
+<style>
+  body { margin: 0; background: #222; }
+  .s { width: 1080px; height: 1350px; position: relative; overflow: hidden; background: #1E130D; margin-bottom: 40px; }
+  .foto { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .falta { position: absolute; inset: 0; display: grid; place-items: end center; padding-bottom: 60px; color: rgba(255,248,238,.35);
+           font: 600 30px Arial, sans-serif; letter-spacing: 2px; background: repeating-linear-gradient(45deg, #2A1A10 0 40px, #24160d 40px 80px); }
+  /* texto estilo TikTok: blanco, chico, centrado, con sombra suave */
+  .txt { position: absolute; left: 110px; right: 110px; text-align: center; color: #fff; font: 600 46px/1.25 Arial, Helvetica, sans-serif;
+         text-shadow: 0 2px 6px rgba(0,0,0,.75), 0 0 2px rgba(0,0,0,.6); transform: translateY(-50%); }
+  .txt .chico { display: block; font-size: 40px; font-weight: 400; margin-top: 6px; }
+  .firma { position: absolute; left: 0; right: 0; text-align: center; color: rgba(255,255,255,.85); font: 600 30px Arial, sans-serif; text-shadow: 0 2px 6px rgba(0,0,0,.7); }
+</style></head>
+<body><div id="carrusel"></div>
+<script>
+/* ======================= DATOS: completá acá ========================= */
+// foto: archivo en fotos/ (vacío = muestra el hueco). pos: encuadre (como CSS background-position).
+const PORTADA = { foto: '', frase: '“2026 fue un año aburrido”', sub: 'yo un día cualquiera en 2026:' };
+const MESES = [
+  { mes: 'febrero',   que: 'decidí que pasemos de casa al local', foto: '' },
+  { mes: 'marzo',     que: 'estábamos en nuestro local totalmente pelado', foto: '' },
+  { mes: 'abril',     que: 'pasamos a nuestra primera batidora de 20 litros', foto: '' },
+  { mes: 'abril',     que: 'y apoyábamos las cosas donde podíamos', foto: '' },
+  { mes: 'mayo',      que: 'abrimos nuestro 2do local', foto: '' },
+  { mes: 'junio',     que: 'me animé a abrir la puerta por primera vez', foto: '' },
+  { mes: 'julio',     que: 'dejamos listo el local para atender a la gente', foto: '' },
+  { mes: 'agosto',    que: 'estuve 24 h horneando: +600 cookies', foto: '' },
+  { mes: 'septiembre',que: 'empezaba el boom de los cuchareables', foto: '' },
+  { mes: 'octubre',   que: 'fue nuestro día más movido: Día de la Madre', foto: '' },
+  { mes: 'noviembre', que: 'fue nuestro peor día del año: Fiesta del Dulce de Leche', foto: '' },
+  { mes: 'diciembre', que: 'subimos esto', foto: '' },
+];
+/* ===================================================================== */
+const TT = location.search.includes('tiktok');            // ?tiktok → 1080×1920
+const H = TT ? 1920 : 1350;
+if (TT) document.head.insertAdjacentHTML('beforeend', '<style>.s{height:1920px}</style>');
+const fondo = (f, pos, etiqueta) => f
+  ? `<div class="foto" style="background-image:url('fotos/${f}'); background-position:${pos || 'center'}"></div>`
+  : `<div class="falta">[ foto: ${etiqueta} ]</div>`;
+const html = [];
+html.push(`<div class="s" id="s1">${fondo(PORTADA.foto, PORTADA.pos, 'portada')}
+  <div class="txt" style="top:${H * 0.46}px">${PORTADA.frase}<span class="chico">${PORTADA.sub}</span></div></div>`);
+MESES.forEach((m, i) => {
+  const ultimo = i === MESES.length - 1;
+  html.push(`<div class="s" id="s${i + 2}">${fondo(m.foto, m.pos, m.mes)}
+    <div class="txt" style="top:${H * 0.46}px">Un día normal de ${m.mes}<span class="chico">(${m.que})</span></div>
+    ${ultimo ? `<div class="firma" style="bottom:${TT ? 460 : 90}px">@uribebakes</div>` : ''}</div>`);
+});
+document.getElementById('carrusel').innerHTML = html.join('');
+</script></body></html>

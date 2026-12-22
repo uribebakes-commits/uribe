@@ -6,6 +6,28 @@
 - Estética: foto o video real a pantalla completa, texto chico blanco tipo TikTok, centrado, sin diseño encima. El contraste lo da la frase, no el gráfico.
 - Tip del reporte: hacer varias versiones → acá, una de éxitos y otra de fracasos.
 
+## 2. Versión elegida: un solo carrusel, mes por mes (13 slides)
+Mezcla éxitos y fracasos en orden, como la tendencia: cada slide = foto real a pantalla completa + texto chico blanco centrado.
+
+| # | Texto |
+|---|---|
+| 1 | "2026 fue un año aburrido" / yo un día cualquiera en 2026: |
+| 2 | Un día normal de febrero (decidí que pasemos de casa al local) |
+| 3 | Un día normal de marzo (estábamos en nuestro local totalmente pelado) |
+| 4 | Un día normal de abril (pasamos a nuestra primera batidora de 20 litros) |
+| 5 | Un día normal de abril (y apoyábamos las cosas donde podíamos) |
+| 6 | Un día normal de mayo (abrimos nuestro 2do local) |
+| 7 | Un día normal de junio (me animé a abrir la puerta por primera vez) |
+| 8 | Un día normal de julio (dejamos listo el local para atender a la gente) |
+| 9 | Un día normal de agosto (estuve 24 h horneando: +600 cookies) |
+| 10 | Un día normal de septiembre (empezaba el boom de los cuchareables) |
+| 11 | Un día normal de octubre (fue nuestro día más movido: Día de la Madre) |
+| 12 | Un día normal de noviembre (fue nuestro peor día del año: Fiesta del Dulce de Leche) |
+| 13 | Un día normal de diciembre (subimos esto) + @uribebakes |
+
+Archivos: `plantilla.html` (datos arriba: poné el nombre de la foto en `foto:`), `node render.js` (Instagram 4:5) y `node render.js tiktok` (9:16).
+
+## 3. Propuesta anterior (dos carruseles separados, reemplazada)
 ## 2. Estructura (igual para los dos)
 | # | Qué hace | Texto |
 |---|---|---|
