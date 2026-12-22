@@ -16,17 +16,18 @@
 <script>
 /* ======================= DATOS: completá acá ========================= */
 // video: archivo en videos/ (en Instagram la slide sale en MP4; foto = cuadro fijo para PNG/TikTok).
+// alto: dónde va el texto (0 = arriba, 1 = abajo; por defecto 0.46).
 // foto: archivo en fotos/ (vacío = muestra el hueco). pos: encuadre (como CSS background-position).
 const PORTADA = { foto: 'portada.jpg', video: 'portada.mp4', frase: '“2026 fue muy aburrido”', sub: '' };
 const MESES = [
   { mes: 'febrero',   que: 'decidí que pasemos de casa al local', foto: 'febrero.jpg', video: 'febrero.mp4' },
   { mes: 'marzo',     que: 'estábamos en nuestro local totalmente pelado', foto: 'marzo.jpg', video: 'marzo.mp4' },
-  { mes: 'abril',     que: 'pasamos a nuestra primera batidora de 20 litros', foto: '' },
+  { mes: 'abril',     que: 'pasamos a nuestra primera batidora de 20&nbsp;litros', foto: 'abril-batidora.jpg', pos: 'center 40%', alto: 0.8 },
   { mes: 'abril',     que: 'y apoyábamos las cosas donde podíamos', foto: '' },
   { mes: 'mayo',      que: 'abrimos nuestro 2do local', foto: '' },
   { mes: 'junio',     que: 'me animé a abrir la puerta por primera vez', foto: '' },
   { mes: 'julio',     que: 'dejamos listo el local para atender a la gente', foto: '' },
-  { mes: 'agosto',    que: 'estuve 24 h horneando: +600 cookies', foto: '' },
+  { mes: 'agosto',    que: 'estuve 24&nbsp;h horneando: +600 cookies', foto: '' },
   { mes: 'septiembre',que: 'empezaba el boom de los cuchareables', foto: '' },
   { mes: 'octubre',   que: 'fue nuestro día más movido: Día de la Madre', foto: '' },
   { mes: 'noviembre', que: 'fue nuestro peor día del año: Fiesta del Dulce de Leche', foto: '' },
@@ -45,7 +46,7 @@ html.push(`<div class="s" id="s1">${fondo(PORTADA.foto, PORTADA.pos, 'portada')}
 MESES.forEach((m, i) => {
   const ultimo = i === MESES.length - 1;
   html.push(`<div class="s" id="s${i + 2}">${fondo(m.foto, m.pos, m.mes)}
-    <div class="txt" style="top:${H * 0.46}px">Un día normal de ${m.mes}<span class="chico">(${m.que})</span></div>
+    <div class="txt" style="top:${H * (m.alto || 0.46)}px">Un día normal de ${m.mes}<span class="chico">(${m.que})</span></div>
     ${ultimo ? `<div class="firma" style="bottom:${TT ? 460 : 90}px">@uribebakes</div>` : ''}</div>`);
 });
 document.getElementById('carrusel').innerHTML = html.join('');
