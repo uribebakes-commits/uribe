@@ -13,7 +13,7 @@
 | 1 | Gancho | Chico: "Tengo 21 y dos locales de cookies." · Grande: **NO ME LEVANTO A LAS 5 AM** · Chico: "(como todos en redes)" | Benja en el local |
 | 2 | Giro | "Es más: últimamente me cuesta más que nunca levantarme." · Grande: **PERO HAY UN DÍA** · "en el que llego al local antes de las 5." | Local de noche / persiana / reloj |
 | 3 | Quién soy | "Soy Benja. Empezamos con mi mamá, desde nuestro departamento." · Dato: **2 AÑOS → 2 LOCALES** · "Hoy nos dedicamos de lleno a esto." | Amasando en casa / Benja con la mamá |
-| 4 | La semana | Grande: **LUN · MAR · JUE · VIE** · "Masas de cookies, comprar mercadería y vender. Casi todos los días se parecen." | Bandejas de masa |
+| 4 | La semana | Grande: **LUN · MAR · JUE · VIE** · "Masas de cookies, comprar mercadería y vender. Casi todos los días se parecen." | Bandejas de masa → `recursos/masas-rejilla.jpg` (rejilla con masas de chocolate, red velvet y clásica) |
 | 5 | El día distinto | Grande: **MIÉRCOLES** · "Preparo los pedidos mayoristas para cafeterías. Arranco temprano para entregar temprano y no atrasar la producción." | Cajas / pedidos armados |
 | 6 | Paso 1 | **01 · PRENDER EL HORNO** · "Mientras calienta, reviso las tareas del día y me organizo." | Horno |
 | 7 | Paso 2 | **02 · HORNEAR POR PEDIDO** · "A los 20 minutos arrancamos. 3 tamaños, +13 sabores. Listas para vender o congeladas en crudo." | Bandeja saliendo del horno |
@@ -37,5 +37,6 @@ Arrancamos de la nada, literal: con lo que teníamos en casa y una receta básic
 
 ## Pendiente
 - [ ] Las tomas del reel "Recetario" sin subtítulos (o el reel final). Los reels de referencia que tengo están a 720p con subtítulos quemados: no sirven para fondo.
-- [ ] OK del copy.
-- [ ] Estático, animado o mixto (fotos + algunos videos como en El Sótano).
+- [x] OK del copy (23/12).
+- [x] Formato: mixto — fotos + algunos videos (horno, empaquetado), como en El Sótano.
+- [ ] Fotos o videos para las slides 1-3 y 5-11 (la 4 ya tiene foto).
